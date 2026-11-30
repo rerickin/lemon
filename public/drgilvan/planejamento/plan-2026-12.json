@@ -41,7 +41,7 @@
    "caption": "As mãos também revelam os efeitos da exposição solar ao longo dos anos.\nNeste caso, utilizamos a luz intensa pulsada para tratar manchas pigmentadas, com uma evolução visível em pouco mais de um mês.\nMas atenção: nem toda mancha pode ser tratada da mesma forma. O diagnóstico correto é o que orienta a escolha da tecnologia.\n\nTem manchas nas mãos que gostaria de avaliar? Agende sua consulta.\n\nResultado individual, que pode variar conforme cada caso."
   },
   {
-   "id": "r2",
+   "id": "r2v2",
    "format": "reels",
    "n": 2,
    "title": "Bigode chinês: qual tratamento funciona melhor?",
@@ -50,7 +50,7 @@
    "blocks": [
     {
      "label": "Abertura (gancho inicial)",
-     "text": "Bigode chinês: qual tratamento funciona melhor? Preenchimento ou bioestimulador?\n(Na tela pode entrar uma comparação visual para ilustrar o gancho inicial, ou uma pessoa para o doutor ilustrar no rosto o que ele faria.)"
+     "text": "Qual o melhor tratamento para o seu bigode chinês?\n(Na tela pode entrar uma comparação visual para ilustrar o gancho inicial, ou uma pessoa para o doutor ilustrar no rosto o que ele faria.)"
     },
     {
      "label": "Desenvolvimento",
@@ -58,10 +58,31 @@
     },
     {
      "label": "Fechamento",
-     "text": "Quer saber qual abordagem faz sentido para o seu caso? Agende sua avaliação."
+     "text": "Quer saber qual é a melhor abordagem para o seu caso? Agende sua avaliação pelo link da bio."
     }
    ],
-   "caption": "Preenchimento ou bioestimulador de colágeno: qual é a melhor opção para suavizar o bigode chinês?\nA resposta depende do que está causando a marcação. Perda de volume, flacidez e mudanças na sustentação facial exigem abordagens diferentes.\nPor isso, antes de indicar qualquer procedimento, eu avalio o rosto como um todo.\nQuer descobrir qual tratamento faz sentido para você? Agende sua avaliação."
+   "caption": "Preenchimento ou bioestimulador de colágeno: qual é a melhor opção para suavizar o bigode chinês?\nA resposta depende do que está causando a marcação. Perda de volume, flacidez e mudanças na sustentação facial exigem abordagens diferentes.\nPor isso, antes de indicar qualquer procedimento, eu avalio o rosto como um todo.\nQuer descobrir qual tratamento faz sentido para você? Agende sua avaliação pelo link da bio.",
+   "v": 2,
+   "prev": {
+    "v": "1",
+    "id": "r2",
+    "title": "Bigode chinês: qual tratamento funciona melhor?",
+    "blocks": [
+     {
+      "label": "Abertura (gancho inicial)",
+      "text": "Bigode chinês: qual tratamento funciona melhor? Preenchimento ou bioestimulador?\n(Na tela pode entrar uma comparação visual para ilustrar o gancho inicial, ou uma pessoa para o doutor ilustrar no rosto o que ele faria.)"
+     },
+     {
+      "label": "Desenvolvimento",
+      "text": "A resposta depende do que está deixando esse sulco mais marcado. E nem sempre preencher diretamente a região é a melhor escolha.\n\nEm alguns casos, existe perda de volume e sustentação facial, e o ácido hialurônico pode ajudar. Em outros, a flacidez também contribui, e podemos considerar tratamentos que estimulem colágeno ou melhorem a firmeza da pele.\n\nO ponto é que não tratamos apenas uma linha. Precisamos avaliar a estrutura do rosto para entender o que realmente está causando essa marcação."
+     },
+     {
+      "label": "Fechamento",
+      "text": "Quer saber qual abordagem faz sentido para o seu caso? Agende sua avaliação."
+     }
+    ],
+    "caption": "Preenchimento ou bioestimulador de colágeno: qual é a melhor opção para suavizar o bigode chinês?\nA resposta depende do que está causando a marcação. Perda de volume, flacidez e mudanças na sustentação facial exigem abordagens diferentes.\nPor isso, antes de indicar qualquer procedimento, eu avalio o rosto como um todo.\nQuer descobrir qual tratamento faz sentido para você? Agende sua avaliação."
+   }
   },
   {
    "id": "r3",
@@ -114,7 +135,7 @@
    "caption": "Nem toda mancha no rosto precisa do mesmo tratamento.\nNeste caso, associei duas tecnologias, a luz intensa pulsada e o laser Spectra, para tratar as alterações de pigmentação da paciente.\nO resultado mostra uma evolução visível, mas cada pele exige uma estratégia individualizada.\nTem manchas que gostaria de tratar? Agende sua avaliação e vamos entender qual abordagem faz sentido para o seu caso.\nResultado individual, que pode variar conforme as características da pele e o tratamento indicado."
   },
   {
-   "id": "r5",
+   "id": "r5v2",
    "format": "reels",
    "n": 5,
    "title": "Gestão de envelhecimento",
@@ -127,17 +148,38 @@
     },
     {
      "label": "Desenvolvimento",
-     "text": "Porque existe uma diferença entre esperar as mudanças da pele acontecerem e acompanhar essas mudanças com cuidados consistentes ao longo dos anos.\n\n(Inserir imagens do procedimento sendo realizado na clínica)\nPara algumas pessoas, a toxina botulínica pode ser um dos primeiros procedimentos. Ela ajuda a suavizar as linhas de expressão e, quando bem indicada, pode reduzir a formação de marcas associadas à movimentação repetida.\n\nTambém podemos pensar em tratamentos que estimulem a produção de colágeno, ajudando a cuidar da firmeza e da qualidade da pele conforme ela muda com a idade. (Mostrar imagens de bioestimuladores ou tecnologias disponíveis na Aepit.)\n\nO objetivo não é chegar aos 40, 50 ou 60 anos sem envelhecer. É chegar a essas fases tendo cuidado da pele com constância, respeitando suas características e necessidades."
+     "text": "Existe uma diferença entre cuidar da pele só quando algo começa a incomodar e ter uma estratégia de cuidado ao longo dos anos.\n\n(Inserir imagens dos procedimentos sendo realizados na clínica.)\nVocê já ouviu falar em banco de colágeno?\nA ideia é estimular a produção de colágeno ao longo do tempo, com tecnologias e bioestimuladores, quando indicados, para ajudar a preservar a firmeza e a qualidade da pele.\n\nJá o ácido hialurônico pode ser um aliado na hidratação ou na sustentação facial.\n\nMas isso não significa que você precisa fazer todos esses procedimentos. Significa que você precisa entender o que a sua pele realmente necessita."
     },
     {
      "label": "Fechamento",
-     "text": "Quer começar a pensar na sua pele a longo prazo? Agende sua avaliação e vamos construir um plano de cuidados para você."
+     "text": "Envelhecer é inevitável. Mas a forma como você cuida da sua pele ao longo desse processo faz diferença."
     }
    ],
-   "caption": "O cuidado que você começa hoje pode fazer diferença na pele que terá daqui a 10 ou 20 anos.\n\nA toxina botulínica e os tratamentos que estimulam colágeno podem fazer parte desse planejamento, sempre de acordo com as necessidades de cada pele.\nO segredo não está em fazer mais procedimentos, mas em fazer escolhas bem indicadas e manter a constância nos cuidados.\nQuer começar sua gestão do envelhecimento com estratégia? Agende sua avaliação."
+   "caption": "O cuidado que você começa hoje pode fazer diferença na pele que terá daqui a 10 ou 20 anos.\n\nO banco de colágeno, com tecnologias e bioestimuladores, e o ácido hialurônico podem fazer parte desse planejamento, sempre de acordo com as necessidades de cada pele.\nO segredo não está em fazer mais procedimentos, mas em fazer escolhas bem indicadas e manter a constância nos cuidados.\nQuer começar sua gestão do envelhecimento com estratégia? Agende sua avaliação.",
+   "v": 2,
+   "prev": {
+    "v": "1",
+    "id": "r5",
+    "title": "Gestão de envelhecimento",
+    "blocks": [
+     {
+      "label": "Abertura (gancho inicial)",
+      "text": "Aos 30, você não precisa de inúmeros procedimentos. Precisa de um plano.\nDr. Gilvan olhando para a câmera. Pausa antes da segunda frase."
+     },
+     {
+      "label": "Desenvolvimento",
+      "text": "Porque existe uma diferença entre esperar as mudanças da pele acontecerem e acompanhar essas mudanças com cuidados consistentes ao longo dos anos.\n\n(Inserir imagens do procedimento sendo realizado na clínica)\nPara algumas pessoas, a toxina botulínica pode ser um dos primeiros procedimentos. Ela ajuda a suavizar as linhas de expressão e, quando bem indicada, pode reduzir a formação de marcas associadas à movimentação repetida.\n\nTambém podemos pensar em tratamentos que estimulem a produção de colágeno, ajudando a cuidar da firmeza e da qualidade da pele conforme ela muda com a idade. (Mostrar imagens de bioestimuladores ou tecnologias disponíveis na Aepit.)\n\nO objetivo não é chegar aos 40, 50 ou 60 anos sem envelhecer. É chegar a essas fases tendo cuidado da pele com constância, respeitando suas características e necessidades."
+     },
+     {
+      "label": "Fechamento",
+      "text": "Quer começar a pensar na sua pele a longo prazo? Agende sua avaliação e vamos construir um plano de cuidados para você."
+     }
+    ],
+    "caption": "O cuidado que você começa hoje pode fazer diferença na pele que terá daqui a 10 ou 20 anos.\n\nA toxina botulínica e os tratamentos que estimulam colágeno podem fazer parte desse planejamento, sempre de acordo com as necessidades de cada pele.\nO segredo não está em fazer mais procedimentos, mas em fazer escolhas bem indicadas e manter a constância nos cuidados.\nQuer começar sua gestão do envelhecimento com estratégia? Agende sua avaliação."
+   }
   },
   {
-   "id": "r6",
+   "id": "r6v2",
    "format": "reels",
    "n": 6,
    "title": "Melasma: antes e depois com Spectra",
@@ -146,7 +188,7 @@
    "blocks": [
     {
      "label": "Abertura (gancho inicial)",
-     "text": "Essas fotos foram feitas com apenas 30 dias de diferença. Olha o que mudou na pele desse paciente.\n(Mostrar primeiro a foto de maio. Revelar a foto de junho durante a segunda frase.)"
+     "text": "O melasma era o que mais incomodava na pele deste paciente.\n(Mostrar primeiro a foto de maio. Revelar a foto de junho durante a segunda frase.)"
     },
     {
      "label": "Desenvolvimento",
@@ -161,10 +203,35 @@
      "text": "Jucelino Bispo"
     }
    ],
-   "caption": "30 dias separam essas duas imagens. E a evolução das manchas já é perceptível.\nNeste caso, o laser Spectra fez parte da estratégia de tratamento do melasma, contribuindo para uma aparência mais uniforme da pele.\nMas vale lembrar: o melasma é uma condição crônica. Mesmo com a melhora, o acompanhamento e os cuidados contínuos são fundamentais.\nQuer saber quais tratamentos são indicados para sua pele? Agende sua avaliação.\nResultado individual, que pode variar conforme cada caso."
+   "caption": "30 dias separam essas duas imagens. E a evolução das manchas já é perceptível.\nNeste caso, o laser Spectra fez parte da estratégia de tratamento do melasma, contribuindo para uma aparência mais uniforme da pele.\nMas vale lembrar: o melasma é uma condição crônica. Mesmo com a melhora, o acompanhamento e os cuidados contínuos são fundamentais.\nQuer saber quais tratamentos são indicados para sua pele? Agende sua avaliação.\nResultado individual, que pode variar conforme cada caso.",
+   "v": 2,
+   "prev": {
+    "v": "1",
+    "id": "r6",
+    "title": "Melasma: antes e depois com Spectra",
+    "blocks": [
+     {
+      "label": "Abertura (gancho inicial)",
+      "text": "Essas fotos foram feitas com apenas 30 dias de diferença. Olha o que mudou na pele desse paciente.\n(Mostrar primeiro a foto de maio. Revelar a foto de junho durante a segunda frase.)"
+     },
+     {
+      "label": "Desenvolvimento",
+      "text": "Ele apresentava melasma, com manchas mais evidentes principalmente nas bochechas.\nUma das tecnologias utilizadas nesse tratamento foi o laser Spectra, que pode ajudar no controle de determinadas alterações de pigmentação, quando bem indicado.\nEm cerca de um mês, já conseguimos observar manchas menos evidentes. Mas o melasma exige controle contínuo, mesmo quando a pele apresenta melhora."
+     },
+     {
+      "label": "Fechamento",
+      "text": "Tem melasma e quer entender quais tratamentos fazem sentido para você? Agende sua avaliação."
+     },
+     {
+      "label": "Paciente",
+      "text": "Jucelino Bispo"
+     }
+    ],
+    "caption": "30 dias separam essas duas imagens. E a evolução das manchas já é perceptível.\nNeste caso, o laser Spectra fez parte da estratégia de tratamento do melasma, contribuindo para uma aparência mais uniforme da pele.\nMas vale lembrar: o melasma é uma condição crônica. Mesmo com a melhora, o acompanhamento e os cuidados contínuos são fundamentais.\nQuer saber quais tratamentos são indicados para sua pele? Agende sua avaliação.\nResultado individual, que pode variar conforme cada caso."
+   }
   },
   {
-   "id": "r7",
+   "id": "r7v2",
    "format": "reels",
    "n": 7,
    "title": "React: Ela achou que era eczema. Era câncer de pele.",
@@ -189,14 +256,47 @@
     },
     {
      "label": "Foto bronzeada pós cirurgia",
-     "text": "E essa última foto traz um alerta: mesmo usando protetor solar, buscar o bronzeado não é seguro. O bronzeamento causado pela radiação UV já é uma resposta da pele ao dano solar. Aqui, ela mesma diz que está usando protetor solar, mas podemos ver que o que ela usou ainda não foi suficiente pelo bronzeado que vemos na pele."
+     "text": "Esse caso reforça um alerta importante do Dezembro Laranja, mês de conscientização sobre o câncer de pele.\nIndependentemente da sua idade, use protetor solar diariamente e fique atento às mudanças na sua pele, como pintas que mudam de cor, tamanho ou formato e feridas que não cicatrizam.\nO diagnóstico precoce pode fazer toda a diferença no tratamento."
     },
     {
      "label": "Fechamento",
-     "text": "Uma ferida que não cicatriza merece avaliação. E a proteção solar precisa continuar, mesmo depois do tratamento. Cuide da sua pele."
+     "text": "Compartilhe esse vídeo. Esse alerta precisa chegar a mais pessoas."
     }
    ],
-   "caption": "Uma pequena mancha que parecia eczema. O diagnóstico? Câncer de pele.\nEssa jovem descobriu um carcinoma basocelular após anos de bronzeamento e precisou passar por uma cirurgia.\nO caso deixa dois alertas importantes: feridas que não cicatrizam precisam ser investigadas, e o bronzeamento provocado pela radiação UV é sinal de dano à pele, não de saúde.\nMesmo após o tratamento, a proteção solar continua sendo essencial.\nCuide da sua pele. E, se perceber alguma lesão persistente, procure um dermatologista."
+   "caption": "Uma pequena mancha que parecia eczema. O diagnóstico? Câncer de pele.\nEssa jovem descobriu um carcinoma basocelular após anos de bronzeamento e precisou passar por uma cirurgia.\nO caso deixa dois alertas importantes: feridas que não cicatrizam precisam ser investigadas, e o bronzeamento provocado pela radiação UV é sinal de dano à pele, não de saúde.\nMesmo após o tratamento, a proteção solar continua sendo essencial.\nDezembro Laranja é o mês de conscientização sobre o câncer de pele: use protetor solar todos os dias e, se perceber alguma lesão persistente, procure um dermatologista.\nCompartilhe esse vídeo. Esse alerta precisa chegar a mais pessoas.",
+   "v": 2,
+   "prev": {
+    "v": "1",
+    "id": "r7",
+    "title": "React: Ela achou que era eczema. Era câncer de pele.",
+    "blocks": [
+     {
+      "label": "Formato",
+      "text": "Greenscreen. O doutor vai contando o que houve com a moça que viralizou no TikTok, foto por foto."
+     },
+     {
+      "label": "Abertura (gancho inicial)",
+      "text": "Ela teve câncer de pele aos 20 e poucos anos. Mas a última foto é a que eu quero discutir."
+     },
+     {
+      "label": "Fotos antes do diagnóstico",
+      "text": "Essa é a Beth Brown. Ela sempre gostou de se bronzear e contou que não tinha o hábito de usar protetor solar. A mancha não desaparecia e, às vezes, formava crostas e sangrava."
+     },
+     {
+      "label": "Foto da lesão",
+      "text": "A biópsia revelou um carcinoma basocelular, o câncer de pele mais comum. Ela precisou de cirurgia para remover o tumor."
+     },
+     {
+      "label": "Foto bronzeada pós cirurgia",
+      "text": "E essa última foto traz um alerta: mesmo usando protetor solar, buscar o bronzeado não é seguro. O bronzeamento causado pela radiação UV já é uma resposta da pele ao dano solar. Aqui, ela mesma diz que está usando protetor solar, mas podemos ver que o que ela usou ainda não foi suficiente pelo bronzeado que vemos na pele."
+     },
+     {
+      "label": "Fechamento",
+      "text": "Uma ferida que não cicatriza merece avaliação. E a proteção solar precisa continuar, mesmo depois do tratamento. Cuide da sua pele."
+     }
+    ],
+    "caption": "Uma pequena mancha que parecia eczema. O diagnóstico? Câncer de pele.\nEssa jovem descobriu um carcinoma basocelular após anos de bronzeamento e precisou passar por uma cirurgia.\nO caso deixa dois alertas importantes: feridas que não cicatrizam precisam ser investigadas, e o bronzeamento provocado pela radiação UV é sinal de dano à pele, não de saúde.\nMesmo após o tratamento, a proteção solar continua sendo essencial.\nCuide da sua pele. E, se perceber alguma lesão persistente, procure um dermatologista."
+   }
   },
   {
    "id": "r8",
