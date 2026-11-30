@@ -188,11 +188,11 @@
    "blocks": [
     {
      "label": "Abertura (gancho inicial)",
-     "text": "O melasma era o que mais incomodava na pele deste paciente.\n(Mostrar primeiro a foto de maio. Revelar a foto de junho durante a segunda frase.)"
+     "text": "O melasma era o que mais incomodava na pele deste paciente.\n(Mostrar primeiro a foto de antes e revelar a foto de depois.)"
     },
     {
      "label": "Desenvolvimento",
-     "text": "Ele apresentava melasma, com manchas mais evidentes principalmente nas bochechas.\nUma das tecnologias utilizadas nesse tratamento foi o laser Spectra, que pode ajudar no controle de determinadas alterações de pigmentação, quando bem indicado.\nEm cerca de um mês, já conseguimos observar manchas menos evidentes. Mas o melasma exige controle contínuo, mesmo quando a pele apresenta melhora."
+     "text": "Ele apresentava melasma, com manchas mais evidentes principalmente nas bochechas.\nUma das tecnologias utilizadas nesse tratamento foi o laser Spectra, que pode ajudar no controle de determinadas alterações de pigmentação, quando bem indicado.\nCom o tratamento, já conseguimos observar manchas menos evidentes. Mas o melasma exige controle contínuo, mesmo quando a pele apresenta melhora."
     },
     {
      "label": "Fechamento",
@@ -203,7 +203,7 @@
      "text": "Jucelino Bispo"
     }
    ],
-   "caption": "30 dias separam essas duas imagens. E a evolução das manchas já é perceptível.\nNeste caso, o laser Spectra fez parte da estratégia de tratamento do melasma, contribuindo para uma aparência mais uniforme da pele.\nMas vale lembrar: o melasma é uma condição crônica. Mesmo com a melhora, o acompanhamento e os cuidados contínuos são fundamentais.\nQuer saber quais tratamentos são indicados para sua pele? Agende sua avaliação.\nResultado individual, que pode variar conforme cada caso.",
+   "caption": "O melasma era o que mais incomodava na pele deste paciente. E a evolução das manchas já é perceptível.\nNeste caso, o laser Spectra fez parte da estratégia de tratamento do melasma, contribuindo para uma aparência mais uniforme da pele.\nMas vale lembrar: o melasma é uma condição crônica. Mesmo com a melhora, o acompanhamento e os cuidados contínuos são fundamentais.\nQuer saber quais tratamentos são indicados para sua pele? Agende sua avaliação.\nResultado individual, que pode variar conforme cada caso.",
    "v": 2,
    "prev": {
     "v": "1",
