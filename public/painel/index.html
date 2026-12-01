@@ -157,7 +157,8 @@ a.btn{color:var(--paper)}
     { slug:'drgilvan', name:'Dr. Gilvan' },
     { slug:'premiumgrass', name:'Premium Grass' },
     { slug:'construtecn', name:'Construtecn' },
-    { slug:'yasmine', name:'Yasmine' }
+    { slug:'yasmine', name:'Yasmine' },
+    { slug:'theseven', name:'The Seven' }
   ];
   let CLIENT = '', SEC = '';
   const parseHash = () => { const [c, m] = decodeURIComponent(location.hash.slice(1)).split('/'); CLIENT = CLIENTS.some(x => x.slug === c) ? c : ''; SEC = CLIENT ? (m || '') : ''; };
