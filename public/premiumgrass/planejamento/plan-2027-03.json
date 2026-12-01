@@ -1,0 +1,410 @@
+{
+ "client": "Premium Grass",
+ "slug": "premiumgrass",
+ "id": "plano-2027-03",
+ "label": "Março",
+ "year": "2027",
+ "month": "2027-03",
+ "signature": "",
+ "frequency": [],
+ "formatOrder": [
+  "reels",
+  "carrossel",
+  "youtube"
+ ],
+ "sortBy": "n",
+ "agenda": [
+  {
+   "date": "2027-03-15",
+   "label": "Dia do Consumidor"
+  }
+ ],
+ "items": [
+  {
+   "id": "r1",
+   "format": "reels",
+   "n": 1,
+   "title": "Conheça uma das grandes obras que atendemos",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Imagem: Mostrar uma imagem da obra finalizada.\nMari: Você consegue imaginar quantos metros quadrados de grama foram necessários pra esse projeto aqui?"
+    },
+    {
+     "label": "Cena 2 · Apresentação da obra",
+     "text": "Imagem: Registros do empreendimento antes da instalação da grama.\nMari (off): Essa é uma obra que atendemos em [localização]. O projeto precisava de aproximadamente [quantidade] metros quadrados de grama, e a variedade utilizada foi a [variedade]."
+    },
+    {
+     "label": "Cena 3 · Os bastidores",
+     "text": "Imagem: Registros da colheita, do transporte e da instalação da grama na obra.\nMari (off): Um dos pontos que exigiu bastante atenção nesse projeto foi [comentar sobre um desafio específico da obra e como a equipe lidou com ele]."
+    },
+    {
+     "label": "Cena 4 · O resultado",
+     "text": "Imagem: Mostrar diferentes ângulos da obra finalizada.\nMari (off): E depois de todo esse trabalho, olha só o resultado!\nÉ muito legal ver um projeto dessa dimensão finalizado e saber que a nossa equipe fez parte dele."
+    },
+    {
+     "label": "Cena 5 · Encerramento",
+     "text": "Mari: Tem uma grande obra prevista ou em andamento? Vamos conversar sobre como a Premium Grass pode atender o seu projeto!"
+    },
+    {
+     "label": "Texto na tela",
+     "text": "Premium Grass | Fornecimento e instalação de grama para grandes obras."
+    },
+    {
+     "label": "Observação para a Mari",
+     "text": "Selecionar uma obra que tenha bons registros de imagem e compartilhar conosco as informações sobre metragem, variedade utilizada, serviços realizados e particularidades do projeto."
+    }
+   ],
+   "caption": "Hoje compartilhamos um pouco dos bastidores de uma das grandes obras que tivemos a oportunidade de atender!\n\nCada projeto tem suas particularidades e exige planejamento, organização e uma equipe preparada para atender às demandas da obra.\n\nÉ muito gratificante acompanhar o resultado desses projetos e ver a nossa grama fazendo parte de grandes empreendimentos.\n\nEstá à frente de uma obra em Brasília ou região?\n\nEntre em contato com a Premium Grass e conheça nossas soluções de fornecimento e instalação de grama natural."
+  },
+  {
+   "id": "r2",
+   "format": "reels",
+   "n": 2,
+   "title": "Antes e depois",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Imagem: Mostrar a área antes da instalação da grama.\nMari (off): Olhando pra esse espaço assim, você consegue imaginar como ele ficou depois de receber a nossa grama?"
+    },
+    {
+     "label": "Cena 2",
+     "text": "Imagem: Mostrar a grama sendo colhida e carregada no caminhão.\nMari (off): Pra esse projeto, nosso cliente escolheu a grama [variedade], que é uma ótima opção pra ambientes como esse."
+    },
+    {
+     "label": "Cena 3",
+     "text": "Imagem: Revelar a área com a grama instalada, explorando diferentes ângulos.\nMari (off): E conforme os tapetes foram sendo colocados, o espaço começou a ganhar uma cara completamente diferente. E esse foi o resultado! Dá até vontade de aproveitar mais esse espaço, né?"
+    },
+    {
+     "label": "Cena 4 · Encerramento",
+     "text": "Imagem: Comparativo do antes e depois.\nMari (off): Já imaginou como ficaria a sua área de lazer com a nossa grama?"
+    },
+    {
+     "label": "Texto na tela",
+     "text": "Transforme seu espaço com a Premium Grass."
+    },
+    {
+     "label": "Observação para a Mari",
+     "text": "Selecionar um projeto residencial com registros de antes e depois da instalação e confirmar a variedade utilizada."
+    }
+   ],
+   "caption": "Olha só como ficou a área de lazer desse cliente depois de receber a nossa grama!\n\nO antes e depois mostra como a grama natural pode deixar um ambiente muito mais agradável e convidativo.\n\nTem uma área aí na sua casa que você também gostaria de transformar?\n\nEntre em contato com a Premium Grass e solicite seu orçamento!"
+  },
+  {
+   "id": "r3",
+   "format": "reels",
+   "n": 3,
+   "title": "Meme: equipe de plantio",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1",
+     "text": "Imagem: Mari olhando para a câmera, com uma expressão de quem está ouvindo o cliente."
+    },
+    {
+     "label": "Texto na tela",
+     "text": "Cliente: \"Pode deixar que o plantio da grama a gente resolve por aqui mesmo...\""
+    },
+    {
+     "label": "Cena 2",
+     "text": "A imagem vai dando zoom no rosto da Mari até congelar."
+    },
+    {
+     "label": "Textos na tela, um de cada vez",
+     "text": "O plantio vai levar mais tempo do que o previsto. O cronograma vai mudar. Daqui a pouco, a gente vai receber uma ligação."
+    },
+    {
+     "label": "Edição",
+     "text": "Utilizar o áudio do vídeo de referência, sincronizando o zoom e o surgimento das frases."
+    }
+   ],
+   "caption": "Além do fornecimento de grama natural, também contamos com uma equipe de plantio para atender grandes projetos.\n\nAssim, você não precisa se preocupar em administrar mais uma equipe na sua obra.\n\nJá aproveita e inclui a instalação no seu orçamento com a Premium Grass!"
+  },
+  {
+   "id": "r4",
+   "format": "reels",
+   "n": 4,
+   "title": "Meme: Avenida Brasil",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1",
+     "text": "Imagem: Mari atendendo um cliente pelo telefone.\nMari: Então tá! Sua grama tá com a entrega programada pra amanhã. E a irrigação, já tá resolvida?"
+    },
+    {
+     "label": "Texto na tela, representando a resposta do cliente",
+     "text": "\"Ainda não, mas depois a gente vê isso.\""
+    },
+    {
+     "label": "Cena 2",
+     "text": "Mari tira lentamente o telefone da orelha, olha para a câmera e solta um: \"É o quê?\", igual à Carminha, da novela Avenida Brasil."
+    },
+    {
+     "label": "Edição",
+     "text": "Congelar a imagem do rosto da Mari, aplicando o efeito visual e o áudio característicos do final dos capítulos da novela Avenida Brasil."
+    }
+   ],
+   "caption": "A gente ri, mas fica preocupado de verdade, HAHAHA\n\nA irrigação é fundamental para o enraizamento e o desenvolvimento da grama recém-plantada.\n\nPor isso, antes de programar a entrega da sua grama, já deixe tudo organizado para começar a irrigação logo após o plantio, combinado?"
+  },
+  {
+   "id": "r5",
+   "format": "reels",
+   "n": 5,
+   "title": "Quem está por trás da grama que chega até você",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Imagem: Funcionário conduzindo o maquinário pela plantação.\nMari (off): Antes de chegar até você, a nossa grama passa pelas mãos de muita gente."
+    },
+    {
+     "label": "Cena 2",
+     "text": "Imagem: Close das mãos dos funcionários manuseando os tapetes de grama.\nMari (off): Gente que conhece cada cantinho dessa fazenda e acompanha de perto o crescimento da nossa grama."
+    },
+    {
+     "label": "Cena 3",
+     "text": "Imagem: Funcionários trabalhando juntos durante a colheita.\nMari (off): Que tá aqui todos os dias, faça chuva ou faça sol, cuidando de cada detalhe."
+    },
+    {
+     "label": "Cena 4",
+     "text": "Imagem: Funcionários organizando os tapetes no caminhão.\nMari (off): E que trabalha em equipe pra que cada metro quadrado chegue até você com qualidade."
+    },
+    {
+     "label": "Cena 5 · Encerramento",
+     "text": "Imagem: Colaboradores sorrindo, conversando e olhando para a câmera.\nMari (off): Hoje, queremos que você conheça um pouquinho de quem faz tudo isso acontecer. Essa é a nossa equipe!"
+    },
+    {
+     "label": "Texto na tela",
+     "text": "O orgulho de quem cultiva. Premium Grass."
+    }
+   ],
+   "caption": "Quem acompanha a Premium Grass por aqui já conhece um pouquinho da nossa fazenda. Mas hoje queremos dar destaque a quem trabalha nela todos os dias!\n\nSão essas pessoas que acompanham o crescimento da nossa grama, cuidam da produção e fazem parte de cada entrega que realizamos.\n\nTemos muito orgulho da equipe que construímos e do trabalho que realizamos juntos!"
+  },
+  {
+   "id": "r6",
+   "format": "reels",
+   "n": 6,
+   "title": "Como saber se a grama recém-plantada está pegando?",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Imagem: Mari agachada no gramado, segurando delicadamente a extremidade de um tapete de grama.\nMari: Tem um teste bem simples que você pode fazer pra descobrir se a sua grama já começou a pegar!"
+    },
+    {
+     "label": "Cena 2 · O teste",
+     "text": "Imagem: Close da mão da Mari demonstrando o teste.\nMari: Segura a pontinha de um dos tapetes e tenta levantar bem de leve, sem forçar.\nSentiu uma resistência? É um bom sinal! Isso indica que as raízes já estão começando a se fixar no solo."
+    },
+    {
+     "label": "Cena 3 · Outro sinal",
+     "text": "Imagem: Close das folhas novas e do gramado em desenvolvimento.\nMari: Outra coisa que você pode observar é o surgimento de novas folhas. Esse também é um sinal de que a sua grama está se desenvolvendo."
+    },
+    {
+     "label": "Cena 4 · Os cuidados",
+     "text": "Imagem: Mari caminhando ao lado do gramado, intercalando com imagens de irrigação.\nMari: E mesmo percebendo esses sinais, nada de abandonar os cuidados, viu? Continue mantendo a irrigação adequada e evite pisar no gramado enquanto ele estiver se estabelecendo."
+    },
+    {
+     "label": "Cena 5 · Encerramento",
+     "text": "Mari: Já salva esse vídeo pra fazer esse teste depois que plantar a sua grama!"
+    },
+    {
+     "label": "Observação para a Mari",
+     "text": "Validar as orientações técnicas e confirmar se temos alguma área recém-plantada disponível para realizar a demonstração. Caso necessário, um colaborador pode demonstrar o teste enquanto a Mari narra."
+    }
+   ],
+   "caption": "Plantou sua grama recentemente e quer saber se ela está pegando?\n\nFaz esse teste que mostramos no vídeo! Só toma cuidado pra não forçar o tapete, tá?\n\nE não se esqueça de manter a irrigação em dia, principalmente nas primeiras semanas após o plantio.\n\nJá salva essa dica!"
+  },
+  {
+   "id": "r7",
+   "format": "reels",
+   "n": 7,
+   "title": "Já fez seu pedido de grama?",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1",
+     "text": "Close da colheitadeira retirando os tapetes de grama."
+    },
+    {
+     "label": "Cena 2",
+     "text": "Funcionários organizando e empilhando os tapetes."
+    },
+    {
+     "label": "Cena 3",
+     "text": "Detalhes dos tapetes recém-colhidos."
+    },
+    {
+     "label": "Cena 4",
+     "text": "Caminhão sendo carregado."
+    },
+    {
+     "label": "Cena 5",
+     "text": "Imagem do caminhão carregado, pronto para sair da fazenda."
+    },
+    {
+     "label": "Texto na tela durante o vídeo",
+     "text": "Já fez seu pedido de grama? Por aqui, a colheita tá a todo vapor!"
+    },
+    {
+     "label": "Edição",
+     "text": "Estilo ASMR, valorizando os sons reais de cada etapa da operação. Sem música e sem falas."
+    },
+    {
+     "label": "Atenção na captação",
+     "text": "Gravar os sons de cada atividade, evitando conversas e ruídos externos."
+    }
+   ],
+   "caption": "Por aqui, a colheita não para!\n\nProduzimos nossa própria grama e programamos as colheitas de acordo com os pedidos dos nossos clientes.\n\nTá precisando de grama natural em Brasília ou região?\n\nEntre em contato com a nossa equipe, solicite seu orçamento e programe sua entrega!"
+  },
+  {
+   "id": "c1",
+   "format": "carrossel",
+   "n": 1,
+   "title": "Por um mundo mais verde",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Slide 1",
+     "text": "Imagem: Foto ampla de um projeto de cliente com a grama instalada, valorizando o paisagismo e o resultado final.\nSem texto."
+    },
+    {
+     "label": "Slide 2",
+     "text": "Imagem: Outro ângulo do mesmo projeto, destacando a beleza do gramado.\nPor um mundo mais verde."
+    }
+   ],
+   "caption": "Mais verde nos jardins, nas áreas de lazer e nos espaços que fazem parte do nosso dia a dia.\n\nÉ pra isso que cultivamos nossa grama!\n\nPremium Grass. Por um mundo mais verde."
+  },
+  {
+   "id": "c2",
+   "format": "carrossel",
+   "n": 2,
+   "title": "Fornecimento e plantio para grandes obras",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Slide 1 · Capa",
+     "text": "O plantio da grama não precisa atrasar a entrega da sua obra."
+    },
+    {
+     "label": "Slide 2",
+     "text": "Quando o fornecimento e a instalação da grama são contratados separadamente, é preciso conciliar a agenda de dois fornecedores com o cronograma da obra.\nE isso pode dificultar o andamento do projeto."
+    },
+    {
+     "label": "Slide 3",
+     "text": "Com a Premium Grass, você resolve essas duas etapas com uma única empresa.\nTemos produção própria de grama natural e uma equipe de plantio para atender grandes obras."
+    },
+    {
+     "label": "Slide 4",
+     "text": "Da colheita à instalação.\nProgramamos a colheita, a entrega e o plantio de acordo com as demandas do seu projeto, facilitando a organização dessa etapa da obra."
+    },
+    {
+     "label": "Slide 5 · Encerramento",
+     "text": "Menos fornecedores para administrar. Mais praticidade para sua obra.\nSolicite seu orçamento de fornecimento e instalação de grama com a Premium Grass."
+    },
+    {
+     "label": "Direção visual",
+     "text": "Alternar lâminas com fotografias reais das obras atendidas pela Premium Grass e lâminas predominantemente tipográficas, com destaque para as frases principais, seguindo a identidade visual da marca."
+    }
+   ],
+   "caption": "Quem administra uma grande obra sabe o desafio que é conciliar a agenda de tantos fornecedores, né?\n\nAqui na Premium Grass, você pode contratar o fornecimento e o plantio da grama com a mesma empresa, facilitando a organização do cronograma da sua obra.\n\nAtendemos grandes projetos em Brasília e região!\n\nEntre em contato com a nossa equipe e solicite seu orçamento."
+  },
+  {
+   "id": "c3",
+   "format": "carrossel",
+   "n": 3,
+   "title": "Qual dessas gramas combina com o seu espaço?",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Slide 1 · Capa",
+     "text": "Qual dessas gramas combina com o seu espaço?\nConheça três variedades e descubra qual faz mais sentido para o seu projeto."
+    },
+    {
+     "label": "Slide 2 · Grama Esmeralda",
+     "text": "Tem um jardim que recebe bastante sol?\nCom folhas finas e aparência uniforme, a grama Esmeralda é uma ótima opção para jardins residenciais e projetos paisagísticos em áreas ensolaradas."
+    },
+    {
+     "label": "Slide 3 · Grama São Carlos",
+     "text": "Seu jardim recebe sombra durante parte do dia?\nA grama São Carlos possui folhas mais largas e apresenta maior tolerância à meia-sombra."
+    },
+    {
+     "label": "Slide 4 · Grama Batatais",
+     "text": "Precisa cobrir uma área extensa e ensolarada?\nA grama Batatais é uma variedade rústica, muito utilizada em taludes, áreas rurais e margens de rodovias."
+    },
+    {
+     "label": "Direção visual",
+     "text": "Utilizar fotos reais de cada variedade aplicada nos respectivos ambientes, permitindo que o público visualize as diferenças."
+    }
+   ],
+   "caption": "Tá em dúvida sobre qual grama colocar no seu projeto?\n\nAntes de escolher, é importante observar as características do local, principalmente a incidência de sol e a finalidade da área.\n\nAqui na Premium Grass, produzimos grama Esmeralda, São Carlos e Batatais.\n\nSe você ainda não sabe qual escolher, chama a nossa equipe! Vamos te ajudar a encontrar a variedade mais indicada para o seu espaço."
+  },
+  {
+   "id": "y1",
+   "format": "youtube",
+   "n": 1,
+   "title": "Quando cortar a grama pela primeira vez após o plantio?",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Título",
+     "text": "Quando cortar a grama pela primeira vez após o plantio?"
+    },
+    {
+     "label": "Thumbnail",
+     "text": "JÁ POSSO CORTAR A GRAMA?"
+    },
+    {
+     "label": "Formato",
+     "text": "Mari sentada, falando diretamente para a câmera, com imagens de apoio do banco de arquivos."
+    },
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Mari: Você acabou de plantar sua grama, ela já começou a crescer e você tá na dúvida se pode fazer o primeiro corte?\nHoje eu vou te explicar como identificar o momento certo de fazer esse corte e quais cuidados você precisa ter pra não prejudicar o desenvolvimento do seu gramado."
+    },
+    {
+     "label": "Cena 2 · Quanto tempo devo esperar?",
+     "text": "Mari: De maneira geral, o primeiro corte pode acontecer entre 20 e 30 dias após o plantio.\nMas esse prazo pode variar de acordo com a variedade da grama, as condições climáticas e os cuidados que você teve após o plantio.\nMais importante do que contar os dias é observar se a sua grama já está bem enraizada."
+    },
+    {
+     "label": "Cena 3 · Como saber se a grama está pronta?",
+     "text": "Mari: Tem um teste bem simples que você pode fazer aí na sua casa.\nSegure delicadamente a extremidade de um dos tapetes e tente levantá-lo, sem forçar.\nSe a grama estiver firme e oferecer resistência, é um bom sinal de que as raízes já estão se fixando no solo.\nAgora, se o tapete ainda estiver soltando com facilidade, é melhor esperar mais um pouquinho."
+    },
+    {
+     "label": "Edição",
+     "text": "Aproveitar as imagens do Reel 06, em que a Mari demonstra esse teste."
+    },
+    {
+     "label": "Cena 4 · Qual altura devo cortar?",
+     "text": "Mari: Outro cuidado importante é não cortar a grama muito baixa, principalmente nesse primeiro corte.\nUma recomendação é não retirar mais do que um terço da altura das folhas de uma só vez.\nE lembre-se de respeitar a altura de corte indicada para a variedade de grama que você tem aí na sua casa."
+    },
+    {
+     "label": "Cena 5 · Cuidados durante o primeiro corte",
+     "text": "Mari: Antes de começar, confira se a lâmina do cortador está bem afiada e procure fazer o corte com as folhas da grama secas.\nEvite também utilizar equipamentos muito pesados que possam deslocar os tapetes ou prejudicar o gramado recém-plantado.\nE depois do corte, continue mantendo os cuidados com a irrigação."
+    },
+    {
+     "label": "Cena 6 · Encerramento",
+     "text": "Mari: Agora me conta: há quantos dias você plantou a sua grama? Já fez o primeiro corte ou ainda tá esperando?\nSe tiver alguma dúvida, deixa aqui nos comentários!\nE aproveita pra se inscrever no canal da Premium Grass pra acompanhar mais dicas sobre os cuidados com o seu gramado.\nAté o próximo vídeo!"
+    },
+    {
+     "label": "Observações para aprovação e produção",
+     "text": "• Confirmar com a Mari se o intervalo de 20 a 30 dias é adequado para as variedades produzidas pela Premium Grass e validar as demais recomendações técnicas.\n• Aproveitar as imagens do Reel 06 de março para ilustrar o teste de enraizamento.\n• Utilizar imagens do banco de arquivos para ilustrar o corte da grama.\n• Gravar todas as falas da Mari em um único enquadramento."
+    }
+   ],
+   "caption": "Quando cortar a grama pela primeira vez após o plantio?\n\nPlantou sua grama recentemente e está na dúvida sobre quando fazer o primeiro corte?\n\nNeste vídeo, explico como identificar se a sua grama está pronta para ser cortada e quais cuidados você precisa ter nesse momento.\n\nVocê vai aprender:\n• Quanto tempo esperar para fazer o primeiro corte;\n• Como verificar se a grama está bem enraizada;\n• Quais cuidados ter com a altura do corte;\n• O que evitar ao cortar a grama recém-plantada.\n\nA Premium Grass produz grama natural Esmeralda, São Carlos e Batatais, atendendo Brasília e região.\n\nPrecisa de grama para o seu projeto? Entre em contato com a nossa equipe e solicite seu orçamento!\n\nInscreva-se no canal para acompanhar mais dicas sobre grama natural e deixe suas dúvidas aqui nos comentários.",
+   "captionLabel": "Descrição do vídeo"
+  }
+ ]
+}

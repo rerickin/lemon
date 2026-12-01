@@ -1,0 +1,405 @@
+{
+ "client": "Premium Grass",
+ "slug": "premiumgrass",
+ "id": "plano-2027-02",
+ "label": "Fevereiro",
+ "year": "2027",
+ "month": "2027-02",
+ "signature": "",
+ "frequency": [],
+ "formatOrder": [
+  "reels",
+  "carrossel",
+  "youtube"
+ ],
+ "sortBy": "n",
+ "agenda": [],
+ "items": [
+  {
+   "id": "r1",
+   "format": "reels",
+   "n": 1,
+   "title": "Quanto tempo leva para produzir grama?",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Imagem: Mari segurando um tapete de grama nas mãos, no meio da fazenda.\nMari: Esse pedacinho de grama que eu tô segurando aqui levou meses pra ficar pronto. E eu vou te mostrar por quê."
+    },
+    {
+     "label": "Texto na tela",
+     "text": "Quanto tempo leva para produzir grama?"
+    },
+    {
+     "label": "Cena 2 · O tempo de produção",
+     "text": "Imagem: Áreas da fazenda em diferentes estágios de desenvolvimento.\nMari: Olha essas duas áreas aqui da fazenda. Elas estão em fases diferentes de crescimento.\nDependendo da variedade e das condições climáticas, a produção pode levar de [X] a [Y] meses."
+    },
+    {
+     "label": "Cena 3",
+     "text": "Imagem: Irrigação, maquinários, detalhes do solo e equipe trabalhando.\nMari (off): E durante todos esses meses tem muita coisa acontecendo por aqui. Irrigação, manejo, acompanhamento do crescimento... Nossa equipe cuida dessas áreas até que a grama esteja desenvolvida o suficiente pra ser colhida em tapetes."
+    },
+    {
+     "label": "Cena 4 · O momento da colheita",
+     "text": "Imagem: Close da colheitadeira retirando a grama do solo. Mostrar um tapete inteiro sendo levantado.\nMari (off): E olha que interessante: depois de meses de cultivo, a gente consegue retirar a grama do solo assim, em tapetes, que vão ser utilizados em jardins, condomínios e grandes obras."
+    },
+    {
+     "label": "Cena 5 · Encerramento",
+     "text": "Imagem: Mari segurando novamente o tapete de grama, retomando a imagem inicial.\nMari: Agora, da próxima vez que você passar por um gramado, lembra que cada pedacinho dele pode ter levado meses pra ser produzido.\nMe conta: você imaginava que demorava tudo isso?"
+    },
+    {
+     "label": "Observação para aprovação",
+     "text": "Mari, confirmar o intervalo de meses necessário para a produção da grama."
+    }
+   ],
+   "caption": "Você já parou pra pensar em quanto tempo leva para produzir um tapete de grama?\n\nAntes de chegar ao seu jardim, a grama passa por meses de cultivo, manejo e acompanhamento da nossa equipe.\n\nE hoje a gente te mostrou um pouquinho desse trabalho que acontece aqui na fazenda da Premium Grass!\n\nE aí, você imaginava que a produção de grama natural levava esse tempo?"
+  },
+  {
+   "id": "r2",
+   "format": "reels",
+   "n": 2,
+   "title": "Olha o que fizemos nesse espaço!",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Imagem: Tela dividida, com a Mari na parte inferior e a foto do espaço antes da instalação na parte superior.\nMari: Essa era a área de um dos nossos clientes antes de receber a nossa grama. Guarda bem essa imagem, porque eu quero te mostrar como ela ficou!"
+    },
+    {
+     "label": "Cena 2 · O projeto",
+     "text": "Imagem: Mostrar outros ângulos do espaço antes da instalação.\nMari: Pra esse projeto, utilizamos a grama [variedade], principalmente por [motivo da escolha]."
+    },
+    {
+     "label": "Cena 3 · A transformação",
+     "text": "Imagem: Revelar as fotos ou vídeos do espaço com a grama instalada.\nMari: E olha só como ficou!\nFaz muita diferença colocar grama, né?"
+    },
+    {
+     "label": "Cena 4 · Encerramento",
+     "text": "Imagem: Alternar entre o antes e o depois para valorizar o resultado.\nMari: E aí, já imaginou uma transformação dessas no seu espaço?\nSe você também tá pensando em colocar grama, chama a gente aqui na Premium Grass!"
+    },
+    {
+     "label": "Edição",
+     "text": "Utilizar o formato de tela dividida durante o vídeo, com transições entre as imagens e destaque para a revelação do resultado."
+    },
+    {
+     "label": "Observação para aprovação",
+     "text": "Selecionar o projeto que será apresentado, separar as imagens de antes e depois e confirmar a variedade utilizada e o motivo da escolha."
+    }
+   ],
+   "caption": "Às vezes, fica difícil imaginar o resultado de um projeto quando tudo ainda é terra, né?\n\nMas olha só a diferença que a grama natural fez nessa área de um dos nossos clientes!\n\nÉ muito legal acompanhar essas transformações e saber que a grama que produzimos aqui na fazenda faz parte de tantos projetos.\n\nE você, já tem uma área em mente que gostaria de transformar?\n\nEntre em contato com a Premium Grass e peça seu orçamento!"
+  },
+  {
+   "id": "r3",
+   "format": "reels",
+   "n": 3,
+   "title": "Qual grama eu escolheria pra esse espaço?",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Imagem: Mari utilizando o efeito de tela verde, com a foto do ambiente ao fundo.\nMari: Se eu fosse colocar grama nesse espaço aqui, qual variedade eu escolheria?\nVem que eu vou te explicar!"
+    },
+    {
+     "label": "Cena 2 · Análise do ambiente",
+     "text": "Imagem: Mari apontando para detalhes da foto.\nMari: A primeira coisa que eu observaria aqui é [característica do ambiente].\nTambém levaria em consideração [outro fator relevante para a escolha]."
+    },
+    {
+     "label": "Cena 3 · A escolha",
+     "text": "Mari: Considerando essas características, eu escolheria a grama [variedade], porque [explicação da escolha].\nImagem: Inserir imagens da variedade de grama escolhida, mostrando suas características."
+    },
+    {
+     "label": "Cena 4 · Encerramento",
+     "text": "Mari: Quer que eu faça essa análise do seu espaço também?\nDeixa uma foto aqui nos comentários! Quem sabe ela não aparece no próximo vídeo?"
+    },
+    {
+     "label": "Edição",
+     "text": "Utilizar o efeito de tela verde, destacando os detalhes do ambiente conforme a Mari explica cada característica."
+    }
+   ],
+   "caption": "Antes de indicar uma variedade de grama para um cliente, tem alguns detalhes que eu sempre procuro observar.\n\nE hoje resolvi compartilhar um pouquinho desse processo com vocês, mostrando como eu faria essa escolha na prática.\n\nSerá que você escolheria a mesma grama que eu? Me conta aqui nos comentários!"
+  },
+  {
+   "id": "r4",
+   "format": "reels",
+   "n": 4,
+   "title": "Sua obra é grande? Nossa estrutura também!",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Imagem: Mari no meio da plantação. Assim que ela começa a falar, o drone sobe e revela a extensão da fazenda.\nMari: Quer ter uma ideia da estrutura que existe por trás do fornecimento de grama para uma grande obra? Olha o tamanho disso aqui!"
+    },
+    {
+     "label": "Cena 2 · A dimensão",
+     "text": "Imagem: Imagens aéreas amplas, mostrando diferentes áreas de produção.\nMari (off): Toda essa estrutura que você tá vendo faz parte da produção própria da Premium Grass, aqui em Brasília.\nÉ daqui que sai a grama que atende desde jardins residenciais até grandes empreendimentos."
+    },
+    {
+     "label": "Cena 3 · A capacidade operacional",
+     "text": "Imagem: Maquinários em funcionamento, equipe trabalhando e caminhões carregados.\nMari (off): Quando a gente fala de uma obra que precisa de milhares de metros quadrados de grama, estamos falando de uma operação que envolve produção, equipe, maquinário e logística.\nE toda essa estrutura permite que a gente atenda projetos de grande porte."
+    },
+    {
+     "label": "Cena 4 · Da fazenda à obra",
+     "text": "Imagem: Equipe realizando a instalação e imagens de grandes projetos atendidos.\nMari (off): E nosso trabalho também pode continuar lá na obra, com uma equipe própria responsável pela instalação da grama."
+    },
+    {
+     "label": "Cena 5 · Encerramento",
+     "text": "Imagem: Mari na fazenda, com a extensão da plantação ao fundo.\nMari: Se você está à frente de um grande projeto em Brasília ou região, venha conhecer de perto a estrutura da Premium Grass. Vamos conversar sobre a sua próxima obra?"
+    },
+    {
+     "label": "Texto na tela",
+     "text": "Premium Grass | Produção própria, fornecimento e instalação de grama natural."
+    },
+    {
+     "label": "Orientação de gravação",
+     "text": "Aproveitar o mesmo momento para gravar a abertura e o encerramento da Mari na plantação."
+    }
+   ],
+   "caption": "Quem está à frente de uma grande obra sabe a importância de contar com fornecedores que tenham estrutura para atender às demandas do projeto.\n\nE é por isso que fazemos questão de mostrar de perto como funciona a nossa operação.\n\nMais do que conhecer a qualidade da nossa grama, queremos que você conheça a estrutura e a equipe que estão por trás de cada fornecimento.\n\nTem um empreendimento em andamento ou uma obra prevista em Brasília e região?\n\nVenha conhecer a Premium Grass! Será um prazer conversar sobre o seu projeto."
+  },
+  {
+   "id": "r5",
+   "format": "reels",
+   "n": 5,
+   "title": "Colhendo o melhor da nossa fazenda para o seu projeto",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1",
+     "text": "Imagem aérea da plantação, mostrando a extensão da área verde."
+    },
+    {
+     "label": "Cena 2",
+     "text": "Close da colheitadeira em funcionamento, retirando os tapetes de grama."
+    },
+    {
+     "label": "Cena 3",
+     "text": "Detalhes dos tapetes recém-colhidos, valorizando a textura e a aparência da grama."
+    },
+    {
+     "label": "Cena 4",
+     "text": "Funcionários organizando e empilhando os tapetes."
+    },
+    {
+     "label": "Cena 5",
+     "text": "Imagem ampla da colheita acontecendo na fazenda."
+    },
+    {
+     "label": "Texto na tela durante o vídeo",
+     "text": "Colhendo o melhor da nossa fazenda para o seu projeto."
+    },
+    {
+     "label": "Edição",
+     "text": "Utilizar uma música em alta, com cortes sincronizados e alternância entre imagens aéreas, planos abertos e detalhes da colheita.\nVídeo sem falas e sem a participação da Mari."
+    }
+   ],
+   "caption": "É assim que começa a transformação de muitos jardins e grandes projetos em Brasília e região!\n\nAqui na Premium Grass, cultivamos nossa própria grama e programamos as colheitas de acordo com os pedidos dos nossos clientes.\n\nQuer receber a grama da nossa fazenda no seu projeto?\n\nEntre em contato com a nossa equipe e solicite seu orçamento!"
+  },
+  {
+   "id": "r6",
+   "format": "reels",
+   "n": 6,
+   "title": "POV: você descobriu de onde vem a grama do seu futuro jardim",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1",
+     "text": "Imagem da chegada à fazenda, como se o espectador estivesse entrando na propriedade."
+    },
+    {
+     "label": "Cena 2",
+     "text": "Imagens aéreas revelando a extensão da plantação."
+    },
+    {
+     "label": "Cena 3",
+     "text": "Imagens caminhando entre as áreas de produção, na perspectiva de quem está conhecendo a fazenda."
+    },
+    {
+     "label": "Cena 4",
+     "text": "Close da grama, valorizando sua textura e tonalidade."
+    },
+    {
+     "label": "Cena 5",
+     "text": "Imagem aérea ampla da fazenda."
+    },
+    {
+     "label": "Texto na tela durante o vídeo",
+     "text": "POV: você descobriu de onde vem a grama do seu futuro jardim."
+    },
+    {
+     "label": "Edição",
+     "text": "Utilizar uma música em alta, com transições suaves entre as imagens. Vídeo sem falas."
+    }
+   ],
+   "caption": "Já imaginou conhecer o lugar onde a grama do seu futuro jardim é cultivada?\n\nPra quem ainda não conhece, essa é a nossa fazenda, aqui em Brasília!\n\nÉ essa a vista que a gente tem todos os dias por aqui. Linda, né?"
+  },
+  {
+   "id": "r7",
+   "format": "reels",
+   "n": 7,
+   "title": "Quando a menina do marketing chega",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1",
+     "text": "Mostrar os funcionários trabalhando na colheita da grama."
+    },
+    {
+     "label": "Texto na tela",
+     "text": "Quando você tem 1.000 m² de grama pra colher e a menina do marketing chega pedindo vídeo:"
+    },
+    {
+     "label": "Cena 2",
+     "text": "Os dois funcionários descem da colheitadeira, fazem um toque de mãos e uma gracinha para a câmera."
+    },
+    {
+     "label": "Edição",
+     "text": "Utilizar uma música em alta."
+    }
+   ],
+   "caption": "E é por isso que a gente precisa do seu engajamento, tá?\n\nA gente se esforça! Planta, colhe, entrega e ainda tem carisma pra gravar, HAHAHAH"
+  },
+  {
+   "id": "c1",
+   "format": "carrossel",
+   "n": 1,
+   "title": "Vai investir em um gramado?",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Slide 1 · Capa",
+     "text": "Vai investir em um gramado?\n3 detalhes que você não pode ignorar na hora da compra."
+    },
+    {
+     "label": "Slide 2 · Primeiro",
+     "text": "Observe a integridade dos tapetes.\nA grama deve chegar com os tapetes inteiros, bem cortados e organizados.\nEssas características mostram o cuidado durante a colheita e o transporte, além de facilitarem a instalação."
+    },
+    {
+     "label": "Slide 3 · Segundo",
+     "text": "Olhe também a parte de baixo da grama.\nA camada de solo precisa ter uma espessura adequada, preservando as raízes do tapete e favorecendo o enraizamento após o plantio."
+    },
+    {
+     "label": "Slide 4 · Terceiro",
+     "text": "Conheça a origem da grama que você está comprando.\nComprar diretamente de quem produz permite conhecer melhor as condições de cultivo e os cuidados que a grama recebe até a colheita.\nAqui na Premium Grass, temos produção própria e acompanhamos de perto todo esse processo."
+    },
+    {
+     "label": "Slide 5 · Encerramento",
+     "text": "Seu próximo gramado merece esse cuidado desde a compra.\nSalve este conteúdo para lembrar desses três detalhes quando for comprar grama."
+    }
+   ],
+   "caption": "Na hora de comprar grama natural, você sabe o que observar além do preço?\n\nAlguns detalhes que passam despercebidos durante a compra podem fazer diferença na instalação e no desenvolvimento do seu gramado.\n\nE lembre-se: conhecer a procedência da grama que você está comprando também é importante.\n\nAqui na Premium Grass, você compra direto de quem produz!\n\nSalve este post para consultar quando precisar."
+  },
+  {
+   "id": "c2",
+   "format": "carrossel",
+   "n": 2,
+   "title": "Sua grama pode morrer por causa disso!",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Slide 1 · Capa",
+     "text": "Sua grama pode morrer por causa disso!"
+    },
+    {
+     "label": "Slide 2",
+     "text": "Cortar a grama muito baixa.\nRetirar uma quantidade excessiva de folhas de uma só vez enfraquece a grama e prejudica sua recuperação."
+    },
+    {
+     "label": "Slide 3",
+     "text": "Deixar objetos sobre o gramado por muito tempo.\nPiscinas infláveis, lonas e outros objetos podem bloquear a luz solar e comprometer o desenvolvimento da grama."
+    },
+    {
+     "label": "Slide 4",
+     "text": "Aplicar produtos sem orientação.\nO uso inadequado de herbicidas e fertilizantes pode causar queimaduras e até matar a grama."
+    },
+    {
+     "label": "Slide 5",
+     "text": "Não respeitar a necessidade de luz solar da variedade escolhida.\nCada tipo de grama tem suas características. Em locais com iluminação insuficiente, o gramado pode enfraquecer e apresentar falhas."
+    },
+    {
+     "label": "Slide 6 · Encerramento",
+     "text": "Cuidar da grama também é saber o que não fazer!\nCompartilhe este conteúdo com alguém que precisa dessas dicas."
+    }
+   ],
+   "caption": "Na tentativa de cuidar do gramado, você pode estar fazendo justamente o contrário!\n\nAlguns hábitos do dia a dia podem prejudicar a saúde da grama e, dependendo da situação, até causar a perda do gramado.\n\nPor isso, vale ficar de olho nesses quatro erros que mostramos no carrossel.\n\nE aí, você já cometeu algum deles sem saber?\n\nCompartilhe este post com quem também tem grama em casa!"
+  },
+  {
+   "id": "c3",
+   "format": "carrossel",
+   "n": 3,
+   "title": "Funcionamento durante o Carnaval",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Slide 1 · Capa",
+     "text": "Vai precisar de grama durante o Carnaval?\nConfira como será o nosso funcionamento durante o feriado e programe seu pedido!"
+    },
+    {
+     "label": "Slide 2",
+     "text": "Funcionamento da Premium Grass durante o Carnaval\n• 08/02 — Segunda-feira: [confirmar]\n• 09/02 — Terça-feira: [confirmar]\n• 10/02 — Quarta-feira: [confirmar]\nPrecisa receber sua grama nesse período?\nEntre em contato com a nossa equipe e programe sua entrega com antecedência!"
+    }
+   ],
+   "caption": "O Carnaval está chegando! Se você pretende colocar grama nesse período, já vale se organizar.\n\nConfira no carrossel como será o funcionamento da Premium Grass durante o feriado.\n\nEntre em contato com a nossa equipe e programe seu pedido com antecedência!\n\nDesejamos a todos um ótimo Carnaval!"
+  },
+  {
+   "id": "y1",
+   "format": "youtube",
+   "n": 1,
+   "title": "Cobertura de gramado: areia ou terra? Aprenda como fazer corretamente.",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Texto da thumbnail",
+     "text": "AREIA OU TERRA?"
+    },
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Mari: Na hora de fazer a cobertura do gramado, você deve utilizar areia ou terra?\nEssa é uma dúvida bastante comum, e escolher o material errado pode acabar prejudicando a sua grama.\nHoje eu vou te explicar pra que serve a cobertura do gramado e mostrar como fazer esse procedimento corretamente."
+    },
+    {
+     "label": "Cena 2 · Para que serve a cobertura?",
+     "text": "Imagem: Detalhes de um gramado e de pequenas irregularidades na superfície.\nMari (off): A cobertura do gramado é uma técnica que consiste em distribuir uma fina camada de material sobre a grama.\nQuando bem executada, ela pode ajudar a corrigir pequenas irregularidades na superfície e, dependendo do material utilizado, contribuir para melhorar as condições do solo.\nÉ um procedimento que também pode ser associado à aeração do gramado, que já ensinamos aqui no canal."
+    },
+    {
+     "label": "Edição",
+     "text": "Inserir card direcionando para o vídeo sobre aeração."
+    },
+    {
+     "label": "Cena 3 · Areia ou terra?",
+     "text": "Imagem: Mostrar os dois materiais separadamente, destacando suas características.\nMari: Mas afinal, quando utilizar areia e quando utilizar terra?\nVamos imaginar que o seu gramado tenha algumas ondulações, com pequenos desníveis que dificultam até mesmo o corte da grama.\nNesse caso, podemos utilizar areia lavada média para preencher esses pequenos desníveis e ajudar a deixar a superfície do gramado mais uniforme.\nAgora, se a sua intenção é melhorar a qualidade de um solo pobre em matéria orgânica, uma cobertura com composto orgânico bem curtido pode ser mais interessante. Esse material ajuda o solo a reter umidade e contribui para a disponibilidade de nutrientes.\nEm alguns casos, também é possível utilizar uma mistura de materiais.\nMas atenção: isso não significa que você pode utilizar qualquer areia ou qualquer terra.\nSe você colocar uma terra muito argilosa, por exemplo, ela pode formar uma camada compactada sobre o gramado. E utilizar areia inadequada também pode prejudicar a passagem da água pelo solo.\nPor isso, antes de escolher o material, você precisa entender duas coisas: como é o solo que você tem aí e o que pretende melhorar no seu gramado.\nSe tiver dúvidas, procure uma orientação profissional antes de fazer a cobertura."
+    },
+    {
+     "label": "Observação para a Mari",
+     "text": "A areia lavada média é a mais indicada para esse procedimento? Confirmar o tipo de areia recomendado ou ajustar essa informação no roteiro."
+    },
+    {
+     "label": "Cena 4 · Preparação do gramado",
+     "text": "Imagem: Funcionário realizando a preparação da área.\nMari (off): Antes de começar, faça o corte da grama, respeitando a altura recomendada para a variedade que você tem.\nRetire as folhas secas e os resíduos que estiverem acumulados na superfície.\nSe o solo estiver compactado, pode ser necessário realizar a aeração antes da cobertura."
+    },
+    {
+     "label": "Cena 5 · Como fazer a cobertura na prática",
+     "text": "Imagem: Funcionário distribuindo o material sobre o gramado.\nMari (off): Com o gramado preparado, comece distribuindo pequenas quantidades do material pela superfície.\nDepois, utilize um rastelo apropriado para espalhar esse material de maneira uniforme.\nE aqui vai um cuidado muito importante: não cubra completamente as folhas da grama.\nA camada precisa ser fina, permitindo que a grama continue recebendo luz solar.\nImagem: Mostrar de perto como deve ficar o gramado após a distribuição do material."
+    },
+    {
+     "label": "Cena 6 · Cuidados após a cobertura",
+     "text": "Imagem: Mostrar a irrigação e o resultado do procedimento.\nMari (off): Depois de finalizar a cobertura, mantenha os cuidados com a irrigação, considerando as condições climáticas e a umidade do solo.\nNos próximos dias, acompanhe o desenvolvimento da grama.\nE lembre-se: a cobertura não resolve todos os problemas do gramado. Antes de realizar qualquer procedimento, é importante entender o que realmente está acontecendo com a sua grama."
+    },
+    {
+     "label": "Cena 7 · Encerramento",
+     "text": "Mari: Gostou desse tutorial? Me conta aqui nos comentários qual outro procedimento você gostaria de aprender a fazer no seu gramado.\nE se você ainda não assistiu ao nosso vídeo sobre aeração, vou deixar o link aqui na descrição.\nSe inscreva no canal da Premium Grass pra acompanhar os próximos tutoriais.\nAté o próximo vídeo!"
+    }
+   ],
+   "caption": "Cobertura de gramado: areia ou terra? Aprenda como fazer corretamente.\n\nVocê sabe qual material utilizar na hora de fazer a cobertura do seu gramado?\n\nNeste tutorial, explico para que serve esse procedimento, quais cuidados você precisa ter na escolha do material e como fazer a cobertura na prática, sem prejudicar a sua grama.\n\nVocê vai aprender:\n• Para que serve a cobertura do gramado;\n• Quando utilizar areia ou materiais orgânicos;\n• Como preparar o gramado;\n• Como distribuir o material corretamente;\n• Quais cuidados ter após a cobertura.\n\nAssista também ao nosso tutorial sobre aeração de gramado:\n\nhttps://youtu.be/_42cxu8IP-4?si=RFUd5xEHirRL_cc1\n\nA Premium Grass produz grama natural Esmeralda, São Carlos e Batatais, atendendo Brasília e região.\n\nPrecisa de grama para o seu projeto? Entre em contato com a nossa equipe e solicite seu orçamento!\n\nInscreva-se no canal e conta pra gente nos comentários: qual outro tutorial você gostaria de assistir por aqui?",
+   "captionLabel": "Descrição do vídeo"
+  }
+ ]
+}
