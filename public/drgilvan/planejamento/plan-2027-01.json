@@ -1,0 +1,398 @@
+{
+ "client": "Dr. Gilvan",
+ "slug": "drgilvan",
+ "id": "plano-2027-01",
+ "label": "Janeiro",
+ "year": "2027",
+ "month": "2027-01",
+ "signature": "Dr. Gilvan Alves – Médico Dermatologista\nCRM: 7940-DF | RQE 2879 | CBOS: 225135",
+ "frequency": [],
+ "formatOrder": [
+  "reels",
+  "youtube"
+ ],
+ "agenda": [],
+ "sortBy": "n",
+ "items": [
+  {
+   "id": "r1",
+   "format": "reels",
+   "n": 1,
+   "title": "LinearZ: flacidez dos braços",
+   "date": "2027-01-08",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Abertura (gancho inicial)",
+     "text": "Você deixou de usar regata por causa da flacidez dos braços?"
+    },
+    {
+     "label": "Desenvolvimento",
+     "text": "(Inserir imagens ilustrativas de flacidez na região interna dos braços.)\nCom o passar dos anos, a perda de colágeno faz com que a pele perca firmeza. E os braços são uma das regiões em que essa alteração pode ficar bastante evidente.\n\n(Inserir imagens do LinearZ sendo aplicado nos braços de uma paciente.)\nAqui na clínica, uma das tecnologias que utilizamos para tratar essa flacidez é o LinearZ.\nPor meio do ultrassom microfocado, conseguimos estimular a produção de colágeno e melhorar progressivamente a firmeza da pele, sem cirurgia, nos casos bem indicados."
+    },
+    {
+     "label": "Fechamento",
+     "text": "Quer saber se essa tecnologia é indicada para o seu caso? Comente QUERO."
+    }
+   ],
+   "caption": "A flacidez dos braços é uma das queixas que recebo no consultório, especialmente no verão.\nCom o LinearZ, podemos estimular a produção de colágeno e melhorar progressivamente a firmeza da pele, sem cirurgia, quando bem indicado.\n\nQuer entender se esse tratamento faz sentido para o seu caso? Comente QUERO."
+  },
+  {
+   "id": "r2",
+   "format": "reels",
+   "n": 2,
+   "title": "Tratamento de manchas",
+   "date": "2027-01-20",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Abertura (gancho inicial)",
+     "text": "Manchas nas mãos, manchas no colo, manchas no rosto…\nSe essas manchas te incomodam, presta atenção neste vídeo.\n(As imagens das manchas aparecem na tela conforme o doutor fala.)"
+    },
+    {
+     "label": "Desenvolvimento",
+     "text": "(A imagem do doutor diminui e entra no formato greenscreen.)\nVocê não precisa se conformar com essas manchas. Hoje, temos tecnologias que podem proporcionar excelentes resultados de clareamento.\n\n(Inserir imagens das tecnologias e dos resultados de pacientes da clínica.)\nCom tecnologias como o laser Spectra e a Luz Intensa Pulsada, podemos desenvolver protocolos personalizados e alcançar resultados como este."
+    },
+    {
+     "label": "Fechamento",
+     "text": "Quer tratar essas manchas? Comente TRATAMENTO que vamos te chamar no direct."
+    }
+   ],
+   "caption": "Manchas nas mãos, no colo ou no rosto? Saiba que existem tecnologias que podem ajudar a clareá-las e melhorar a uniformidade da pele.\nAqui na clínica, contamos com diferentes tecnologias que podem ser associadas em protocolos personalizados, respeitando as características de cada mancha.\n\nQuer entender qual tratamento faz sentido para o seu caso? Comente TRATAMENTO que vamos te chamar no direct."
+  },
+  {
+   "id": "r3",
+   "format": "reels",
+   "n": 3,
+   "title": "Discovery Pico: cicatrizes",
+   "date": "2027-01-15",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Abertura (gancho inicial)",
+     "text": "Tem uma cicatriz há anos e acha que não tem mais o que fazer por ela?"
+    },
+    {
+     "label": "Desenvolvimento",
+     "text": "(Inserir imagens de diferentes cicatrizes.)\nMesmo uma cicatriz antiga pode apresentar melhora na textura e na aparência com o tratamento adequado.\n\n(Inserir imagens do Discovery Pico em funcionamento com a ponteira fracionada.)\nUma das tecnologias que utilizamos aqui na clínica é o Discovery Pico, um laser de picossegundos que, com a ponteira adequada, estimula a remodelação do colágeno e ajuda a melhorar a textura da pele.\n\nCada cicatriz tem características diferentes. Por isso, a escolha da tecnologia e dos parâmetros do laser faz toda a diferença no tratamento."
+    },
+    {
+     "label": "Fechamento",
+     "text": "Tem uma cicatriz que te incomoda até hoje? Marque sua avaliação pelo link da bio."
+    }
+   ],
+   "caption": "O tempo não precisa ser um impedimento para tratar uma cicatriz.\nCom o Discovery Pico, podemos estimular a remodelação do colágeno, melhorar a textura da pele e suavizar a aparência de determinadas cicatrizes.\nTudo começa com uma avaliação individualizada para definir a melhor estratégia de tratamento.\n\nAgende sua avaliação pelo link da bio."
+  },
+  {
+   "id": "r4",
+   "format": "reels",
+   "n": 4,
+   "title": "Discovery Pico: remoção de tatuagem",
+   "date": "2027-01-26",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Abertura (gancho inicial)",
+     "text": "Essa tatuagem, essa aqui e essa outra têm algo em comum…\n(Dr. Gilvan em tela cheia. Surgem imagens de três tatuagens diferentes, em sequência.)"
+    },
+    {
+     "label": "Desenvolvimento",
+     "text": "Todas foram tratadas aqui na clínica com o Discovery Pico.\n\n(Cortes rápidos mostrando o equipamento, a ponteira e os disparos do laser sobre a tatuagem.)\nEssa tecnologia utiliza pulsos ultrarrápidos para fragmentar o pigmento da tatuagem, permitindo que o próprio organismo o elimine gradualmente.\n\n(Mostrar novamente os antes e depois, dando destaque à evolução das tatuagens.)\nCada tatuagem exige uma estratégia diferente. A cor, a profundidade e a quantidade de pigmento influenciam diretamente no tratamento."
+    },
+    {
+     "label": "Fechamento",
+     "text": "Se remover essa tatuagem está na sua lista de metas para 2027, agende a sua avaliação pelo link da bio."
+    }
+   ],
+   "caption": "Tem uma tatuagem que já não representa mais quem você é?\nCom o Discovery Pico, podemos realizar um tratamento personalizado para a remoção de tatuagens, respeitando as características da pele e do pigmento.\nSe remover essa tatuagem está entre as suas metas para 2027, dê esse primeiro passo.\n\nAgende sua avaliação pelo link da bio."
+  },
+  {
+   "id": "r5",
+   "format": "reels",
+   "n": 5,
+   "title": "Morpheus8 + LinearZ",
+   "date": "2027-01-18",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Abertura (gancho inicial)",
+     "text": "Você não quer outro rosto. Quer o seu, só que mais firme, né?\n(Dr. Gilvan olhando para a câmera.)"
+    },
+    {
+     "label": "Desenvolvimento",
+     "text": "Com o passar dos anos, a pele perde colágeno, o contorno facial fica menos definido e as linhas finas começam a ficar mais evidentes e a textura da pele vira um incômodo que você nem tinha antes.\n\n(Inserir imagens da aplicação do LinearZ.)\nCom o LinearZ, conseguimos atuar em diferentes profundidades, estimulando a produção de colágeno e trabalhando a sustentação facial.\n\n(Transição para imagens da aplicação do Morpheus8.)\nJá com o Morpheus8, uma radiofrequência microagulhada, conseguimos trabalhar a firmeza, a textura e a qualidade da pele.\nA associação dessas tecnologias, quando bem indicada, nos permite tratar diferentes sinais do envelhecimento de forma complementar."
+    },
+    {
+     "label": "Fechamento",
+     "text": "Se é esse tipo de rejuvenescimento que você procura, agende sua avaliação pelo link da bio."
+    }
+   ],
+   "caption": "Rejuvenescer sem perder a naturalidade é possível.\nA associação do LinearZ com o Morpheus8, quando bem indicada, permite trabalhar diferentes profundidades da pele, estimulando o colágeno e melhorando a firmeza, a textura e o contorno facial.\nO segredo está na escolha de tratamentos que respeitem seus traços e as necessidades da sua pele.\n\nSe é esse tipo de rejuvenescimento que você procura, agende sua avaliação pelo link da bio."
+  },
+  {
+   "id": "r6",
+   "format": "reels",
+   "n": 6,
+   "title": "Você tem medo de fazer preenchimento?",
+   "date": "2027-01-13",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Abertura (gancho inicial)",
+     "text": "Aposto que você quer envelhecer assim... e não assim. Mas pouca gente fala sobre o que pode fazer tanta diferença nesses resultados.\n(Inserir os dois grupos de celebridades nas laterais da tela, conforme a fala do médico.)"
+    },
+    {
+     "label": "Desenvolvimento",
+     "text": "Quando vemos um rosto com excesso de volume, existem pelo menos três erros que podem contribuir para esse resultado que tanta gente tem medo de ter.\n(Inserir uma foto de algum famoso que teve um preenchimento que não ficou tão bom.)\n\nPrimeiro: utilizar uma quantidade excessiva de preenchedor.\nSegundo: fazer reaplicações frequentes, utilizando o preenchimento como única ferramenta para tratar os sinais do envelhecimento.\nTerceiro: o paciente se acostumar com aquele volume, perder a referência de como era antes e não ter um profissional que saiba estabelecer limites.\n\nVocê não precisa ter medo do ácido hialurônico. Quando bem indicado, ele é um excelente aliado na gestão do envelhecimento.\nMas nem tudo se resolve com preenchimento. Existem tecnologias, bioestimuladores e outras estratégias que podemos associar.\n(Inserir imagens de aplicações de ácido hialurônico na Aepit, se houver.)"
+    },
+    {
+     "label": "Fechamento",
+     "text": "Um bom profissional não precisa apenas saber onde preencher. Precisa saber quando não preencher. Você tem vontade de fazer preenchimento, mas tem medo de perder a naturalidade? Me conta aqui nos comentários."
+    }
+   ],
+   "caption": "Você tem medo de fazer preenchimento e perder a naturalidade?\nO ácido hialurônico, quando bem indicado, pode ser um grande aliado na gestão do envelhecimento.\nO problema está nos excessos, nas aplicações sem planejamento e na tentativa de resolver tudo com uma única ferramenta.\nUm bom profissional não precisa apenas saber onde preencher. Precisa saber quando não preencher.\n\nE você, tem medo de fazer preenchimento? Me conta nos comentários!"
+  },
+  {
+   "id": "r7",
+   "format": "reels",
+   "n": 7,
+   "title": "Queimadura solar",
+   "date": "2027-01-22",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "React em greenscreen.\n(Dr. Gilvan aponta para a imagem de costas intensamente avermelhadas pela exposição solar.)"
+    },
+    {
+     "label": "Abertura (gancho inicial)",
+     "text": "Você sabe que essa vermelhidão aqui já é uma queimadura de primeiro grau, né?"
+    },
+    {
+     "label": "Desenvolvimento",
+     "text": "Passei alguns dias na praia e o que eu mais vi foram pessoas assim.\nSe é por falta de informação, estou aqui, mais uma vez, fazendo esse alerta: queimaduras solares aumentam o risco de desenvolver câncer de pele."
+    },
+    {
+     "label": "Fechamento",
+     "text": "Use protetor solar, reaplique, use chapéu e procure ficar na sombra.\nFérias são para aproveitar, não para colocar a saúde da sua pele em risco."
+    }
+   ],
+   "caption": "Pele vermelha depois de um dia de praia não é sinal de um bronzeado saudável. É sinal de queimadura solar.\nAlém de acelerar o envelhecimento da pele, as queimaduras solares aumentam o risco de desenvolver câncer de pele.\nAproveite suas férias, mas não abra mão do protetor solar, dos acessórios de proteção e dos momentos à sombra.\n\nCompartilhe este alerta com quem vai aproveitar o verão com você!"
+  },
+  {
+   "id": "r8",
+   "format": "reels",
+   "n": 8,
+   "title": "Peptídeos",
+   "date": "2027-01-11",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "Resposta ao comentário da seguidora.\n(O comentário aparece na tela.)"
+    },
+    {
+     "label": "Abertura (gancho inicial)",
+     "text": "Antes de gastar dinheiro com peptídeos, você precisa ouvir isso."
+    },
+    {
+     "label": "Desenvolvimento",
+     "text": "Nos cosméticos, alguns peptídeos são ativos que auxiliam na hidratação e na qualidade da pele. Nada tão revolucionário quanto o marketing tenta fazer você acreditar.\n\nAgora, quando falamos desses peptídeos injetáveis que estão sendo oferecidos para rejuvenescimento, a situação é muito mais preocupante.\nNão temos evidências científicas robustas que comprovem a eficácia e a segurança desses produtos para essa finalidade.\nE mais: o uso desses peptídeos injetáveis sem registro na Anvisa é proibido no Brasil."
+    },
+    {
+     "label": "Fechamento",
+     "text": "Se você viu alguma clínica de estética oferecendo esse tipo de procedimento com produtos não autorizados e está pensando em fazer, meu conselho é um só: fuja!\nVocê não precisa colocar a sua saúde em risco para acompanhar uma tendência."
+    }
+   ],
+   "caption": "Nem toda novidade na estética merece a sua confiança.\nExiste uma grande diferença entre os peptídeos presentes nos cosméticos e os injetáveis que estão sendo oferecidos como promessa de rejuvenescimento.\nAlém da falta de evidências científicas robustas para essa finalidade, muitos desses produtos injetáveis não possuem registro na Anvisa.\nNão confunda inovação com experimentação. A sua saúde precisa estar acima de qualquer tendência.\n\nCompartilhe este alerta!"
+  },
+  {
+   "id": "r9",
+   "format": "reels",
+   "n": 9,
+   "title": "Janeiro Roxo: hanseníase",
+   "date": "2027-01-04",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Abertura (gancho inicial)",
+     "text": "(Surge a imagem de uma mancha na pele.)\nUma mancha na pele que não dói, não coça e que você quase não sente ao tocar merece a sua atenção."
+    },
+    {
+     "label": "Desenvolvimento",
+     "text": "Essa alteração de sensibilidade pode ser um dos primeiros sinais da hanseníase. Uma doença que muita gente acredita que ficou no passado, mas que ainda está presente no Brasil.\n\nManchas com alteração de sensibilidade ao calor, ao frio ou ao toque, dormência e formigamento nas mãos e nos pés são alguns dos sinais que merecem investigação.\n\nA hanseníase é uma doença transmissível, mas tem cura. Com o início do tratamento adequado, o paciente deixa de transmitir a doença.\nO tratamento é gratuito pelo SUS, e o diagnóstico precoce é fundamental para evitar sequelas."
+    },
+    {
+     "label": "Fechamento",
+     "text": "Janeiro é o mês de conscientização sobre a hanseníase. E eu quero te pedir que compartilhe este vídeo, porque a informação é fundamental para combater o preconceito e ajudar mais pessoas a chegarem ao diagnóstico precoce."
+    }
+   ],
+   "caption": "A hanseníase não é uma doença do passado. Ela ainda está presente no Brasil e precisa da nossa atenção.\nManchas com alteração de sensibilidade, dormência e formigamento são sinais que merecem investigação.\nA hanseníase tem cura, o tratamento é gratuito pelo SUS e o diagnóstico precoce ajuda a prevenir sequelas.\n\nNeste Janeiro Roxo, compartilhe informação. Ela é fundamental para combater o preconceito e transformar vidas."
+  },
+  {
+   "id": "r10",
+   "format": "reels",
+   "n": 10,
+   "title": "Skincare coreano",
+   "date": "2027-01-06",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "React à caixinha de perguntas.\n(Surge a caixinha na tela: “Rotina de skincare coreano que vale cada centavo”.)"
+    },
+    {
+     "label": "Abertura (gancho inicial)",
+     "text": "Vocês não vão me ver indicando um produto só porque ele é coreano.\nTem influenciador tentando te convencer de que a genética coreana vem dentro de um pote de creme."
+    },
+    {
+     "label": "Desenvolvimento",
+     "text": "Brasil e Coreia do Sul têm populações com características genéticas distintas, climas diferentes e hábitos de exposição solar diferentes.\nTudo isso influencia nas características e no envelhecimento da pele. Não é mérito exclusivo do skincare."
+    },
+    {
+     "label": "A indústria do marketing",
+     "text": "E tem outro detalhe: muitos desses ativos apresentados como grandes novidades já são utilizados na dermatologia há décadas.\nO que tem de revolucionário, muitas vezes, é o marketing, não a fórmula."
+    },
+    {
+     "label": "Posicionamento sobre ativos revolucionários",
+     "text": "E quando falamos desses ativos supostamente revolucionários, cadê os estudos científicos que comprovam essa superioridade?\nEmbalagem bonita, ingrediente exótico e vídeo viral não são evidência científica."
+    },
+    {
+     "label": "Fechamento",
+     "text": "Não estou dizendo que os produtos coreanos são ruins. Estou dizendo que popularidade não é sinônimo de eficácia.\nA pele das coreanas não é um ensaio clínico. E o Instagram não é uma revista científica."
+    }
+   ],
+   "caption": "Será que o skincare coreano revolucionou a dermatologia ou apenas o marketing?\nMuitos dos ativos vendidos como grandes novidades já são conhecidos e utilizados há décadas.\nAlém disso, genética, clima e hábitos de exposição solar influenciam diretamente nas características da nossa pele.\nNão sou contra os cosméticos coreanos. Sou a favor de indicações baseadas em evidências científicas, não em tendências.\n\nE você, já comprou algum produto coreano por influência das redes sociais?"
+  },
+  {
+   "id": "r11",
+   "format": "reels",
+   "n": 11,
+   "title": "POV: Você voltou da praia com mais manchas do que fotos",
+   "date": "2027-01-28",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Orientação de gravação",
+     "text": "Utilizar um take do Dr. Gilvan preparando uma das tecnologias para tratamento de manchas ou realizando uma aplicação."
+    },
+    {
+     "label": "Texto na tela",
+     "text": "POV: Você voltou da praia com mais manchas do que fotos."
+    },
+    {
+     "label": "Áudio em alta",
+     "text": "U Can't Touch This"
+    }
+   ],
+   "caption": "Se você percebeu o surgimento de novas manchas ou o escurecimento das que já existiam depois das férias, saiba que existem diferentes possibilidades de tratamento.\nSeja com ativos tópicos, tecnologias ou a associação de ambos, o mais importante é identificar o tipo de mancha e definir a estratégia adequada para a sua pele.\n\nAgende sua consulta pelo link da bio e vamos avaliar o melhor tratamento para o seu caso."
+  },
+  {
+   "id": "r12",
+   "format": "reels",
+   "n": 12,
+   "title": "Dermatite seborreica",
+   "date": "2027-01-30",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Orientação de gravação",
+     "text": "Utilizar um take do Dr. Gilvan realizando um atendimento na clínica. Esse take permanecerá como fundo durante todo o vídeo.\nAs imagens deverão surgir individualmente na tela, acompanhadas dos respectivos textos, sincronizados com a batida da música."
+    },
+    {
+     "label": "Imagem 01",
+     "text": "Descamação na região do nariz.\nTexto: “Não é falta de hidratação.”"
+    },
+    {
+     "label": "Imagem 02",
+     "text": "Descamação na região das sobrancelhas.\nTexto: “Não é falta de skincare.”"
+    },
+    {
+     "label": "Imagem 03",
+     "text": "Descamação no couro cabeludo.\nTexto: “Não é falta de higiene.”"
+    },
+    {
+     "label": "Fechamento",
+     "text": "É dermatite seborreica. E tem tratamento!"
+    }
+   ],
+   "caption": "A dermatite seborreica é uma condição inflamatória crônica que pode causar vermelhidão, coceira e descamação, principalmente no rosto e no couro cabeludo.\nNão é falta de cuidado ou de higiene. E, com o tratamento adequado, é possível controlar os sintomas.\n\nIdentificou algum desses sinais? Procure uma avaliação dermatológica."
+  },
+  {
+   "id": "y1",
+   "format": "youtube",
+   "n": 1,
+   "title": "Hanseníase: como identificar os primeiros sinais da doença?",
+   "date": "2027-01-05",
+   "record": true,
+   "captionLabel": "Descrição do vídeo",
+   "blocks": [
+    {
+     "label": "Sugestão de thumb",
+     "text": "NÃO IGNORE ESSA MANCHA!"
+    },
+    {
+     "label": "Abertura",
+     "text": "Você tem uma mancha na pele que perdeu a sensibilidade ao toque, ao calor ou ao frio? Esse pode ser um dos primeiros sinais da hanseníase."
+    },
+    {
+     "label": "Desenvolvimento",
+     "text": "Janeiro é o mês de conscientização sobre a hanseníase, uma doença infecciosa que ainda está muito presente no Brasil.\nEla é causada por uma bactéria que afeta principalmente a pele e os nervos periféricos."
+    },
+    {
+     "label": "Bloco 1 · Quais são os principais sintomas?",
+     "text": "Precisamos ficar atentos a alguns sinais:\n• Manchas claras, avermelhadas ou acastanhadas com alteração de sensibilidade;\n• Formigamento ou dormência nas mãos e nos pés;\n• Diminuição da força muscular;\n• Redução da sensibilidade em determinadas regiões do corpo."
+    },
+    {
+     "label": "Bloco 2 · Como acontece a transmissão?",
+     "text": "A transmissão ocorre principalmente pelas vias respiratórias, após contato próximo e prolongado com uma pessoa infectada que ainda não iniciou o tratamento.\nA hanseníase não é transmitida por abraços, apertos de mão ou compartilhamento de objetos."
+    },
+    {
+     "label": "Bloco 3 · Hanseníase tem cura?",
+     "text": "Sim! A hanseníase tem cura, e o tratamento é disponibilizado gratuitamente pelo SUS.\nQuanto mais cedo identificamos a doença e iniciamos o tratamento, menores são os riscos de complicações e sequelas."
+    },
+    {
+     "label": "Fechamento",
+     "text": "Se você identificou algum desses sintomas, procure atendimento médico.\nA informação é uma das principais ferramentas para combater a hanseníase e o preconceito que ainda existe em torno dessa doença.\nCompartilhe este vídeo, deixe seu like e inscreva-se no canal para acompanhar mais conteúdos sobre a saúde da sua pele. Até o próximo vídeo!"
+    }
+   ],
+   "caption": "Você sabe identificar os primeiros sinais da hanseníase?\nManchas na pele com perda de sensibilidade, formigamento e dormência nas mãos e nos pés podem ser sinais dessa doença.\n\nEm apoio à campanha Janeiro Roxo, explico neste vídeo:\n• O que é a hanseníase;\n• Quais são os principais sintomas;\n• Como acontece a transmissão;\n• Como funciona o tratamento.\n\nA hanseníase tem cura, e o tratamento é disponibilizado gratuitamente pelo SUS. O diagnóstico precoce é fundamental para prevenir complicações e sequelas.\n\nCompartilhe este vídeo e ajude a combater a desinformação e o preconceito.\n\nE se quiser acompanhar conteúdos diários e bastidores, me siga também no Instagram:\n👉 @drgilvanalves"
+  },
+  {
+   "id": "y2",
+   "format": "youtube",
+   "n": 2,
+   "title": "Cicatrizes de cirurgia: como melhorar a aparência da pele?",
+   "date": "2027-01-19",
+   "record": true,
+   "captionLabel": "Descrição do vídeo",
+   "blocks": [
+    {
+     "label": "Sugestão de thumb",
+     "text": "TEM COMO MELHORAR ESSA CICATRIZ?"
+    },
+    {
+     "label": "Abertura",
+     "text": "Fez uma cirurgia e ficou com uma cicatriz que gostaria de melhorar? Existem tratamentos que podem ajudar, mesmo quando essa cicatriz já tem alguns anos."
+    },
+    {
+     "label": "Desenvolvimento",
+     "text": "Cada pessoa tem um processo de cicatrização diferente. Algumas cicatrizes ficam mais discretas, enquanto outras podem ficar elevadas, alargadas, avermelhadas ou apresentar alterações na textura da pele.\nPor isso, identificar o tipo de cicatriz é fundamental para escolher o tratamento."
+    },
+    {
+     "label": "Bloco 1 · Quais tratamentos podemos utilizar?",
+     "text": "Uma das tecnologias que utilizamos para tratar determinadas cicatrizes cirúrgicas é o laser de CO₂ fracionado.\nEle estimula a remodelação do colágeno e pode melhorar a textura e a espessura da cicatriz, deixando-a menos evidente.\n(Inserir imagens do laser de CO₂ sendo utilizado na Aepit.)\nEm alguns casos, também podemos associar outras tecnologias, medicamentos injetáveis ou produtos à base de silicone."
+    },
+    {
+     "label": "Bloco 2 · Quando começar o tratamento?",
+     "text": "Essa é uma dúvida muito comum. Não precisamos necessariamente esperar a cicatriz completar um ano para começar a tratá-la.\nEm alguns casos, podemos iniciar os cuidados ainda nas primeiras semanas após a cirurgia, respeitando o processo de cicatrização e a indicação médica.\nE mesmo cicatrizes antigas podem apresentar melhora com o tratamento adequado."
+    },
+    {
+     "label": "Fechamento",
+     "text": "É importante entender que não conseguimos apagar completamente uma cicatriz, mas podemos melhorar significativamente sua aparência em determinados casos.\nAgora me conta: você tem alguma cicatriz de cirurgia que gostaria de tratar?\nSe gostou deste conteúdo, deixe seu like, inscreva-se no canal e até o próximo vídeo."
+    }
+   ],
+   "caption": "Tem uma cicatriz de cirurgia que gostaria de melhorar? Saiba quais tratamentos podem ajudar!\nCada pele responde de uma forma ao processo de cicatrização. Algumas cicatrizes podem ficar elevadas, alargadas, avermelhadas ou apresentar alterações na textura.\n\nNeste vídeo, explico:\n• Por que algumas cicatrizes ficam mais evidentes;\n• Quando podemos iniciar o tratamento;\n• Como o laser de CO₂ fracionado pode ajudar;\n• Quais são as possibilidades de tratamento para cicatrizes antigas.\n\nEmbora não seja possível apagar completamente uma cicatriz, podemos melhorar sua aparência com um tratamento individualizado.\n\nQuer saber qual tratamento é indicado para a sua cicatriz? Agende sua avaliação na Aepit!\n\nMe conte nos comentários: você percebe mais manchas nas mãos ou no rosto?\n\nGostou do vídeo? Deixe seu like, inscreva-se no canal e compartilhe!\n\nE se quiser acompanhar conteúdos diários e bastidores, me siga também no Instagram:\n👉 @drgilvanalves"
+  }
+ ]
+}
