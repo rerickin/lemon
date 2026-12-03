@@ -102,6 +102,8 @@ button.chip:hover{outline:1px solid var(--lime)}
 .blk .lb{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--lime)}
 .blk p{margin:8px 0 0;white-space:pre-wrap;line-height:1.6;color:#e2e0d6}
 .blk p+p{margin-top:14px}
+.refs{margin:26px 28px 0}.refs .lb{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--lime)}.rgrid{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}.rimg{display:block;max-width:min(100%,420px);color:var(--mute);font-size:13px;text-decoration:none}.rimg img{display:block;max-width:100%;max-height:320px;border-radius:10px;border:1px solid var(--line)}.rimg span{display:block;margin-top:6px}
+@media (max-width:720px){.refs{margin-left:18px;margin-right:18px}}
 details.cap{margin:32px 28px 0;border:1px solid var(--line);border-radius:10px;padding:0 12px}
 details.cap summary{cursor:pointer;padding:10px 0;font-weight:600;color:var(--mute)}
 details.cap p{white-space:pre-wrap;margin:0 0 12px;color:#d8d6cc}
@@ -191,7 +193,7 @@ details.cap p{white-space:pre-wrap;margin:0 0 12px;color:#d8d6cc}
 .card details.cap{border-color:#e6e0b4;background:#fffef4}
 .card details.cap summary{color:#6d6a55}
 .card details.cap p{color:#2b2a22}
-.card .ref{color:#4f6b00}
+.card .ref,.card .refs .lb{color:#4f6b00}
 .card .acts{border-top-color:#ece6b8}
 .card .btn-ok{background:var(--lime);color:var(--lime-ink);box-shadow:0 2px 0 #9fc000}
 .card .btn-ok[aria-pressed=true]{background:#4f6b00;color:#e9ff6b;outline:0;box-shadow:none}
@@ -401,6 +403,7 @@ details.v1 p{margin:6px 0 0;white-space:pre-wrap;color:#77735f;line-height:1.5}
       const bl = el('div', 'blocks');
       i.blocks.forEach(b => { const x = el('div', 'blk'); x.appendChild(el('div', 'lb', b.label)); b.text.split(/\n\s*\n/).forEach(t => { const pp = el('p'); t.split(/(\[[^\]]+\])/).forEach((part, k) => pp.appendChild(k % 2 ? el('mark', 'fill', part.slice(1, -1)) : document.createTextNode(part))); x.appendChild(pp); }); bl.appendChild(x); });
       card.appendChild(bl);
+      if ((i.refs || []).length) { const g = el('div', 'refs'); g.appendChild(el('div', 'lb', 'Referências')); const gr = el('div', 'rgrid'); i.refs.forEach(r => { const a = el('a', 'rimg'); a.href = r.src; a.target = '_blank'; a.rel = 'noopener'; const im = el('img'); im.src = r.src; im.alt = r.label || 'Referência'; im.loading = 'lazy'; a.appendChild(im); if (r.label) a.appendChild(el('span', '', r.label)); gr.appendChild(a); }); g.appendChild(gr); card.appendChild(g); }
       if (i.ref) { const a = el('a', 'ref', 'Ver referência ↗'); a.href = i.ref; a.target = '_blank'; a.rel = 'noopener'; card.appendChild(a); }
       if (i.caption) {
         const d = el('details', 'cap'); d.appendChild(el('summary', '', i.captionLabel || 'Legenda'));
@@ -514,6 +517,7 @@ details.v1 p{margin:6px 0 0;white-space:pre-wrap;color:#77735f;line-height:1.5}
       if (i.caption) { const x = el('div', 'pb'); x.append(el('div', 'lb', i.captionLabel || 'Legenda'), el('p', '', i.caption + (i.format !== 'youtube' && P.signature ? '\n\n' + P.signature : ''))); w.appendChild(x); }
       const s = state[i.id]; if (s && s.status === 'w' && s.note) { const x = el('div', 'pb'); x.append(el('div', 'lb', 'Ajuste pedido'), el('p', '', s.note)); w.appendChild(x); }
       if (i.ref) w.appendChild(el('div', 'pref', 'Referência: ' + i.ref));
+      if ((i.refs || []).length) { const x = el('div', 'pb'); x.appendChild(el('div', 'lb', 'Referências')); i.refs.forEach(r => { const im = el('img'); im.src = r.src; im.style.cssText = 'max-width:60%;max-height:220px;display:block;margin:6px 0'; x.appendChild(im); if (r.label) x.appendChild(el('p', '', r.label)); }); w.appendChild(x); }
       body.appendChild(w);
     });
     box.appendChild(body);
