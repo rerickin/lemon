@@ -106,6 +106,13 @@ h1 em{font-style:normal;color:var(--lime)}
 .tile .st{position:absolute;left:0;right:0;bottom:0;font-family:var(--f-body);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.1em;padding:4px 6px;text-align:center}
 .tile .st.a{background:var(--ok);color:var(--lime-ink)}
 .tile .st.w{background:var(--warn);color:#2a1300}
+.tile .st.n{background:#e9f0ff;color:#14213d}
+.tile .vtag{position:absolute;top:6px;left:6px;background:var(--lime);color:var(--lime-ink);font-family:var(--f-body);font-weight:800;font-size:11px;letter-spacing:.06em;padding:2px 6px;border-radius:6px}
+.hist{margin:14px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03)}
+.hist b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--lime);margin-bottom:6px}
+.hist p{white-space:pre-wrap;color:var(--paper);opacity:.85;font-size:15px;margin:0}
+.hist p+b{margin-top:12px}
+.vnote{margin:10px 0 0;font-size:14px;color:var(--lime)}
 .tile.done-a{outline:3px solid var(--ok);outline-offset:-3px}
 .tile.done-w{outline:3px solid var(--warn);outline-offset:-3px}
 .tile:hover img,.tile:hover .ph{opacity:.88}
@@ -486,6 +493,8 @@ body.ro .yt-acts button:not([aria-pressed=true]){display:none}
         <button class="ap" id="bAp" aria-pressed="false">Aprovar</button>
         <button class="aj" id="bAj" aria-pressed="false">Apontar correção de informação</button>
       </div>
+      <p class="vnote" id="vnote" hidden></p>
+      <div class="hist" id="hist" hidden></div>
       <div class="fix" id="fix" hidden>
         <span class="lb">Qual informação está errada?</span>
         <div class="types" id="types"></div>
@@ -738,6 +747,8 @@ body.ro .yt-acts button:not([aria-pressed=true]){display:none}
     try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {}
     push();
   };
+  const K = p => (p.v > 1 ? p.id + 'v' + p.v : p.id);
+  const keyV = (p, v) => (v > 1 ? p.id + 'v' + v : p.id);
   function stamp(id){ state[id] = state[id] || {}; state[id].at = new Date().toISOString(); }
   const $ = id => document.getElementById(id);
   const FMT = {post:'Post', carrossel:'Carrossel', reels:'Reels'};
@@ -772,14 +783,16 @@ body.ro .yt-acts button:not([aria-pressed=true]){display:none}
   function renderGrid(){
     const g = $('grid'); g.textContent = '';
     posts.forEach((_, i) => {
-      const p = posts[i], s = state[p.id] || {};
+      const p = posts[i], s = state[K(p)] || {};
       const b = document.createElement('button');
       b.className = 'tile' + (s.status === 'a' ? ' done-a' : s.status === 'w' ? ' done-w' : '');
       b.setAttribute('aria-label', 'Conteúdo ' + p.id + ', ' + (FMT[p.format] || 'Post') + ', ' + (s.status === 'a' ? 'aprovado' : s.status === 'w' ? 'correção apontada' : 'pendente'));
       b.appendChild(mediaEl((p.images || [])[0], i, p.id));
       const n = document.createElement('span'); n.className = 'num'; n.textContent = p.id; b.appendChild(n);
       if (ICON[p.format]) { const f = document.createElement('span'); f.className = 'fmt'; f.innerHTML = ICON[p.format]; b.appendChild(f); }
+      if (p.v > 1) { const vt = document.createElement('span'); vt.className = 'vtag'; vt.textContent = 'V' + p.v; b.appendChild(vt); }
       if (s.status) { const t = document.createElement('span'); t.className = 'st ' + s.status; t.textContent = s.status === 'a' ? 'Aprovado' : 'Correção'; b.appendChild(t); }
+      else if (p.v > 1) { const t = document.createElement('span'); t.className = 'st n'; t.textContent = 'Nova versão'; b.appendChild(t); }
       b.addEventListener('click', () => open(i));
       g.appendChild(b);
     });
@@ -789,14 +802,14 @@ body.ro .yt-acts button:not([aria-pressed=true]){display:none}
   const allItems = () => posts.concat((M && M.youtube) || []);
   function summary(){
     const a = [], w = [], pend = [];
-    allItems().forEach(p => { const s = state[p.id] || {}; if (s.status === 'a') a.push(p); else if (s.status === 'w') w.push(p); else pend.push(p); });
+    allItems().forEach(p => { const s = state[K(p)] || {}; if (s.status === 'a') a.push(p); else if (s.status === 'w') w.push(p); else pend.push(p); });
     return {a, w, pend};
   }
   function summaryText(){
     const {a, w, pend} = summary();
     let t = 'Aprovação de conteúdo · ' + D.client + ' · ' + periodOf(M) + '\n\n';
     t += 'Aprovados (' + a.length + '): ' + (a.length ? a.map(p => p.id).join(', ') : 'nenhum') + '\n\n';
-    t += 'Correções (' + w.length + '):' + (w.length ? '\n' + w.map(p => '• ' + p.id + (state[p.id].type ? ' (' + state[p.id].type + ')' : '') + ': ' + ((state[p.id].note || '').trim() || 'sem observação')).join('\n') : ' nenhuma') + '\n\n';
+    t += 'Correções (' + w.length + '):' + (w.length ? '\n' + w.map(p => '• ' + p.id + (state[K(p)].type ? ' (' + state[K(p)].type + ')' : '') + ': ' + ((state[K(p)].note || '').trim() || 'sem observação')).join('\n') : ' nenhuma') + '\n\n';
     if (pend.length) t += 'Pendentes (' + pend.length + '): ' + pend.map(p => p.id).join(', ');
     return t.trim();
   }
@@ -876,8 +889,14 @@ body.ro .yt-acts button:not([aria-pressed=true]){display:none}
     requestAnimationFrame(() => { track.style.scrollBehavior = 'auto'; track.scrollLeft = slide * track.clientWidth; track.style.scrollBehavior = ''; update(); });
   }
   function drawSide(){
-    const p = posts[cur], s = state[p.id] || {};
-    $('sTitle').textContent = 'Conteúdo ' + p.id;
+    const p = posts[cur], s = state[K(p)] || {};
+    $('sTitle').textContent = 'Conteúdo ' + p.id + (p.v > 1 ? ' · V' + p.v : '');
+    { const h = $('hist'); h.textContent = ''; let any = false;
+      for (let v = (p.v || 1) - 1; v >= 1; v--) { const o = state[keyV(p, v)]; if (!o || !o.status) continue; any = true;
+        const t = document.createElement('b'); t.textContent = 'Versão ' + v + (o.status === 'a' ? ' · aprovada' : ' · ajuste pedido' + (o.type ? ' (' + o.type + ')' : ''));
+        const n = document.createElement('p'); n.textContent = (o.note || '').trim() || (o.status === 'a' ? 'Sem observação.' : 'Sem descrição.'); h.append(t, n); }
+      h.hidden = !any;
+      $('vnote').hidden = !(p.v > 1); $('vnote').textContent = p.v > 1 ? 'Nova versão com os ajustes. Confira e aprove de novo ou peça novos ajustes.' : ''; }
     $('sWhen').textContent = (FMT[p.format] || 'Post') + (p.date ? ' · ' + fmtDay(p.date) : '');
     $('pFmt').textContent = FMT[p.format] || 'Post';
     $('bAp').setAttribute('aria-pressed', s.status === 'a');
@@ -893,9 +912,9 @@ body.ro .yt-acts button:not([aria-pressed=true]){display:none}
   function close(){ $('media').querySelectorAll('video').forEach(v => v.pause()); $('sheet').hidden = true; document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
   function setStatus(v){
     if (readOnly) return;
-    const p = posts[cur], s = state[p.id] || {};
+    const p = posts[cur], s = state[K(p)] || {};
     s.status = s.status === v ? undefined : v;
-    state[p.id] = s; stamp(p.id); save(); drawSide(); renderGrid();
+    state[K(p)] = s; stamp(K(p)); save(); drawSide(); renderGrid();
     if (s.status === 'w') $('types').querySelector('button').focus();
     if (s.status === 'a' && cur < posts.length - 1) setTimeout(() => { cur++; slide = 0; drawMedia(); drawSide(); }, 350);
   }
@@ -905,13 +924,13 @@ body.ro .yt-acts button:not([aria-pressed=true]){display:none}
     TYPES.forEach(tp => {
       const b = document.createElement('button'); b.type = 'button'; b.textContent = tp;
       b.setAttribute('aria-pressed', sel === tp);
-      b.onclick = () => { if (readOnly) return; const p = posts[cur]; state[p.id] = state[p.id] || {}; state[p.id].type = tp; stamp(p.id); save(); renderTypes(tp); renderGrid(); $('note').focus(); };
+      b.onclick = () => { if (readOnly) return; const p = posts[cur]; state[K(p)] = state[K(p)] || {}; state[K(p)].type = tp; stamp(K(p)); save(); renderTypes(tp); renderGrid(); $('note').focus(); };
       box.appendChild(b);
     });
   }
   function approvePending(){
     let n = 0;
-    allItems().forEach(p => { const s = state[p.id] || {}; if (!s.status) { s.status = 'a'; state[p.id] = s; stamp(p.id); n++; } });
+    allItems().forEach(p => { const s = state[K(p)] || {}; if (!s.status) { s.status = 'a'; state[K(p)] = s; stamp(K(p)); n++; } });
     return n;
   }
   $('approveAll').onclick = () => {
@@ -924,7 +943,7 @@ body.ro .yt-acts button:not([aria-pressed=true]){display:none}
   let noteT;
   $('note').addEventListener('input', e => { e.target.style.height = 'auto'; e.target.style.height = Math.max(70, e.target.scrollHeight + 2) + 'px';
     if (readOnly) return;
-    const p = posts[cur]; state[p.id] = state[p.id] || {}; state[p.id].note = e.target.value; stamp(p.id);
+    const p = posts[cur]; state[K(p)] = state[K(p)] || {}; state[K(p)].note = e.target.value; stamp(K(p));
     clearTimeout(noteT); noteT = setTimeout(() => { save(); renderGrid(); }, 300);
   });
   $('prev').onclick = () => { if (cur > 0) { cur--; slide = 0; drawMedia(); drawSide(); } };
@@ -959,7 +978,7 @@ body.ro .yt-acts button:not([aria-pressed=true]){display:none}
   const TITLE = p => { const c = (p.caption || '').split('\n')[0]; return c && c !== 'Legenda em breve.' ? c : (FMT[p.format] || 'Post'); };
   let CM = null;
   function calItem(p, i, cls){
-    const s = (CM === M ? state : ((recs[CM.id] || {}).state || {}))[p.id] || {};
+    const s = (CM === M ? state : ((recs[CM.id] || {}).state || {}))[K(p)] || {};
     const b = document.createElement('button'); b.className = cls;
     const im = document.createElement('img'); im.src = (p.images || [])[0] || ''; im.alt = ''; im.loading = 'lazy';
     b.onclick = () => { $('cal').hidden = true; if (CM !== M) enter(CM); open(i); };

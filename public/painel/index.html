@@ -222,6 +222,7 @@ a.btn{color:var(--paper)}
     const box = $('pick'); box.textContent = ''; box.hidden = false;
     CLIENTS.forEach(c => { const a = el('a', 'pbtn'); a.href = '#' + c.slug; a.append(el('span', null, c.name), el('i', null, '→')); box.appendChild(a); });
   }
+  const K = p => (p.v > 1 ? p.id + 'v' + p.v : p.id);
   function renderMenu(page, meses){
     const box = $('menu'); box.textContent = ''; box.hidden = false;
     const prod = el('section', 'prod'); prod.appendChild(el('p', 'pl', 'Carregando produção…')); box.appendChild(prod);
@@ -230,7 +231,7 @@ a.btn{color:var(--paper)}
     const grid = el('div', 'mgrid');
     page.months.slice().reverse().forEach(m => {
       const rec = meses[m.id] || {}, st = rec.state || {};
-      let a = 0, w = 0; m.posts.forEach(p => { const s = st[p.id] || {}; if (s.status === 'a') a++; else if (s.status === 'w') w++; });
+      let a = 0, w = 0; m.posts.forEach(p => { const s = st[K(p)] || {}; if (s.status === 'a') a++; else if (s.status === 'w') w++; });
       const pend = m.posts.length - a - w;
       const o = el('a', 'opt'); o.href = '#' + CLIENT + '/' + m.id;
       o.appendChild(el('small', null, m.isPlan ? 'Planejamento' : 'Aprovação de posts'));
@@ -368,7 +369,7 @@ a.btn{color:var(--paper)}
     page.months.slice().reverse().forEach(m => {
       const rec = meses[m.id] || {state:{}}, st = rec.state || {};
       let a = 0, w = 0;
-      m.posts.forEach(p => { const s = st[p.id] || {}; if (s.status === 'a') a++; else if (s.status === 'w') w++; });
+      m.posts.forEach(p => { const s = st[K(p)] || {}; if (s.status === 'a') a++; else if (s.status === 'w') w++; });
       const pend = m.posts.length - a - w;
       const box = el('section', 'month');
       const mh = el('div', 'mh');
@@ -386,14 +387,15 @@ a.btn{color:var(--paper)}
       const rows = el('div', 'rows');
       const ov = dates[m.id] || {};
       const dateOf = p => (p.id in ov) ? ov[p.id] : (p.date || '');
-      const ordered = m.posts.slice().sort((x, y) => (((st[y.id]||{}).status === 'w') - ((st[x.id]||{}).status === 'w')) || (dateOf(x) || '9').localeCompare(dateOf(y) || '9'));
+      const ordered = m.posts.slice().sort((x, y) => (((st[K(y)]||{}).status === 'w') - ((st[K(x)]||{}).status === 'w')) || (dateOf(x) || '9').localeCompare(dateOf(y) || '9'));
       ordered.forEach(p => {
-        const s = st[p.id] || {};
+        const s = st[K(p)] || {};
         const row = el('div', 'row' + (s.status === 'w' ? ' w' : ''));
         const img = (m.isPlan || !(p.images || []).length) ? el('div') : el('img'); if (img.tagName === 'IMG') { img.alt = ''; img.loading = 'lazy'; img.src = '/' + CLIENT + '/' + ((p.images || [])[0] || ''); }
         const d = el('div', 'd');
         const chipS = s.status === 'a' ? el('span', 'chip ok', 'Aprovado') : s.status === 'w' ? el('span', 'chip w', 'Correção') : el('span', 'chip open', 'Pendente');
         d.appendChild(chipS);
+        if (!m.isPlan && p.v > 1) { const o = st[p.v - 1 > 1 ? p.id + 'v' + (p.v - 1) : p.id] || {}; d.appendChild(el('small', null, 'V' + p.v + ' enviada' + (o.status === 'w' ? '. Ajuste pedido na V' + (p.v - 1) + ': ' + ((o.note || '').trim().slice(0, 140) || 'sem descrição') : ''))); }
         if (s.status === 'w') {
           d.appendChild(el('small', null, s.type || 'Tipo não informado'));
           d.appendChild(el('div', 'note', (s.note || '').trim() || 'Sem descrição.'));
@@ -425,7 +427,7 @@ a.btn{color:var(--paper)}
       }
       const copyB = el('button', 'btn', 'Copiar correções');
       copyB.onclick = () => {
-        const txt = m.posts.filter(p => (st[p.id]||{}).status === 'w').map(p => '• ' + (p.title || p.id) + ' (' + ((st[p.id].type)||'correção') + '): ' + ((st[p.id].note||'').trim() || 'sem descrição')).join('\n') || 'Nenhuma correção.';
+        const txt = m.posts.filter(p => (st[K(p)]||{}).status === 'w').map(p => '• ' + (p.title || p.id) + ' (' + ((st[K(p)].type)||'correção') + '): ' + ((st[K(p)].note||'').trim() || 'sem descrição')).join('\n') || 'Nenhuma correção.';
         try { navigator.clipboard.writeText((m.isPlan ? 'Ajustes ' : 'Correções ') + m.label + ' · ' + nameOf(CLIENT) + '\n' + txt).then(() => copyB.textContent = 'Copiado', () => {}); } catch(e) {}
       };
       foot.appendChild(copyB);

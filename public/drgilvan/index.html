@@ -106,6 +106,13 @@ h1 em{font-style:normal;color:var(--lime)}
 .tile .st{position:absolute;left:0;right:0;bottom:0;font-family:var(--f-body);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.1em;padding:4px 6px;text-align:center}
 .tile .st.a{background:var(--ok);color:var(--lime-ink)}
 .tile .st.w{background:var(--warn);color:#2a1300}
+.tile .st.n{background:#e9f0ff;color:#14213d}
+.tile .vtag{position:absolute;top:6px;left:6px;background:var(--lime);color:var(--lime-ink);font-family:var(--f-body);font-weight:800;font-size:11px;letter-spacing:.06em;padding:2px 6px;border-radius:6px}
+.hist{margin:14px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03)}
+.hist b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--lime);margin-bottom:6px}
+.hist p{white-space:pre-wrap;color:var(--paper);opacity:.85;font-size:15px;margin:0}
+.hist p+b{margin-top:12px}
+.vnote{margin:10px 0 0;font-size:14px;color:var(--lime)}
 .tile.done-a{outline:3px solid var(--ok);outline-offset:-3px}
 .tile.done-w{outline:3px solid var(--warn);outline-offset:-3px}
 .tile:hover img,.tile:hover .ph{opacity:.88}
@@ -464,6 +471,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
         <button class="ap" id="bAp" aria-pressed="false">Aprovar</button>
         <button class="aj" id="bAj" aria-pressed="false">Apontar correção de informação</button>
       </div>
+      <p class="vnote" id="vnote" hidden></p>
+      <div class="hist" id="hist" hidden></div>
       <div class="fix" id="fix" hidden>
         <span class="lb">Qual informação está errada?</span>
         <div class="types" id="types"></div>
@@ -674,7 +683,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "images": [
             "img/dz-r9.jpg?v=3"
           ],
-          "caption": "2026 foi um ano de muito trabalho, aprendizados e momentos especiais aqui na Aepit!\nSeguimos investindo em conhecimento, tecnologia e, principalmente, no cuidado com cada paciente que confia em nós.\nMeu agradecimento a toda a equipe pela dedicação e a cada paciente que esteve conosco ao longo deste ano.\nQue 2027 venha com muita saúde, conquistas e bons momentos para todos nós!\nFeliz Ano Novo!"
+          "caption": "2026 foi um ano de muito trabalho, aprendizados e momentos especiais aqui na Aepit!\nSeguimos investindo em conhecimento, tecnologia e, principalmente, no cuidado com cada paciente que confia em nós.\nMeu agradecimento a toda a equipe pela dedicação e a cada paciente que esteve conosco ao longo deste ano.\nQue 2027 venha com muita saúde, conquistas e bons momentos para todos nós!\nFeliz Ano Novo!",
+          "v": 2
         },
         {
           "id": "04",
@@ -684,7 +694,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "images": [
             "img/dz-r8.jpg?v=4"
           ],
-          "caption": "Nem tudo que viraliza no skincare entrega o que promete.\nPDRN, exossomos, máscaras de colágeno e outras tendências podem até ter aplicações específicas. Mas existe uma grande diferença entre o que a ciência demonstra e o que o marketing promete.\nComo dermatologista, meu alerta é simples: não confunda popularidade com eficácia.\nE você, qual dessas tendências mais viu por aí em 2026? Me conta nos comentários."
+          "caption": "Nem tudo que viraliza no skincare entrega o que promete.\nPDRN, exossomos, máscaras de colágeno e outras tendências podem até ter aplicações específicas. Mas existe uma grande diferença entre o que a ciência demonstra e o que o marketing promete.\nComo dermatologista, meu alerta é simples: não confunda popularidade com eficácia.\nE você, qual dessas tendências mais viu por aí em 2026? Me conta nos comentários.",
+          "v": 2
         },
         {
           "id": "05",
@@ -694,7 +705,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "images": [
             "img/dz-r13.jpg?v=3"
           ],
-          "caption": "Seu rosto também está sentindo os efeitos da maratona de fim de ano?\nNoites mal dormidas, mudanças na rotina e comemorações podem deixar a pele com uma aparência mais cansada, além de favorecer o inchaço e as olheiras.\nA boa notícia é que você não precisa complicar o skincare! Hidratação, proteção solar e uma boa noite de sono já são ótimos primeiros passos.\nE por aí, conseguiu descansar no Natal ou também está precisando de férias?"
+          "caption": "Seu rosto também está sentindo os efeitos da maratona de fim de ano?\nNoites mal dormidas, mudanças na rotina e comemorações podem deixar a pele com uma aparência mais cansada, além de favorecer o inchaço e as olheiras.\nA boa notícia é que você não precisa complicar o skincare! Hidratação, proteção solar e uma boa noite de sono já são ótimos primeiros passos.\nE por aí, conseguiu descansar no Natal ou também está precisando de férias?",
+          "v": 2
         },
         {
           "id": "06",
@@ -704,7 +716,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "images": [
             "img/dz-r3.jpg?v=3"
           ],
-          "caption": "Atrito, irritação da depilação e até alterações de saúde podem estar por trás das manchas nas axilas.\nPor isso, o tratamento pode envolver desde cuidados com a pele e clareadores específicos até tecnologias como luz intensa pulsada e depilação a laser.\nO primeiro passo é descobrir a causa.\nAgende sua avaliação e vamos definir o tratamento adequado para o seu caso."
+          "caption": "Atrito, irritação da depilação e até alterações de saúde podem estar por trás das manchas nas axilas.\nPor isso, o tratamento pode envolver desde cuidados com a pele e clareadores específicos até tecnologias como luz intensa pulsada e depilação a laser.\nO primeiro passo é descobrir a causa.\nAgende sua avaliação e vamos definir o tratamento adequado para o seu caso.",
+          "v": 2
         },
         {
           "id": "12",
@@ -714,7 +727,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "images": [
             "img/dz-r1.jpg?v=3"
           ],
-          "caption": "As mãos também revelam os efeitos da exposição solar ao longo dos anos.\nNeste caso, utilizamos a luz intensa pulsada para tratar manchas pigmentadas, com uma evolução visível em pouco mais de um mês.\nMas atenção: nem toda mancha pode ser tratada da mesma forma. O diagnóstico correto é o que orienta a escolha da tecnologia.\n\nTem manchas nas mãos que gostaria de avaliar? Agende sua consulta.\n\nResultado individual, que pode variar conforme cada caso."
+          "caption": "As mãos também revelam os efeitos da exposição solar ao longo dos anos.\nNeste caso, utilizamos a luz intensa pulsada para tratar manchas pigmentadas, com uma evolução visível em pouco mais de um mês.\nMas atenção: nem toda mancha pode ser tratada da mesma forma. O diagnóstico correto é o que orienta a escolha da tecnologia.\n\nTem manchas nas mãos que gostaria de avaliar? Agende sua consulta.\n\nResultado individual, que pode variar conforme cada caso.",
+          "v": 2
         },
         {
           "id": "01",
@@ -724,7 +738,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "images": [
             "img/dz-r12.jpg?v=3"
           ],
-          "caption": "Você sabia que a flacidez não precisa ser tratada apenas no rosto?\nAbdômen, braços e coxas também são regiões que podem se beneficiar de tecnologias como o LinearZ.\nPor meio do ultrassom, o tratamento busca estimular a produção de colágeno e melhorar a firmeza da pele, de acordo com as necessidades de cada paciente.\nMas atenção: nem toda flacidez tem a mesma causa ou indicação de tratamento.\nQuer saber se o LinearZ pode ser uma opção para você? Agende sua avaliação!"
+          "caption": "Você sabia que a flacidez não precisa ser tratada apenas no rosto?\nAbdômen, braços e coxas também são regiões que podem se beneficiar de tecnologias como o LinearZ.\nPor meio do ultrassom, o tratamento busca estimular a produção de colágeno e melhorar a firmeza da pele, de acordo com as necessidades de cada paciente.\nMas atenção: nem toda flacidez tem a mesma causa ou indicação de tratamento.\nQuer saber se o LinearZ pode ser uma opção para você? Agende sua avaliação!",
+          "v": 2
         },
         {
           "id": "07",
@@ -734,7 +749,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "images": [
             "img/dz-r2.jpg?v=3"
           ],
-          "caption": "Preenchimento ou bioestimulador de colágeno: qual é a melhor opção para suavizar o bigode chinês?\nA resposta depende do que está causando a marcação. Perda de volume, flacidez e mudanças na sustentação facial exigem abordagens diferentes.\nPor isso, antes de indicar qualquer procedimento, eu avalio o rosto como um todo.\nQuer descobrir qual tratamento faz sentido para você? Agende sua avaliação pelo link da bio."
+          "caption": "Preenchimento ou bioestimulador de colágeno: qual é a melhor opção para suavizar o bigode chinês?\nA resposta depende do que está causando a marcação. Perda de volume, flacidez e mudanças na sustentação facial exigem abordagens diferentes.\nPor isso, antes de indicar qualquer procedimento, eu avalio o rosto como um todo.\nQuer descobrir qual tratamento faz sentido para você? Agende sua avaliação pelo link da bio.",
+          "v": 2
         },
         {
           "id": "13",
@@ -744,7 +760,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "images": [
             "img/dz-r6.jpg?v=3"
           ],
-          "caption": "O melasma era o que mais incomodava na pele deste paciente. E a evolução das manchas já é perceptível.\nNeste caso, o laser Spectra fez parte da estratégia de tratamento do melasma, contribuindo para uma aparência mais uniforme da pele.\nMas vale lembrar: o melasma é uma condição crônica. Mesmo com a melhora, o acompanhamento e os cuidados contínuos são fundamentais.\nQuer saber quais tratamentos são indicados para sua pele? Agende sua avaliação.\nResultado individual, que pode variar conforme cada caso."
+          "caption": "O melasma era o que mais incomodava na pele deste paciente. E a evolução das manchas já é perceptível.\nNeste caso, o laser Spectra fez parte da estratégia de tratamento do melasma, contribuindo para uma aparência mais uniforme da pele.\nMas vale lembrar: o melasma é uma condição crônica. Mesmo com a melhora, o acompanhamento e os cuidados contínuos são fundamentais.\nQuer saber quais tratamentos são indicados para sua pele? Agende sua avaliação.\nResultado individual, que pode variar conforme cada caso.",
+          "v": 2
         },
         {
           "id": "08",
@@ -754,7 +771,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "images": [
             "img/dz-r10.jpg?v=3"
           ],
-          "caption": "A acne pode ir embora, mas as cicatrizes que ela deixa nem sempre desaparecem com o skincare.\nIsso acontece porque algumas marcas alteram a estrutura da pele, e não apenas a sua coloração.\nO Morpheus8 é uma das tecnologias que podemos considerar para estimular a remodelação do colágeno e melhorar a aparência dessas cicatrizes.\nMas cada pele e cada cicatriz precisam de uma avaliação individualizada.\nVocê também convive com marcas deixadas pela acne? Me conta nos comentários!"
+          "caption": "A acne pode ir embora, mas as cicatrizes que ela deixa nem sempre desaparecem com o skincare.\nIsso acontece porque algumas marcas alteram a estrutura da pele, e não apenas a sua coloração.\nO Morpheus8 é uma das tecnologias que podemos considerar para estimular a remodelação do colágeno e melhorar a aparência dessas cicatrizes.\nMas cada pele e cada cicatriz precisam de uma avaliação individualizada.\nVocê também convive com marcas deixadas pela acne? Me conta nos comentários!",
+          "v": 2
         },
         {
           "id": "09",
@@ -764,7 +782,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "images": [
             "img/dz-r5.jpg?v=3"
           ],
-          "caption": "O cuidado que você começa hoje pode fazer diferença na pele que terá daqui a 10 ou 20 anos.\n\nO banco de colágeno, com tecnologias e bioestimuladores, e o ácido hialurônico podem fazer parte desse planejamento, sempre de acordo com as necessidades de cada pele.\nO segredo não está em fazer mais procedimentos, mas em fazer escolhas bem indicadas e manter a constância nos cuidados.\nQuer começar sua gestão do envelhecimento com estratégia? Agende sua avaliação."
+          "caption": "O cuidado que você começa hoje pode fazer diferença na pele que terá daqui a 10 ou 20 anos.\n\nO banco de colágeno, com tecnologias e bioestimuladores, e o ácido hialurônico podem fazer parte desse planejamento, sempre de acordo com as necessidades de cada pele.\nO segredo não está em fazer mais procedimentos, mas em fazer escolhas bem indicadas e manter a constância nos cuidados.\nQuer começar sua gestão do envelhecimento com estratégia? Agende sua avaliação.",
+          "v": 2
         },
         {
           "id": "10",
@@ -833,6 +852,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
     try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {}
     push();
   };
+  const K = p => (p.v > 1 ? p.id + 'v' + p.v : p.id);
+  const keyV = (p, v) => (v > 1 ? p.id + 'v' + v : p.id);
   function stamp(id){ state[id] = state[id] || {}; state[id].at = new Date().toISOString(); }
   const $ = id => document.getElementById(id);
   const FMT = {post:'Post', carrossel:'Carrossel', reels:'Reels'};
@@ -867,14 +888,16 @@ textarea[readonly]{cursor:text;border-style:dashed}
   function renderGrid(){
     const g = $('grid'); g.textContent = '';
     posts.forEach((_, i) => {
-      const p = posts[i], s = state[p.id] || {};
+      const p = posts[i], s = state[K(p)] || {};
       const b = document.createElement('button');
       b.className = 'tile' + (s.status === 'a' ? ' done-a' : s.status === 'w' ? ' done-w' : '');
       b.setAttribute('aria-label', 'Conteúdo ' + p.id + ', ' + (FMT[p.format] || 'Post') + ', ' + (s.status === 'a' ? 'aprovado' : s.status === 'w' ? 'correção apontada' : 'pendente'));
       b.appendChild(mediaEl((p.images || [])[0], i, p.id));
       const n = document.createElement('span'); n.className = 'num'; n.textContent = p.id; b.appendChild(n);
       if (ICON[p.format]) { const f = document.createElement('span'); f.className = 'fmt'; f.innerHTML = ICON[p.format]; b.appendChild(f); }
+      if (p.v > 1) { const vt = document.createElement('span'); vt.className = 'vtag'; vt.textContent = 'V' + p.v; b.appendChild(vt); }
       if (s.status) { const t = document.createElement('span'); t.className = 'st ' + s.status; t.textContent = s.status === 'a' ? 'Aprovado' : 'Correção'; b.appendChild(t); }
+      else if (p.v > 1) { const t = document.createElement('span'); t.className = 'st n'; t.textContent = 'Nova versão'; b.appendChild(t); }
       b.addEventListener('click', () => open(i));
       g.appendChild(b);
     });
@@ -883,14 +906,14 @@ textarea[readonly]{cursor:text;border-style:dashed}
 
   function summary(){
     const a = [], w = [], pend = [];
-    posts.forEach(p => { const s = state[p.id] || {}; if (s.status === 'a') a.push(p); else if (s.status === 'w') w.push(p); else pend.push(p); });
+    posts.forEach(p => { const s = state[K(p)] || {}; if (s.status === 'a') a.push(p); else if (s.status === 'w') w.push(p); else pend.push(p); });
     return {a, w, pend};
   }
   function summaryText(){
     const {a, w, pend} = summary();
     let t = 'Aprovação de conteúdo · ' + D.client + ' · ' + periodOf(M) + '\n\n';
     t += 'Aprovados (' + a.length + '): ' + (a.length ? a.map(p => p.id).join(', ') : 'nenhum') + '\n\n';
-    t += 'Correções (' + w.length + '):' + (w.length ? '\n' + w.map(p => '• ' + p.id + (state[p.id].type ? ' (' + state[p.id].type + ')' : '') + ': ' + ((state[p.id].note || '').trim() || 'sem observação')).join('\n') : ' nenhuma') + '\n\n';
+    t += 'Correções (' + w.length + '):' + (w.length ? '\n' + w.map(p => '• ' + p.id + (state[K(p)].type ? ' (' + state[K(p)].type + ')' : '') + ': ' + ((state[K(p)].note || '').trim() || 'sem observação')).join('\n') : ' nenhuma') + '\n\n';
     if (pend.length) t += 'Pendentes (' + pend.length + '): ' + pend.map(p => p.id).join(', ');
     return t.trim();
   }
@@ -970,8 +993,14 @@ textarea[readonly]{cursor:text;border-style:dashed}
     requestAnimationFrame(() => { track.style.scrollBehavior = 'auto'; track.scrollLeft = slide * track.clientWidth; track.style.scrollBehavior = ''; update(); });
   }
   function drawSide(){
-    const p = posts[cur], s = state[p.id] || {};
-    $('sTitle').textContent = 'Conteúdo ' + p.id;
+    const p = posts[cur], s = state[K(p)] || {};
+    $('sTitle').textContent = 'Conteúdo ' + p.id + (p.v > 1 ? ' · V' + p.v : '');
+    { const h = $('hist'); h.textContent = ''; let any = false;
+      for (let v = (p.v || 1) - 1; v >= 1; v--) { const o = state[keyV(p, v)]; if (!o || !o.status) continue; any = true;
+        const t = document.createElement('b'); t.textContent = 'Versão ' + v + (o.status === 'a' ? ' · aprovada' : ' · ajuste pedido' + (o.type ? ' (' + o.type + ')' : ''));
+        const n = document.createElement('p'); n.textContent = (o.note || '').trim() || (o.status === 'a' ? 'Sem observação.' : 'Sem descrição.'); h.append(t, n); }
+      h.hidden = !any;
+      $('vnote').hidden = !(p.v > 1); $('vnote').textContent = p.v > 1 ? 'Nova versão com os ajustes. Confira e aprove de novo ou peça novos ajustes.' : ''; }
     $('sWhen').textContent = (FMT[p.format] || 'Post') + (p.date ? ' · ' + fmtDay(p.date) : '');
     $('pFmt').textContent = FMT[p.format] || 'Post';
     $('bAp').setAttribute('aria-pressed', s.status === 'a');
@@ -987,9 +1016,9 @@ textarea[readonly]{cursor:text;border-style:dashed}
   function close(){ $('media').querySelectorAll('video').forEach(v => v.pause()); $('sheet').hidden = true; document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
   function setStatus(v){
     if (readOnly) return;
-    const p = posts[cur], s = state[p.id] || {};
+    const p = posts[cur], s = state[K(p)] || {};
     s.status = s.status === v ? undefined : v;
-    state[p.id] = s; stamp(p.id); save(); drawSide(); renderGrid();
+    state[K(p)] = s; stamp(K(p)); save(); drawSide(); renderGrid();
     if (s.status === 'w') $('types').querySelector('button').focus();
     if (s.status === 'a' && cur < posts.length - 1) setTimeout(() => { cur++; slide = 0; drawMedia(); drawSide(); }, 350);
   }
@@ -999,13 +1028,13 @@ textarea[readonly]{cursor:text;border-style:dashed}
     TYPES.forEach(tp => {
       const b = document.createElement('button'); b.type = 'button'; b.textContent = tp;
       b.setAttribute('aria-pressed', sel === tp);
-      b.onclick = () => { if (readOnly) return; const p = posts[cur]; state[p.id] = state[p.id] || {}; state[p.id].type = tp; stamp(p.id); save(); renderTypes(tp); renderGrid(); $('note').focus(); };
+      b.onclick = () => { if (readOnly) return; const p = posts[cur]; state[K(p)] = state[K(p)] || {}; state[K(p)].type = tp; stamp(K(p)); save(); renderTypes(tp); renderGrid(); $('note').focus(); };
       box.appendChild(b);
     });
   }
   function approvePending(){
     let n = 0;
-    posts.forEach(p => { const s = state[p.id] || {}; if (!s.status) { s.status = 'a'; state[p.id] = s; stamp(p.id); n++; } });
+    posts.forEach(p => { const s = state[K(p)] || {}; if (!s.status) { s.status = 'a'; state[K(p)] = s; stamp(K(p)); n++; } });
     return n;
   }
   $('approveAll').onclick = () => {
@@ -1018,7 +1047,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
   let noteT;
   $('note').addEventListener('input', e => { e.target.style.height = 'auto'; e.target.style.height = Math.max(70, e.target.scrollHeight + 2) + 'px';
     if (readOnly) return;
-    const p = posts[cur]; state[p.id] = state[p.id] || {}; state[p.id].note = e.target.value; stamp(p.id);
+    const p = posts[cur]; state[K(p)] = state[K(p)] || {}; state[K(p)].note = e.target.value; stamp(K(p));
     clearTimeout(noteT); noteT = setTimeout(() => { save(); renderGrid(); }, 300);
   });
   $('prev').onclick = () => { if (cur > 0) { cur--; slide = 0; drawMedia(); drawSide(); } };
@@ -1053,7 +1082,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
   const TITLE = p => { const c = (p.caption || '').split('\n')[0]; return c && c !== 'Legenda em breve.' ? c : (FMT[p.format] || 'Post'); };
   let CM = null;
   function calItem(p, i, cls){
-    const s = (CM === M ? state : ((recs[CM.id] || {}).state || {}))[p.id] || {};
+    const s = (CM === M ? state : ((recs[CM.id] || {}).state || {}))[K(p)] || {};
     const b = document.createElement('button'); b.className = cls;
     const im = document.createElement('img'); im.src = (p.images || [])[0] || ''; im.alt = ''; im.loading = 'lazy';
     b.onclick = () => { $('cal').hidden = true; if (CM !== M) enter(CM); open(i); };
