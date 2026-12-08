@@ -224,7 +224,9 @@ textarea{width:100%;min-height:70px;resize:vertical;background:var(--ink);color:
 .confirm{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
 .confirm p{margin:0;font-size:16px;max-width:52ch}
 .lock{margin-top:18px;border:1px solid var(--lime);color:var(--lime);padding:12px 16px;border-radius:10px;font-size:16px}
-.ro .choice,.ro #approveAll,.ro #fix{opacity:.45;pointer-events:none}
+.ro .choice,.ro #approveAll{opacity:.45;pointer-events:none}
+.ro #fix .types{opacity:.6;pointer-events:none}
+textarea[readonly]{cursor:text;border-style:dashed}
 .thanks{position:fixed;inset:0;z-index:45;background:var(--ink);display:flex;align-items:center;padding-inline:max(24px,env(safe-area-inset-left,0px)) max(24px,env(safe-area-inset-right,0px))}
 .thanks .t-in{max-width:1080px;width:100%;margin:0 auto;display:grid;gap:20px}
 .thanks h2{font-family:var(--f-display);font-weight:400;font-size:clamp(56px,12vw,140px);line-height:.9;margin:0}
@@ -880,7 +882,7 @@ body.ro .yt-acts button:not([aria-pressed=true]){display:none}
     $('pFmt').textContent = FMT[p.format] || 'Post';
     $('bAp').setAttribute('aria-pressed', s.status === 'a');
     $('bAj').setAttribute('aria-pressed', s.status === 'w');
-    $('note').value = s.note || '';
+    $('note').value = s.note || ''; $('note').readOnly = readOnly; requestAnimationFrame(() => { const t = $('note'); t.style.height = 'auto'; t.style.height = Math.max(70, t.scrollHeight + 2) + 'px'; });
     $('fix').hidden = s.status !== 'w';
     renderTypes(s.type);
     $('capbox').textContent = p.caption || '';
@@ -920,7 +922,7 @@ body.ro .yt-acts button:not([aria-pressed=true]){display:none}
   $('bAp').onclick = () => setStatus('a');
   $('bAj').onclick = () => setStatus('w');
   let noteT;
-  $('note').addEventListener('input', e => {
+  $('note').addEventListener('input', e => { e.target.style.height = 'auto'; e.target.style.height = Math.max(70, e.target.scrollHeight + 2) + 'px';
     if (readOnly) return;
     const p = posts[cur]; state[p.id] = state[p.id] || {}; state[p.id].note = e.target.value; stamp(p.id);
     clearTimeout(noteT); noteT = setTimeout(() => { save(); renderGrid(); }, 300);
