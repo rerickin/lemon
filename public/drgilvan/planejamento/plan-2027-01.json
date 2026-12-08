@@ -15,27 +15,48 @@
  "sortBy": "n",
  "items": [
   {
-   "id": "r1",
+   "id": "r1v2",
    "format": "reels",
    "n": 1,
-   "title": "LinearZ: flacidez dos braços",
+   "title": "LinearZ: gordura localizada e flacidez dos braços",
    "date": "2027-01-08",
    "record": true,
    "blocks": [
     {
      "label": "Abertura (gancho inicial)",
-     "text": "Você deixou de usar regata por causa da flacidez dos braços?"
+     "text": "Você emagreceu, mas seus braços continuam flácidos? Ou aquela gordurinha localizada ainda te incomoda?"
     },
     {
      "label": "Desenvolvimento",
-     "text": "(Inserir imagens ilustrativas de flacidez na região interna dos braços.)\nCom o passar dos anos, a perda de colágeno faz com que a pele perca firmeza. E os braços são uma das regiões em que essa alteração pode ficar bastante evidente.\n\n(Inserir imagens do LinearZ sendo aplicado nos braços de uma paciente.)\nAqui na clínica, uma das tecnologias que utilizamos para tratar essa flacidez é o LinearZ.\nPor meio do ultrassom microfocado, conseguimos estimular a produção de colágeno e melhorar progressivamente a firmeza da pele, sem cirurgia, nos casos bem indicados."
+     "text": "(Inserir imagens ilustrativas de gordura localizada e flacidez na região interna dos braços.)\nEssas são duas queixas que recebo frequentemente aqui no consultório. E temos uma tecnologia que pode auxiliar no tratamento de ambas.\n\n(Inserir imagens do LinearZ sendo aplicado nos braços de uma paciente.)\nO LinearZ utiliza o ultrassom focalizado para atuar em diferentes profundidades, auxiliando na redução da gordura localizada e estimulando a produção de colágeno para melhorar a firmeza da pele, sem cirurgia, nos casos bem indicados."
     },
     {
      "label": "Fechamento",
      "text": "Quer saber se essa tecnologia é indicada para o seu caso? Comente QUERO."
     }
    ],
-   "caption": "A flacidez dos braços é uma das queixas que recebo no consultório, especialmente no verão.\nCom o LinearZ, podemos estimular a produção de colágeno e melhorar progressivamente a firmeza da pele, sem cirurgia, quando bem indicado.\n\nQuer entender se esse tratamento faz sentido para o seu caso? Comente QUERO."
+   "caption": "Emagreceu, mas os braços continuam flácidos? Ou aquela gordurinha localizada ainda te incomoda?\nCom o LinearZ, podemos auxiliar na redução da gordura localizada e estimular a produção de colágeno para melhorar a firmeza da pele, sem cirurgia, quando bem indicado.\n\nQuer entender se esse tratamento faz sentido para o seu caso? Comente QUERO.",
+   "prev": {
+    "v": "1",
+    "id": "r1",
+    "title": "LinearZ: flacidez dos braços",
+    "blocks": [
+     {
+      "label": "Abertura (gancho inicial)",
+      "text": "Você deixou de usar regata por causa da flacidez dos braços?"
+     },
+     {
+      "label": "Desenvolvimento",
+      "text": "(Inserir imagens ilustrativas de flacidez na região interna dos braços.)\nCom o passar dos anos, a perda de colágeno faz com que a pele perca firmeza. E os braços são uma das regiões em que essa alteração pode ficar bastante evidente.\n\n(Inserir imagens do LinearZ sendo aplicado nos braços de uma paciente.)\nAqui na clínica, uma das tecnologias que utilizamos para tratar essa flacidez é o LinearZ.\nPor meio do ultrassom microfocado, conseguimos estimular a produção de colágeno e melhorar progressivamente a firmeza da pele, sem cirurgia, nos casos bem indicados."
+     },
+     {
+      "label": "Fechamento",
+      "text": "Quer saber se essa tecnologia é indicada para o seu caso? Comente QUERO."
+     }
+    ],
+    "caption": "A flacidez dos braços é uma das queixas que recebo no consultório, especialmente no verão.\nCom o LinearZ, podemos estimular a produção de colágeno e melhorar progressivamente a firmeza da pele, sem cirurgia, quando bem indicado.\n\nQuer entender se esse tratamento faz sentido para o seu caso? Comente QUERO."
+   },
+   "v": 2
   },
   {
    "id": "r2",
@@ -61,7 +82,7 @@
    "caption": "Manchas nas mãos, no colo ou no rosto? Saiba que existem tecnologias que podem ajudar a clareá-las e melhorar a uniformidade da pele.\nAqui na clínica, contamos com diferentes tecnologias que podem ser associadas em protocolos personalizados, respeitando as características de cada mancha.\n\nQuer entender qual tratamento faz sentido para o seu caso? Comente TRATAMENTO que vamos te chamar no direct."
   },
   {
-   "id": "r3",
+   "id": "r3v2",
    "format": "reels",
    "n": 3,
    "title": "Discovery Pico: cicatrizes",
@@ -78,13 +99,34 @@
     },
     {
      "label": "Fechamento",
-     "text": "Tem uma cicatriz que te incomoda até hoje? Marque sua avaliação pelo link da bio."
+     "text": "Tem uma cicatriz que te incomoda até hoje? Comente CONSULTA que a nossa equipe vai entrar em contato com você."
     }
    ],
-   "caption": "O tempo não precisa ser um impedimento para tratar uma cicatriz.\nCom o Discovery Pico, podemos estimular a remodelação do colágeno, melhorar a textura da pele e suavizar a aparência de determinadas cicatrizes.\nTudo começa com uma avaliação individualizada para definir a melhor estratégia de tratamento.\n\nAgende sua avaliação pelo link da bio."
+   "caption": "O tempo não precisa ser um impedimento para tratar uma cicatriz.\nCom o Discovery Pico, podemos estimular a remodelação do colágeno, melhorar a textura da pele e suavizar a aparência de determinadas cicatrizes.\nTudo começa com uma avaliação individualizada para definir a melhor estratégia de tratamento.\n\nComente CONSULTA que a nossa equipe vai entrar em contato com você.",
+   "prev": {
+    "v": "1",
+    "id": "r3",
+    "title": "Discovery Pico: cicatrizes",
+    "blocks": [
+     {
+      "label": "Abertura (gancho inicial)",
+      "text": "Tem uma cicatriz há anos e acha que não tem mais o que fazer por ela?"
+     },
+     {
+      "label": "Desenvolvimento",
+      "text": "(Inserir imagens de diferentes cicatrizes.)\nMesmo uma cicatriz antiga pode apresentar melhora na textura e na aparência com o tratamento adequado.\n\n(Inserir imagens do Discovery Pico em funcionamento com a ponteira fracionada.)\nUma das tecnologias que utilizamos aqui na clínica é o Discovery Pico, um laser de picossegundos que, com a ponteira adequada, estimula a remodelação do colágeno e ajuda a melhorar a textura da pele.\n\nCada cicatriz tem características diferentes. Por isso, a escolha da tecnologia e dos parâmetros do laser faz toda a diferença no tratamento."
+     },
+     {
+      "label": "Fechamento",
+      "text": "Tem uma cicatriz que te incomoda até hoje? Marque sua avaliação pelo link da bio."
+     }
+    ],
+    "caption": "O tempo não precisa ser um impedimento para tratar uma cicatriz.\nCom o Discovery Pico, podemos estimular a remodelação do colágeno, melhorar a textura da pele e suavizar a aparência de determinadas cicatrizes.\nTudo começa com uma avaliação individualizada para definir a melhor estratégia de tratamento.\n\nAgende sua avaliação pelo link da bio."
+   },
+   "v": 2
   },
   {
-   "id": "r4",
+   "id": "r4v2",
    "format": "reels",
    "n": 4,
    "title": "Discovery Pico: remoção de tatuagem",
@@ -101,16 +143,37 @@
     },
     {
      "label": "Fechamento",
-     "text": "Se remover essa tatuagem está na sua lista de metas para 2027, agende a sua avaliação pelo link da bio."
+     "text": "Se remover essa tatuagem está na sua lista de metas para 2027, comente EU QUERO que a nossa equipe vai te chamar no direct."
     }
    ],
-   "caption": "Tem uma tatuagem que já não representa mais quem você é?\nCom o Discovery Pico, podemos realizar um tratamento personalizado para a remoção de tatuagens, respeitando as características da pele e do pigmento.\nSe remover essa tatuagem está entre as suas metas para 2027, dê esse primeiro passo.\n\nAgende sua avaliação pelo link da bio."
+   "caption": "Tem uma tatuagem que já não representa mais quem você é?\nCom o Discovery Pico, podemos realizar um tratamento personalizado para a remoção de tatuagens, respeitando as características da pele e do pigmento.\nSe remover essa tatuagem está entre as suas metas para 2027, dê esse primeiro passo e comente EU QUERO que a nossa equipe vai te chamar no direct.",
+   "prev": {
+    "v": "1",
+    "id": "r4",
+    "title": "Discovery Pico: remoção de tatuagem",
+    "blocks": [
+     {
+      "label": "Abertura (gancho inicial)",
+      "text": "Essa tatuagem, essa aqui e essa outra têm algo em comum…\n(Dr. Gilvan em tela cheia. Surgem imagens de três tatuagens diferentes, em sequência.)"
+     },
+     {
+      "label": "Desenvolvimento",
+      "text": "Todas foram tratadas aqui na clínica com o Discovery Pico.\n\n(Cortes rápidos mostrando o equipamento, a ponteira e os disparos do laser sobre a tatuagem.)\nEssa tecnologia utiliza pulsos ultrarrápidos para fragmentar o pigmento da tatuagem, permitindo que o próprio organismo o elimine gradualmente.\n\n(Mostrar novamente os antes e depois, dando destaque à evolução das tatuagens.)\nCada tatuagem exige uma estratégia diferente. A cor, a profundidade e a quantidade de pigmento influenciam diretamente no tratamento."
+     },
+     {
+      "label": "Fechamento",
+      "text": "Se remover essa tatuagem está na sua lista de metas para 2027, agende a sua avaliação pelo link da bio."
+     }
+    ],
+    "caption": "Tem uma tatuagem que já não representa mais quem você é?\nCom o Discovery Pico, podemos realizar um tratamento personalizado para a remoção de tatuagens, respeitando as características da pele e do pigmento.\nSe remover essa tatuagem está entre as suas metas para 2027, dê esse primeiro passo.\n\nAgende sua avaliação pelo link da bio."
+   },
+   "v": 2
   },
   {
-   "id": "r5",
+   "id": "r5v2",
    "format": "reels",
    "n": 5,
-   "title": "Morpheus8 + LinearZ",
+   "title": "Morpheus8: flacidez abaixo do queixo",
    "date": "2027-01-18",
    "record": true,
    "blocks": [
@@ -120,14 +183,35 @@
     },
     {
      "label": "Desenvolvimento",
-     "text": "Com o passar dos anos, a pele perde colágeno, o contorno facial fica menos definido e as linhas finas começam a ficar mais evidentes e a textura da pele vira um incômodo que você nem tinha antes.\n\n(Inserir imagens da aplicação do LinearZ.)\nCom o LinearZ, conseguimos atuar em diferentes profundidades, estimulando a produção de colágeno e trabalhando a sustentação facial.\n\n(Transição para imagens da aplicação do Morpheus8.)\nJá com o Morpheus8, uma radiofrequência microagulhada, conseguimos trabalhar a firmeza, a textura e a qualidade da pele.\nA associação dessas tecnologias, quando bem indicada, nos permite tratar diferentes sinais do envelhecimento de forma complementar."
+     "text": "(A imagem do doutor diminui e entra em formato greenscreen, apresentando o antes e depois.)\nOlha esse resultado! Perceba como a melhora da flacidez abaixo do queixo fez diferença na definição do contorno facial, sem alterar os traços do paciente.\nE a tecnologia que utilizamos nesse tratamento foi o Morpheus8.\n\n(Inserir imagens da aplicação do Morpheus8.)\nPor meio da radiofrequência microagulhada, conseguimos estimular a produção e a remodelação do colágeno, melhorando progressivamente a firmeza da pele.\n\n(Retomar as imagens do antes e depois.)\nO objetivo é justamente esse: tratar a flacidez e valorizar o contorno natural do rosto."
     },
     {
      "label": "Fechamento",
-     "text": "Se é esse tipo de rejuvenescimento que você procura, agende sua avaliação pelo link da bio."
+     "text": "Se é esse tipo de rejuvenescimento que você procura, agende sua avaliação."
     }
    ],
-   "caption": "Rejuvenescer sem perder a naturalidade é possível.\nA associação do LinearZ com o Morpheus8, quando bem indicada, permite trabalhar diferentes profundidades da pele, estimulando o colágeno e melhorando a firmeza, a textura e o contorno facial.\nO segredo está na escolha de tratamentos que respeitem seus traços e as necessidades da sua pele.\n\nSe é esse tipo de rejuvenescimento que você procura, agende sua avaliação pelo link da bio."
+   "caption": "Rejuvenescer sem perder a naturalidade é possível.\nNeste caso, o Morpheus8, uma radiofrequência microagulhada, ajudou a tratar a flacidez abaixo do queixo e a melhorar a definição do contorno facial, sem alterar os traços do paciente.\nO segredo está na escolha de tratamentos que respeitem seus traços e as necessidades da sua pele.\n\nSe é esse tipo de rejuvenescimento que você procura, agende sua avaliação.\n\nResultado individual, que pode variar conforme cada caso.",
+   "prev": {
+    "v": "1",
+    "id": "r5",
+    "title": "Morpheus8 + LinearZ",
+    "blocks": [
+     {
+      "label": "Abertura (gancho inicial)",
+      "text": "Você não quer outro rosto. Quer o seu, só que mais firme, né?\n(Dr. Gilvan olhando para a câmera.)"
+     },
+     {
+      "label": "Desenvolvimento",
+      "text": "Com o passar dos anos, a pele perde colágeno, o contorno facial fica menos definido e as linhas finas começam a ficar mais evidentes e a textura da pele vira um incômodo que você nem tinha antes.\n\n(Inserir imagens da aplicação do LinearZ.)\nCom o LinearZ, conseguimos atuar em diferentes profundidades, estimulando a produção de colágeno e trabalhando a sustentação facial.\n\n(Transição para imagens da aplicação do Morpheus8.)\nJá com o Morpheus8, uma radiofrequência microagulhada, conseguimos trabalhar a firmeza, a textura e a qualidade da pele.\nA associação dessas tecnologias, quando bem indicada, nos permite tratar diferentes sinais do envelhecimento de forma complementar."
+     },
+     {
+      "label": "Fechamento",
+      "text": "Se é esse tipo de rejuvenescimento que você procura, agende sua avaliação pelo link da bio."
+     }
+    ],
+    "caption": "Rejuvenescer sem perder a naturalidade é possível.\nA associação do LinearZ com o Morpheus8, quando bem indicada, permite trabalhar diferentes profundidades da pele, estimulando o colágeno e melhorando a firmeza, a textura e o contorno facial.\nO segredo está na escolha de tratamentos que respeitem seus traços e as necessidades da sua pele.\n\nSe é esse tipo de rejuvenescimento que você procura, agende sua avaliação pelo link da bio."
+   },
+   "v": 2
   },
   {
    "id": "r6",
@@ -271,10 +355,10 @@
    "caption": "Será que o skincare coreano revolucionou a dermatologia ou apenas o marketing?\nMuitos dos ativos vendidos como grandes novidades já são conhecidos e utilizados há décadas.\nAlém disso, genética, clima e hábitos de exposição solar influenciam diretamente nas características da nossa pele.\nNão sou contra os cosméticos coreanos. Sou a favor de indicações baseadas em evidências científicas, não em tendências.\n\nE você, já comprou algum produto coreano por influência das redes sociais?"
   },
   {
-   "id": "r11",
+   "id": "r11v2",
    "format": "reels",
    "n": 11,
-   "title": "POV: Você voltou da praia com mais manchas do que fotos",
+   "title": "POV: manchas pós-férias",
    "date": "2027-01-28",
    "record": true,
    "blocks": [
@@ -284,14 +368,35 @@
     },
     {
      "label": "Texto na tela",
-     "text": "POV: Você voltou da praia com mais manchas do que fotos."
+     "text": "POV: Você voltou da praia com mais manchas do que fotos.\n(Inserir logo abaixo, em fonte menor: Leia a legenda.)"
     },
     {
      "label": "Áudio em alta",
      "text": "U Can't Touch This"
     }
    ],
-   "caption": "Se você percebeu o surgimento de novas manchas ou o escurecimento das que já existiam depois das férias, saiba que existem diferentes possibilidades de tratamento.\nSeja com ativos tópicos, tecnologias ou a associação de ambos, o mais importante é identificar o tipo de mancha e definir a estratégia adequada para a sua pele.\n\nAgende sua consulta pelo link da bio e vamos avaliar o melhor tratamento para o seu caso."
+   "caption": "A exposição solar pode favorecer o surgimento de novas manchas e o escurecimento das que já existiam, principalmente em quem tem melasma.\n\nInclusive, parte dos resultados conquistados com o tratamento do melasma pode ser comprometida durante as férias.\n\nPor isso, não adie o retorno ao dermatologista. É importante reavaliar a pele e ajustar o protocolo de tratamento, seja com ativos tópicos, tecnologias ou a associação de ambos, quando indicada.\n\nVamos retomar os cuidados com a sua pele? Agende sua consulta pelo link da bio.",
+   "prev": {
+    "v": "1",
+    "id": "r11",
+    "title": "POV: Você voltou da praia com mais manchas do que fotos",
+    "blocks": [
+     {
+      "label": "Orientação de gravação",
+      "text": "Utilizar um take do Dr. Gilvan preparando uma das tecnologias para tratamento de manchas ou realizando uma aplicação."
+     },
+     {
+      "label": "Texto na tela",
+      "text": "POV: Você voltou da praia com mais manchas do que fotos."
+     },
+     {
+      "label": "Áudio em alta",
+      "text": "U Can't Touch This"
+     }
+    ],
+    "caption": "Se você percebeu o surgimento de novas manchas ou o escurecimento das que já existiam depois das férias, saiba que existem diferentes possibilidades de tratamento.\nSeja com ativos tópicos, tecnologias ou a associação de ambos, o mais importante é identificar o tipo de mancha e definir a estratégia adequada para a sua pele.\n\nAgende sua consulta pelo link da bio e vamos avaliar o melhor tratamento para o seu caso."
+   },
+   "v": 2
   },
   {
    "id": "r12",
