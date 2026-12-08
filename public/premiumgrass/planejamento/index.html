@@ -423,7 +423,7 @@ details.v1 p{margin:6px 0 0;white-space:pre-wrap;color:#77735f;line-height:1.5}
       wn.onclick = () => { if (finalized) return; state[i.id] = s.status === 'w' ? {} : {status:'w', type:'Ajuste no planejamento', note: s.note || '', at: new Date().toISOString()}; save(); renderAll(); setTimeout(() => { const t = $('n-' + i.id); if (t) t.focus(); }, 30); };
       acts.append(ok, wn); card.appendChild(acts);
       if (s.status === 'w') {
-        const n = el('div', 'note'); const t = el('textarea'); t.id = 'n-' + i.id; t.maxLength = 1500; t.placeholder = 'Escreva o que gostaria de mudar neste conteúdo'; t.value = s.note || ''; t.readOnly = finalized;
+        const n = el('div', 'note'); const t = el('textarea'); t.id = 'n-' + i.id; t.placeholder = 'Escreva o que gostaria de mudar neste conteúdo'; t.value = s.note || ''; t.readOnly = finalized;
         t.oninput = () => { state[i.id].note = t.value; save(); updateBar(); };
         n.append(t, el('small', '', finalized ? '' : 'Salvo automaticamente · até 1.500 caracteres')); card.appendChild(n);
       }
