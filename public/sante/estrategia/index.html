@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grupo Santé · Direcionamento estratégico · Lemon Social</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:ital,wght@0,700;0,900;1,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--lime:#C8F20D;--ink:#0A0A0A;--paper:#F4F4F0;--grey:#8a8a8a}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:#000;overflow:hidden;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}
+#vp{position:fixed;inset:0;overflow:hidden}
+#stage{width:1920px;height:1080px;position:absolute;left:50%;top:50%;transform-origin:center}
+.slide{position:absolute;inset:0;padding:110px 130px;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s;overflow:hidden}
+.slide.on{opacity:1;visibility:visible}
+.ink{background:var(--ink);color:#fff}.paper{background:var(--paper);color:var(--ink)}.lime{background:var(--lime);color:var(--ink)}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+.on .rv{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.26s}.d3{transition-delay:.4s}.d4{transition-delay:.54s}.d5{transition-delay:.68s}
+.tag{font-family:'Bebas Neue';font-size:32px;letter-spacing:6px;display:flex;align-items:center;gap:18px}
+.tag::before{content:"";width:56px;height:3px;background:currentColor}
+.ink .tag{color:var(--lime)}
+h1,h2{font-family:'Barlow Condensed';font-weight:900;text-transform:uppercase;line-height:.9;letter-spacing:-1px}
+h2{font-size:120px;margin-top:30px}
+em{font-style:italic;background:var(--lime);color:var(--ink);padding:0 14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lime em{background:var(--ink);color:var(--lime)}
+.ft{position:absolute;left:130px;right:130px;bottom:56px;display:flex;justify-content:space-between;font-family:'Bebas Neue';font-size:26px;letter-spacing:4px;opacity:.75}
+.ft i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--lime);margin:0 10px 3px}
+.lime .ft i{background:var(--ink)}
+/* capa */
+#c1{display:flex;flex-direction:column;justify-content:center}
+#c1 .gr{font-family:'Bebas Neue';font-size:44px;letter-spacing:12px;color:var(--lime)}
+#c1 h1{font-size:236px;margin:10px 0 0 -8px}
+#c1 .sub{font-size:44px;font-weight:500;margin-top:34px;max-width:1100px;line-height:1.25}
+#c1 .casas{display:flex;gap:18px;margin-top:46px}
+#c1 .casas span{border:2px solid var(--lime);color:var(--lime);font-family:'Bebas Neue';font-size:34px;letter-spacing:4px;padding:10px 26px;border-radius:99px}
+/* visão */
+#c2 .tx{font-size:44px;line-height:1.4;max-width:1300px;margin-top:46px;font-weight:500}
+#c2 .tx b{font-weight:700}
+#c2 .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:70px}
+#c2 .tri div{background:var(--ink);color:var(--lime);font-family:'Barlow Condensed';font-weight:900;font-size:64px;text-transform:uppercase;line-height:.95;padding:40px 40px}
+/* posicionamento */
+#c3 .cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:56px}
+.cs{border:2px solid rgba(255,255,255,.2);padding:42px 48px}
+.cs.hi{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.cs .nm{font-family:'Bebas Neue';font-size:38px;letter-spacing:6px}
+.cs h3{font-family:'Barlow Condensed';font-weight:900;font-size:72px;text-transform:uppercase;line-height:.95;margin:12px 0 10px}
+.cs p{font-size:28px;opacity:.85;line-height:1.35}
+.cs small{display:block;font-family:'Bebas Neue';font-size:26px;letter-spacing:4px;margin:34px 0 10px;opacity:.7}
+.cs li{list-style:none;font-size:30px;font-weight:500;padding:10px 0 10px 38px;position:relative;border-top:1px solid currentColor;border-color:rgba(127,127,127,.35)}
+.cs li::before{content:"";position:absolute;left:0;top:22px;width:16px;height:16px;border-radius:50%;background:var(--lime)}
+.cs.hi li::before{background:var(--ink)}
+/* editorial */
+#c4 .split{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:40px;border:3px solid var(--ink)}
+#c4 .half{padding:40px 50px}
+#c4 .half.k{background:var(--ink);color:#fff}
+#c4 .pc{font-family:'Barlow Condensed';font-weight:900;font-size:190px;line-height:.8}
+#c4 .half.k .pc{color:var(--lime)}
+#c4 .ht{font-family:'Bebas Neue';font-size:42px;letter-spacing:4px;margin:16px 0 18px}
+#c4 li{list-style:none;font-size:30px;font-weight:500;padding:8px 0}
+#c4 .bar{height:14px;display:flex;margin-top:0}
+#c4 .bar i{flex:1;background:var(--ink)}#c4 .bar i+i{background:var(--lime)}
+#c4 .fr{font-size:36px;font-weight:700;margin-top:36px}
+/* criativa */
+#c5 .lead{font-size:36px;line-height:1.4;max-width:1150px;margin-top:36px;color:#d6d6d6}
+#c5 .g{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px}
+#c5 .g div{border-top:4px solid var(--lime);padding-top:24px}
+#c5 .g b{display:block;font-family:'Bebas Neue';font-size:30px;letter-spacing:4px;color:var(--lime)}
+#c5 .g span{display:block;font-family:'Barlow Condensed';font-weight:900;font-size:50px;text-transform:uppercase;line-height:1;margin-top:10px}
+#c5 .pills{display:flex;gap:16px;margin-top:64px;flex-wrap:wrap}
+#c5 .pills span{background:#fff;color:var(--ink);font-weight:700;font-size:28px;padding:14px 28px;border-radius:99px}
+/* prioridades */
+#c6 .cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:46px}
+#c6 .cs{border-color:rgba(10,10,10,.2)}
+#c6 .cs li::before{background:var(--ink)}
+#c6 .cs.hi li::before{background:var(--lime)}
+#c6 .cs.hi{background:var(--ink);color:#fff;border-color:var(--ink)}
+#c6 .cs.hi .nm{color:var(--lime)}
+#c6 .cm{margin-top:30px;background:var(--lime);padding:26px 40px;display:flex;align-items:center;gap:30px}
+#c6 .cm b{font-family:'Bebas Neue';font-size:30px;letter-spacing:4px;white-space:nowrap}
+#c6 .cm span{font-size:31px;font-weight:500}
+#c6 .cm span strong{font-weight:700;background:var(--ink);color:var(--lime);padding:0 8px}
+/* fim */
+#c7{display:flex;flex-direction:column;justify-content:center}
+#c7 h2{font-size:150px;margin-top:20px}
+#c7 h2 span{display:block}
+#c7 .lg{font-family:'Bebas Neue';font-size:60px;letter-spacing:8px;margin-top:70px}
+#c7 .lg i{display:inline-block;width:18px;height:18px;border-radius:50%;background:var(--ink);margin:0 14px 6px}
+/* nav */
+#bar{position:fixed;left:0;top:0;height:4px;background:var(--lime);z-index:9;transition:width .4s}
+#nav{position:fixed;right:16px;bottom:14px;z-index:9;display:flex;gap:8px}
+#nav button{width:40px;height:40px;border:0;border-radius:50%;background:rgba(200,242,13,.85);color:#0a0a0a;font-size:18px;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div id="vp"><div id="stage">
+
+<section class="slide ink" id="c1">
+  <div class="gr rv">GRUPO SANTÉ</div>
+  <h1 class="rv d1">Direcionamento<br>estratégico</h1>
+  <p class="sub rv d2">de comunicação para as duas casas.</p>
+  <div class="casas rv d3"><span>SANTÉ 13</span><span>SANTÉ LAGO</span></div>
+  <div class="ft"><span>LEMON<i></i>SOCIAL</span><span>DEZEMBRO 2026</span></div>
+</section>
+
+<section class="slide paper" id="c2">
+  <span class="tag rv">NOSSA VISÃO SOBRE A MARCA</span>
+  <h2 class="rv d1">Uma marca com<br><em>história.</em></h2>
+  <p class="tx rv d2">O Santé já possui história, reconhecimento e um acervo fotográfico de qualidade. Nossa proposta é potencializar esses ativos com uma comunicação <b>mais autoral, audiovisual e comercialmente estratégica.</b></p>
+  <div class="tri rv d3"><div>Fortalecer a identidade.</div><div>Despertar desejo.</div><div>Estimular o consumo.</div></div>
+</section>
+
+<section class="slide ink" id="c3">
+  <span class="tag rv">POSICIONAMENTO</span>
+  <h2 class="rv d1">Brasilidade, gastronomia<br>e a <em>arte de receber.</em></h2>
+  <div class="cols rv d2">
+    <div class="cs"><div class="nm">SANTÉ 13</div><h3>Brasilidade afetiva</h3><p>Tradição, gastronomia e acolhimento.</p>
+      <small>OBJETIVOS ESTRATÉGICOS</small><ul><li>Fidelizar o público atual.</li><li>Atrair novos clientes.</li><li>Aumentar a frequência de consumo.</li></ul></div>
+    <div class="cs hi"><div class="nm">SANTÉ LAGO</div><h3>Paisagem e experiência</h3><p>Brasilidade, gastronomia, paisagem e experiência.</p>
+      <small>OBJETIVOS ESTRATÉGICOS</small><ul><li>Fortalecer a operação do restaurante.</li><li>Aumentar o fluxo de clientes espontâneos.</li><li>Manter a relevância no segmento de eventos.</li></ul></div>
+  </div>
+</section>
+
+<section class="slide paper" id="c4">
+  <span class="tag rv">ESTRATÉGIA EDITORIAL</span>
+  <h2 class="rv d1">Equilíbrio entre<br><em>marca e negócio.</em></h2>
+  <div class="split rv d2">
+    <div class="half k"><div class="pc">50%</div><div class="ht">BRANDING E DESEJO</div><ul><li>Gastronomia sensorial</li><li>Experiência e atmosfera</li><li>História e brasilidade</li></ul></div>
+    <div class="half"><div class="pc">50%</div><div class="ht">COMERCIAL E CONVERSÃO</div><ul><li>Produtos e serviços</li><li>Ocasiões de consumo</li><li>Eventos e programação</li></ul></div>
+  </div>
+  <p class="fr rv d3">Construir desejo e oferecer motivos concretos para frequentar o Santé.</p>
+</section>
+
+<section class="slide ink" id="c5">
+  <span class="tag rv">DIREÇÃO CRIATIVA</span>
+  <h2 class="rv d1">Uma identidade<br><em>em movimento.</em></h2>
+  <p class="lead rv d2">Aproveitamento do acervo fotográfico existente, complementado por uma produção audiovisual que valorize:</p>
+  <div class="g rv d3">
+    <div><b>01</b><span>Gastronomia, processos e texturas</span></div>
+    <div><b>02</b><span>Atmosfera e hospitalidade</span></div>
+    <div><b>03</b><span>Música brasileira e sons reais</span></div>
+    <div><b>04</b><span>Histórias, pessoas e bastidores</span></div>
+  </div>
+  <div class="pills rv d4"><span>Mais conteúdo autoral</span><span>Mais personalidade</span><span>Curadoria estratégica das collabs</span></div>
+</section>
+
+<section class="slide paper" id="c6">
+  <span class="tag rv">PRIORIDADES COMERCIAIS</span>
+  <h2 class="rv d1">Da comunicação<br><em>à mesa.</em></h2>
+  <div class="cols rv d2">
+    <div class="cs"><div class="nm">SANTÉ 13</div><h3>Recorrência</h3><ul><li>Menu executivo</li><li>Encontros em família</li><li>Jantares a dois</li></ul></div>
+    <div class="cs hi"><div class="nm">SANTÉ LAGO</div><h3>Visitas espontâneas</h3><ul><li>Almoços com vista</li><li>Happy hour</li><li>Música e eventos</li></ul></div>
+  </div>
+  <div class="cm rv d3"><b>OBJETIVO EM COMUM</b><span>Fortalecer o movimento durante a semana, com atenção especial às <strong>quartas-feiras.</strong></span></div>
+</section>
+
+<section class="slide lime" id="c7">
+  <span class="tag rv">GRUPO SANTÉ</span>
+  <h2 class="rv d1"><span>Despertar o desejo.</span><span>Criar motivos para visitar.</span><span><em>Construir razões para voltar.</em></span></h2>
+  <div class="lg rv d3">LEMON<i></i>SOCIAL</div>
+</section>
+
+</div></div>
+<div id="nav"><button id="pv" aria-label="Anterior">←</button><button id="nx" aria-label="Próximo">→</button></div>
+<script>
+(function(){
+  var stage=document.getElementById('stage'),slides=[].slice.call(document.querySelectorAll('.slide')),bar=document.getElementById('bar'),cur=-1;
+  function fit(){stage.style.transform='translate(-50%,-50%) scale('+Math.min(innerWidth/1920,innerHeight/1080)+')';}
+  addEventListener('resize',fit);fit();
+  function go(n){n=Math.max(0,Math.min(slides.length-1,n));if(n===cur)return;if(cur>=0)slides[cur].classList.remove('on');cur=n;slides[cur].classList.add('on');bar.style.width=((cur+1)/slides.length*100)+'%';try{history.replaceState(null,'','#'+(cur+1));}catch(e){}}
+  function nx(){go(cur+1)}function pv(){go(cur-1)}
+  addEventListener('keydown',function(e){var k=e.key;if(k==='ArrowRight'||k==='ArrowDown'||k===' '||k==='PageDown'){e.preventDefault();nx();}else if(k==='ArrowLeft'||k==='ArrowUp'||k==='PageUp'){e.preventDefault();pv();}else if(k==='f'||k==='F'){var d=document;d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen();}});
+  document.getElementById('nx').onclick=nx;document.getElementById('pv').onclick=pv;
+  stage.addEventListener('click',function(e){var r=stage.getBoundingClientRect();(e.clientX-r.left)<r.width*0.25?pv():nx();});
+  var x0=null;addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50){dx<0?nx():pv();}x0=null;},{passive:true});
+  var h=parseInt((location.hash||'').replace('#',''),10);go(isNaN(h)?0:h-1);
+})();
+</script>
+</body>
+</html>
