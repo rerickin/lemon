@@ -1,0 +1,328 @@
+{
+ "client": "Santé Lago",
+ "slug": "santelago",
+ "id": "plano-2027-01",
+ "label": "Janeiro",
+ "year": "2027",
+ "month": "2027-01",
+ "signature": "",
+ "frequency": [],
+ "agenda": [],
+ "formatOrder": [
+  "reels",
+  "carrossel"
+ ],
+ "sortBy": "n",
+ "items": [
+  {
+   "id": "r1",
+   "format": "reels",
+   "n": 1,
+   "title": "Conheça o Santé Lago",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "Vídeo sem narração, com letterings pontuais, fixado no perfil."
+    },
+    {
+     "label": "Sugestão de cenas",
+     "text": "• Plano aberto do lago e da Ponte JK.\n• Fachada e entrada do restaurante.\n• Planos abertos dos ambientes.\n• Preparação e finalização de pratos.\n• Pratos sendo servidos à mesa.\n• Espaço kids.\n• Preparação de drinks e brinde.\n• Restaurante iluminado ao anoitecer.\n• Plano aberto da casa com vista para o lago."
+    },
+    {
+     "label": "Trilha",
+     "text": "Instrumental brasileira, preferencialmente samba-jazz ou bossa nova contemporânea. Cortes acompanhando a musicalidade."
+    }
+   ],
+   "caption": "Na orla da Ponte JK, desde 2020.\nCozinha contemporânea, bons drinks e uma vista privilegiada de Brasília.\nPara almoçar em família, encontrar os amigos no fim da tarde ou jantar à beira do Lago Paranoá.\nEscolha a companhia e venha nos visitar."
+  },
+  {
+   "id": "r2",
+   "format": "reels",
+   "n": 2,
+   "title": "Da cozinha à mesa",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Observação",
+     "text": "Gostaríamos da sugestão de vocês para a escolha do prato deste vídeo, considerando o apelo visual dos ingredientes e a apresentação final. Podemos também priorizar algum prato do cardápio que vocês considerem estratégico dar mais visibilidade neste momento. [Qual prato?]"
+    },
+    {
+     "label": "Sequência de cenas",
+     "text": "• Montagem do prato.\n• Finalização pelo chef.\n• Garçom retirando o prato da bancada.\n• Prato sendo servido à mesa, com uma boa vista ao fundo.\n• Close do prato finalizado."
+    }
+   ],
+   "caption": "Da cozinha à mesa: [nome do prato].\n[Breve descrição dos ingredientes.]\nUma sugestão para o seu próximo almoço ou jantar à beira do Lago Paranoá."
+  },
+  {
+   "id": "r3",
+   "format": "reels",
+   "n": 3,
+   "title": "Drink com vista",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Headline",
+     "text": "Quem topa um drink com essa vista?"
+    },
+    {
+     "label": "Sequência de cenas",
+     "text": "• Plano aberto do rooftop com vista para o lago.\n• Drink sendo servido à mesa."
+    }
+   ],
+   "caption": "Já encaminha esse vídeo pra quem vai dividir a mesa com você.\nO próximo encontro é no rooftop do Santé Lago."
+  },
+  {
+   "id": "r4",
+   "format": "reels",
+   "n": 4,
+   "title": "O chef apresenta",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "Vídeo com fala do chef, intercalada com imagens do preparo e da finalização do prato."
+    },
+    {
+     "label": "Observação",
+     "text": "Gostaríamos da sugestão do chef para a escolha de um prato que tenha alguma curiosidade interessante sobre sua criação, combinação de ingredientes ou técnica de preparo. A partir dessa definição, desenvolveremos o roteiro de fala e a legenda. [Qual prato?]"
+    },
+    {
+     "label": "Sequência de cenas",
+     "text": "• Chef olhando diretamente para a câmera, apresentando uma curiosidade sobre o prato.\n• Close dos principais ingredientes.\n• Etapas do preparo, com a fala do chef em off.\n• Montagem e finalização do prato.\n• Chef compartilhando uma dica de degustação ou explicando o diferencial da receita.\n• Prato servido à mesa."
+    }
+   ],
+   "caption": "[A legenda será desenvolvida após a escolha do prato pelo chef.]"
+  },
+  {
+   "id": "r5",
+   "format": "reels",
+   "n": 5,
+   "title": "Foodporn: entrada para compartilhar",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Take 01",
+     "text": "Câmera fixa, posicionada de cima para baixo, com a porção de Arancini centralizada à mesa. Mãos entram no enquadramento, retirando os bolinhos até restar apenas um."
+    },
+    {
+     "label": "Take 02",
+     "text": "Close de uma porção sendo mergulhada no molho ou partida ao meio, explorando sua textura."
+    }
+   ],
+   "caption": "O Arancini chega à mesa antes dos pratos principais, mas corre o risco de ser o mais comentado do almoço.\nJá experimentou?"
+  },
+  {
+   "id": "r6",
+   "format": "reels",
+   "n": 6,
+   "title": "Coquetelaria: Passione",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Sequência de cenas",
+     "text": "• Close do gelo sendo colocado no copo.\n• Ingredientes sendo dosados pelo bartender.\n• Preparo do drink.\n• Bebida sendo servida no copo.\n• Drink pronto sobre o balcão, com movimento suave de aproximação da câmera."
+    },
+    {
+     "label": "Lettering",
+     "text": "Na cena final, inserir apenas: Passione"
+    }
+   ],
+   "caption": "Se você ainda não tem um drink favorito no Santé Lago, podemos começar pelo Passione.\nPeça na sua próxima visita e depois conta pra gente se acertamos na indicação."
+  },
+  {
+   "id": "r7",
+   "format": "reels",
+   "n": 7,
+   "title": "Foodporn: Brownie da Popó",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Direcionamento de captação",
+     "text": "01 · Close da calda de doce de leite sendo derramada sobre o brownie.\n02 · Crocante de nozes sendo salpicado sobre a sobremesa, em leve câmera lenta.\n03 · Close do prato finalizado, com movimento suave de aproximação da câmera."
+    },
+    {
+     "label": "Lettering",
+     "text": "Brownie da Popó."
+    }
+   ],
+   "caption": "O Brownie da Popó é um bom motivo para deixar espaço para a sobremesa.\nExperimente na sua próxima visita ao Santé Lago."
+  },
+  {
+   "id": "rc1",
+   "format": "reels",
+   "n": 8,
+   "title": "Collab · Menu executivo completo",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "Reel em collab entre os perfis do Santé 13 e do Santé Lago."
+    },
+    {
+     "label": "Cenas",
+     "text": "Apresentar todas as opções do executivo."
+    },
+    {
+     "label": "Headline de abertura",
+     "text": "7 opções. 3 etapas. R$ 79,90.\nMenu Executivo Santé."
+    },
+    {
+     "label": "Encerramento",
+     "text": "Entrada + prato principal + sobremesa\nVálido em dias úteis, apenas no almoço."
+    }
+   ],
+   "caption": "De bolinho de cupim a petit gâteau de Romeu e Julieta: o difícil vai ser escolher.\nSão duas opções de entrada, três de prato principal e duas de sobremesa para você montar seu almoço por R$ 79,90.\nDisponível no Santé 13 e no Santé Lago."
+  },
+  {
+   "id": "rc2",
+   "format": "reels",
+   "n": 9,
+   "title": "Collab · Monte seu executivo",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "Reel em collab entre os perfis do Santé 13 e do Santé Lago."
+    },
+    {
+     "label": "Sequência de cenas",
+     "text": "• Abertura com texto na tela: Como seria seu almoço com o menu executivo do Santé?\n• Tela dividida horizontalmente em duas partes: Escolha sua entrada.\n• Tela dividida horizontalmente em três partes: Escolha seu principal.\n• Tela dividida horizontalmente em duas partes: Escolha sua sobremesa.\n• Tela inteira com um menu completo: Seu almoço em 3 etapas por R$ 79,90."
+    }
+   ],
+   "caption": "Bolinho de cupim ou saladinha de quinoa? Picadinho, pescada ou paillard? Creme belga ou Bento Gâteau?\nSão 12 combinações possíveis por R$ 79,90.\n\nConta pra gente: qual seria a sua?\nMenu executivo disponível no Santé 13 e no Santé Lago.\nVálido em dias úteis, exclusivamente no almoço."
+  },
+  {
+   "id": "rc3",
+   "format": "reels",
+   "n": 10,
+   "title": "Collab · POV: Seu horário de almoço",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "Reel em collab entre os perfis do Santé 13 e do Santé Lago. Take único, sem narração, com texto na tela."
+    },
+    {
+     "label": "Texto na tela",
+     "text": "POV: você encontrou seu novo lugar favorito para almoçar."
+    },
+    {
+     "label": "Encerramento",
+     "text": "Menu executivo Santé.\nEntrada + principal + sobremesa por R$ 79,90."
+    }
+   ],
+   "caption": "Seu horário de almoço acaba de ganhar um novo endereço. Ou melhor, dois.\nMenu executivo Santé: entrada, prato principal e sobremesa por R$ 79,90.\nDisponível no Santé 13 e no Santé Lago, em dias úteis, exclusivamente no almoço."
+  },
+  {
+   "id": "c1",
+   "format": "carrossel",
+   "n": 1,
+   "title": "Agenda musical de janeiro",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "Carrossel, que pode ser desmembrado em postagens estáticas ao longo do mês."
+    },
+    {
+     "label": "Lâmina 01 · Capa",
+     "text": "Janeiro ao som do Santé.\nAgenda musical | Santé Lago"
+    },
+    {
+     "label": "Conteúdo",
+     "text": "Programação musical de janeiro. [Aguardando a programação musical de janeiro]"
+    }
+   ],
+   "caption": "[A legenda será desenvolvida após o recebimento da programação musical de janeiro, considerando as atrações, datas, horários e demais informações pertinentes.]"
+  },
+  {
+   "id": "c2",
+   "format": "carrossel",
+   "n": 2,
+   "title": "Happy Hour Santé Lago",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Lâmina 01 · Capa",
+     "text": "Um fim de tarde desses e você querendo ir direto pra casa.\nFotografia do rooftop durante o pôr do sol."
+    },
+    {
+     "label": "Lâmina 02 · Drinks",
+     "text": "Já escolheu o seu primeiro drink?\nUsar a fotografia do acervo de um drink do cardápio happy hour."
+    },
+    {
+     "label": "Lâmina 03 · Gastronomia",
+     "text": "E pra acompanhar o brinde?\nUsar a fotografia do acervo de uma das entradas participantes do happy hour."
+    },
+    {
+     "label": "Lâmina 04 · Horários",
+     "text": "Happy Hour Santé Lago\nDe terça a quinta-feira, das 16h às 21h.\nDe sexta a domingo, das 16h às 20h.\nOrla da Ponte JK."
+    }
+   ],
+   "caption": "Se depender da gente, seus planos para o fim de tarde já estão feitos.\nChama os amigos e vem aproveitar o happy hour do Santé Lago.\nDe terça a quinta-feira, das 16h às 21h. De sexta a domingo, das 16h às 20h.\nSanté Lago | Orla da Ponte JK"
+  },
+  {
+   "id": "c3",
+   "format": "carrossel",
+   "n": 3,
+   "title": "Espaço Kids",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Lâmina 01 · Capa",
+     "text": "Quem disse que escolher um restaurante com as crianças precisa ser complicado?\nFotografia ampla do espaço kids."
+    },
+    {
+     "label": "Lâmina 02 · Gastronomia",
+     "text": "Eles também têm vez no cardápio.\nFotografia do prato infantil, acompanhada do nome e da descrição."
+    },
+    {
+     "label": "Lâmina 03 · Convite",
+     "text": "O próximo almoço em família já tem endereço."
+    }
+   ],
+   "caption": "Já decidiu onde vai almoçar com a família neste fim de semana?\nNo Santé Lago, além da nossa gastronomia e da vista para o Lago Paranoá, contamos com espaço kids e uma opção no cardápio especialmente para as crianças.\nEsperamos vocês por aqui!"
+  },
+  {
+   "id": "c4",
+   "format": "carrossel",
+   "n": 4,
+   "title": "Eventos no Santé Lago",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Lâmina 01 · Capa",
+     "text": "Já imaginou seu próximo evento com essa vista?"
+    },
+    {
+     "label": "Lâmina 02 · Estrutura",
+     "text": "De encontros corporativos a celebrações entre amigos."
+    },
+    {
+     "label": "Lâmina 03 · Gastronomia",
+     "text": "Seus convidados merecem um bom cardápio."
+    },
+    {
+     "label": "Lâmina 04 · Convite",
+     "text": "Tem uma data em mente? Clique no link da bio."
+    }
+   ],
+   "caption": "Aniversários, confraternizações, encontros corporativos e outras boas razões para reunir pessoas.\nO Santé Lago conta com estrutura para receber diferentes formatos de eventos, com gastronomia contemporânea e uma vista privilegiada de Brasília.\nTem uma data em mente? Entre em contato com nossa equipe e conheça as possibilidades."
+  }
+ ]
+}

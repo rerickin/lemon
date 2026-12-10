@@ -307,8 +307,7 @@ h1 b,h2 b{font-weight:500}
 
 <script>
 // Fotos: preencher quando chegarem. Ex.: capa: 'img/capa.jpg'
-const PHOTOS = Object.fromEntries(['capa','visao','sante13','santelago','dc1','dc2','dc3','dc4'].map(n => [n, '/midia/sante/' + n + '.jpg']));
-PHOTOS.final = '/midia/sante/santelago.jpg';
+const PHOTOS = {};
 document.querySelectorAll('.ph[data-slot]').forEach(el => { const src = PHOTOS[el.dataset.slot]; if (src) { el.style.backgroundImage = 'url(' + src + ')'; el.classList.add('has'); } });
 const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12}) : null;
 document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
