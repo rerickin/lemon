@@ -1,0 +1,335 @@
+{
+ "client": "Santé 13",
+ "slug": "sante13",
+ "id": "plano-2027-01",
+ "label": "Janeiro",
+ "year": "2027",
+ "month": "2027-01",
+ "signature": "",
+ "frequency": [],
+ "agenda": [],
+ "formatOrder": [
+  "reels",
+  "carrossel"
+ ],
+ "sortBy": "n",
+ "items": [
+  {
+   "id": "r1",
+   "format": "reels",
+   "n": 1,
+   "title": "A casa",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Direcionamento",
+     "text": "Apresentação do restaurante, post fixado no topo do perfil."
+    },
+    {
+     "label": "Abertura",
+     "text": "Fachada do Santé 13 ao entardecer, luz baixa, entrada iluminada. Plano fixo, 2 segundos, sem corte brusco."
+    },
+    {
+     "label": "Sequência de cenas",
+     "text": "• Figueira, jardim, vegetação e planos abertos do restaurante.\n• Preparos, finalizações e diferentes pratos chegando à mesa.\n• Serviço, taças, iluminação, velas e pessoas à mesa.\n• Plano aberto do jardim à noite, luz das velas espalhada entre as mesas.\n• Fechamento no letreiro ou fachada do Santé 13, plano fixo final."
+    },
+    {
+     "label": "Trilha",
+     "text": "Instrumental brasileiro, território bossa nova ou samba-jazz, sem cair naquela estética de vídeo institucional corporativo."
+    }
+   ],
+   "caption": "Desde 2012, na Asa Norte.\nUma cozinha contemporânea, um jardim que é parte da nossa identidade e uma boa mesa para aproveitar sem pressa.\nPara um almoço durante a semana, um jantar a dois ou aquele encontro com amigos que estava faltando na agenda.\nSe você ainda não conhece o Santé 13, fica o convite.\nReservas pelo link da bio."
+  },
+  {
+   "id": "r2",
+   "format": "reels",
+   "n": 2,
+   "title": "Preparo e finalização de um prato",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Observação",
+     "text": "Aqui vou pedir a sugestão de vocês para esse prato. Caso em janeiro tenha o especial do mês, ele cabe aqui. [Qual prato?]"
+    },
+    {
+     "label": "Abertura",
+     "text": "Mão pegando o primeiro ingrediente na bancada, plano fechado, foco raso."
+    },
+    {
+     "label": "Sequência de cenas",
+     "text": "• Corte do ingrediente principal, faca e tábua, som real de corte.\n• Panela ou frigideira em ação, calor, vapor subindo.\n• Montagem do prato (molho, azeite ou último ingrediente sendo finalizado).\n• Prato pronto sendo levantado da bancada e levado até a mesa.\n• Fechamento no prato já na mesa."
+    }
+   ],
+   "caption": "Da cozinha à mesa: [nome do prato]\nUma das sugestões do nosso cardápio para o seu próximo almoço ou jantar no Santé 13.\nReservas pelo link da bio."
+  },
+  {
+   "id": "r3",
+   "format": "reels",
+   "n": 3,
+   "title": "Equipe e clientes",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Sequência de cenas",
+     "text": "• Funcionário olhando para a câmera, em um ambiente característico da casa.\n• Garçom entregando o cardápio.\n• Garçom anotando o pedido com um sorriso discreto.\n• Conferência das reservas e organização das cadeiras.\n• Close no polimento das taças, disposição dos talheres e alinhamento das mesas.\n• Funcionário recebendo e cumprimentando clientes.\n• Funcionário olhando diretamente para a câmera e acenando."
+    },
+    {
+     "label": "Narração",
+     "text": "Depois de alguns anos trabalhando no Santé, você começa a desenvolver uma habilidade curiosa: adivinhar pedidos.\nO cliente chega, pede o cardápio, passa uns cinco minutos escolhendo… e pede exatamente o que você imaginava.\nAntes de abrir a casa, a gente confere as reservas, organiza o salão, prepara as mesas e deixa tudo pronto para o serviço.\nUma das coisas que mais gosto daqui é encontrar rostos conhecidos ao longo da semana. Alguns acompanham o Santé desde a inauguração.\nE, se você ainda não conhece a casa, passa aqui qualquer dia. Vai ser um prazer receber você."
+    }
+   ],
+   "caption": "Depois de tantos anos atendendo na Asa Norte, nossos garçons já conseguem acertar alguns pedidos antes mesmo de o cliente abrir o cardápio.\nSerá que eles acertariam o seu?"
+  },
+  {
+   "id": "r4",
+   "format": "reels",
+   "n": 4,
+   "title": "Jantar a dois",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Orientação de gravação",
+     "text": "Priorizar enquadramentos fechados, sem mostrar os rostos. A presença humana será explorada por meio das mãos, dos braços e dos gestos naturais à mesa."
+    },
+    {
+     "label": "Texto na tela",
+     "text": "Que tal trocar o jantar de casa pelo Santé hoje?"
+    },
+    {
+     "label": "Direcionamento de captação",
+     "text": "01 · Plano fechado da mesa posta, com velas acesas e duas taças.\n02 · Vinho sendo servido.\n03 · Entrada chegando à mesa.\n04 · Mãos compartilhando a entrada.\n05 · Dois pratos principais sendo servidos.\n06 · Close no corte de um dos pratos.\n07 · Duas taças brindando.\n08 · Plano mais aberto da mesa, com o jardim iluminado ao fundo.\n09 · Assinatura Santé 13 e chamada para reservas."
+    }
+   ],
+   "caption": "Não precisa esperar pelo sábado.\nEscolha uma boa companhia, peça seu vinho favorito e venha jantar com a gente.\n\nReservas pelo link da bio."
+  },
+  {
+   "id": "r5",
+   "format": "reels",
+   "n": 5,
+   "title": "Especial do chef: Camarão & Baroa",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Narração do chef",
+     "text": "Se você gosta de camarão, deixa eu te apresentar uma combinação que vale a pena experimentar.\nA gente começa com a batata-baroa, que muita gente conhece como mandioquinha, e prepara uma musseline, que é uma espécie de purê bem leve e aveludado.\nOs camarões são grelhados na manteiga de ervas. Na montagem, acrescentamos tomate grelhado, cebola caramelizada e finalizamos com salsa.\nA baroa tem um sabor naturalmente adocicado que combina muito bem com o camarão.\nAgora, uma dica: na hora de experimentar, coloque um pouco de cada ingrediente no garfo.\nDepois me conta o que achou."
+    },
+    {
+     "label": "Sequência de cenas",
+     "text": "• Batata-baroa e demais ingredientes na bancada.\n• Preparo da musseline, valorizando sua textura.\n• Camarões sendo grelhados na manteiga de ervas.\n• Preparo dos tomates e da cebola.\n• Chef dispondo a musseline no prato.\n• Montagem e finalização com salsa.\n• Chef apresentando o prato pronto e close no prato."
+    }
+   ],
+   "caption": "Já experimentou a combinação de camarão com batata-baroa?\nCamarões na manteiga de ervas, musseline de baroa, tomate grelhado e cebola caramelizada.\nUma das sugestões do nosso chef para o seu próximo almoço ou jantar no Santé 13."
+  },
+  {
+   "id": "r6",
+   "format": "reels",
+   "n": 6,
+   "title": "Sobremesa: Foodporn Torta de café",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Direcionamento de captação",
+     "text": "Câmera fixa, posicionada de cima para baixo (plano zenital), com enquadramento fechado no prato. A cada corte, um pedaço da sobremesa é retirado com o garfo, até que reste apenas uma pequena porção ou o prato esteja vazio."
+    },
+    {
+     "label": "Texto na tela (ao final)",
+     "text": "Quem disse que não ia querer sobremesa?"
+    }
+   ],
+   "caption": "A gente sabe como termina o famoso “vou só experimentar”.\nJá provou a Torta de café?",
+   "ref": "https://www.instagram.com/p/DfmJGtuAwCv/"
+  },
+  {
+   "id": "r7",
+   "format": "reels",
+   "n": 7,
+   "title": "Convite para almoçar",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Take 01",
+     "text": "Câmera fixa, posicionada lateralmente à mesa, com o jardim ao fundo. O garçom serve dois pratos, um após o outro. A mesa já estará posta, com bebidas servidas."
+    },
+    {
+     "label": "Take 02 (opcional)",
+     "text": "Close de um dos pratos sendo degustado."
+    }
+   ],
+   "caption": "Já escolheu a companhia? O endereço é na Asa Norte.\nVenha almoçar no Santé 13."
+  },
+  {
+   "id": "rc1",
+   "format": "reels",
+   "n": 8,
+   "title": "Collab · Menu executivo completo",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "Reel em collab entre os perfis do Santé 13 e do Santé Lago."
+    },
+    {
+     "label": "Cenas",
+     "text": "Apresentar todas as opções do executivo."
+    },
+    {
+     "label": "Headline de abertura",
+     "text": "7 opções. 3 etapas. R$ 79,90.\nMenu Executivo Santé."
+    },
+    {
+     "label": "Encerramento",
+     "text": "Entrada + prato principal + sobremesa\nVálido em dias úteis, apenas no almoço."
+    }
+   ],
+   "caption": "De bolinho de cupim a petit gâteau de Romeu e Julieta: o difícil vai ser escolher.\nSão duas opções de entrada, três de prato principal e duas de sobremesa para você montar seu almoço por R$ 79,90.\nDisponível no Santé 13 e no Santé Lago.",
+   "ref": "https://www.instagram.com/p/DgIJEdcN-p0/"
+  },
+  {
+   "id": "rc2",
+   "format": "reels",
+   "n": 9,
+   "title": "Collab · Monte seu executivo",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "Reel em collab entre os perfis do Santé 13 e do Santé Lago."
+    },
+    {
+     "label": "Sequência de cenas",
+     "text": "• Abertura com texto na tela: Como seria seu almoço com o menu executivo do Santé?\n• Tela dividida horizontalmente em duas partes: Escolha sua entrada.\n• Tela dividida horizontalmente em três partes: Escolha seu principal.\n• Tela dividida horizontalmente em duas partes: Escolha sua sobremesa.\n• Tela inteira com um menu completo: Seu almoço em 3 etapas por R$ 79,90."
+    },
+    {
+     "label": "Outras referências",
+     "text": "https://www.instagram.com/reel/Db_HkRLK5xu/\nhttps://www.instagram.com/p/DXwp8jkPiL9/"
+    }
+   ],
+   "caption": "Bolinho de cupim ou saladinha de quinoa? Picadinho, pescada ou paillard? Creme belga ou Bento Gâteau?\nSão 12 combinações possíveis por R$ 79,90.\n\nConta pra gente: qual seria a sua?\nMenu executivo disponível no Santé 13 e no Santé Lago.\nVálido em dias úteis, exclusivamente no almoço.",
+   "ref": "https://www.instagram.com/p/Dd9OcZ9uOL9/"
+  },
+  {
+   "id": "rc3",
+   "format": "reels",
+   "n": 10,
+   "title": "Collab · POV: Seu horário de almoço",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "Reel em collab entre os perfis do Santé 13 e do Santé Lago. Take único, sem narração, com texto na tela."
+    },
+    {
+     "label": "Texto na tela",
+     "text": "POV: você encontrou seu novo lugar favorito para almoçar."
+    },
+    {
+     "label": "Encerramento",
+     "text": "Menu executivo Santé.\nEntrada + principal + sobremesa por R$ 79,90."
+    }
+   ],
+   "caption": "Seu horário de almoço acaba de ganhar um novo endereço. Ou melhor, dois.\nMenu executivo Santé: entrada, prato principal e sobremesa por R$ 79,90.\nDisponível no Santé 13 e no Santé Lago, em dias úteis, exclusivamente no almoço."
+  },
+  {
+   "id": "c1",
+   "format": "carrossel",
+   "n": 1,
+   "title": "Agenda musical de janeiro",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Formato",
+     "text": "Carrossel, ou desmembrar em posts estáticos."
+    },
+    {
+     "label": "Conteúdo",
+     "text": "Programação musical de janeiro: atrações, datas e horários. [Aguardando a programação musical de janeiro]"
+    }
+   ],
+   "caption": "[A legenda será desenvolvida após o recebimento da programação musical de janeiro, considerando as atrações, datas, horários e demais informações pertinentes.]"
+  },
+  {
+   "id": "c2",
+   "format": "carrossel",
+   "n": 2,
+   "title": "Destaque gastronômico",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Lâmina 01 · Capa",
+     "text": "Motivos para não pedir o de sempre.\nFotografia do prato completo (usar do acervo existente)."
+    },
+    {
+     "label": "Lâmina 02 · Produto",
+     "text": "Mignon & Legumes Grelhados\nEscalope de mignon ao molho de três mostardas, acompanhado de legumes grelhados: batata-doce roxa, brócolis, cenoura, abobrinha e tomate-cereja.\nFotografia em close, valorizando as texturas e os ingredientes do prato."
+    },
+    {
+     "label": "Lâmina 03 · Convite",
+     "text": "Já sabe o que pedir na próxima visita."
+    }
+   ],
+   "caption": "A gente entende que você tenha um prato favorito por aqui. Mas vale a pena abrir uma exceção para o Mignon & Legumes Grelhados.\nEscalope de mignon ao molho de três mostardas, acompanhado de legumes grelhados: batata-doce roxa, brócolis, cenoura, abobrinha e tomate-cereja.\nExperimente na sua próxima visita ao Santé 13."
+  },
+  {
+   "id": "c3",
+   "format": "carrossel",
+   "n": 3,
+   "title": "O chef recomenda",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Observação",
+     "text": "Sugeri pratos da categoria “Especiais do Chef”, mas podemos ajustar a seleção caso considerem que outros pratos do cardápio mereçam mais destaque."
+    },
+    {
+     "label": "Lâmina 01 · Capa",
+     "text": "3 pratos que mereciam ser mais pedidos, segundo o nosso chef.\nRetrato do chef no ambiente da cozinha."
+    },
+    {
+     "label": "Lâminas 02, 03 e 04",
+     "text": "Fotografia de cada prato, acompanhada do nome e de um comentário pessoal do chef.\nPratos: Funghi (especial do chef), Lemon Tuna e Bacalhau à lagareiro."
+    }
+   ],
+   "caption": "Todo mundo tem seu favorito no Santé. Mas será que você já experimentou os favoritos de quem trabalha na nossa cozinha?\nPedimos ao chef que selecionasse três pratos que, na opinião dele, mereciam um pouco mais de atenção.\nQual deles você ainda não experimentou?"
+  },
+  {
+   "id": "c4",
+   "format": "carrossel",
+   "n": 4,
+   "title": "Faz tempo que você não vem?",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Lâmina 01 · Capa",
+     "text": "Quanto tempo faz que você não almoça debaixo da nossa figueira?\nFotografia icônica do jardim."
+    },
+    {
+     "label": "Lâmina 02",
+     "text": "Que não pede aquele seu prato favorito?\nFotografia de algum prato."
+    },
+    {
+     "label": "Lâmina 03",
+     "text": "Ou marca um jantar que termina horas depois do previsto?\nFotografia do salão à luz de velas."
+    },
+    {
+     "label": "Lâmina 04",
+     "text": "Tá na hora de voltar, né?\nSanté 13 | Asa Norte."
+    }
+   ],
+   "caption": "Desde 2012, muita coisa aconteceu por aqui. E talvez algumas das suas melhores histórias tenham passado pelas nossas mesas.\nSe faz tempo que você não aparece, considere este um convite.\nVamos colocar a conversa em dia?"
+  }
+ ]
+}
