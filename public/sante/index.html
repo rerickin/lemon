@@ -107,12 +107,14 @@ h1 b,h2 b{font-weight:500}
 .days .on{background:var(--ink);color:var(--lime);border-color:var(--ink)}
 .days .on::after{background:var(--lime)}
 /* 7 fechamento + CTA */
-.end{min-height:100vh;overflow:hidden}
+.end{min-height:100vh;overflow:hidden;isolation:isolate}
 .end .ph{position:absolute;inset:0;border-radius:0;opacity:.55}
-.end .ph.has{opacity:.32}
+.end .ph.has{opacity:.45}
+.end::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,14,13,.92) 0%,rgba(14,14,13,.7) 55%,rgba(14,14,13,.35) 100%);z-index:0}
+.end .ph{z-index:-1}
 .ph.has .cap{background:linear-gradient(transparent,rgba(0,0,0,.65));left:0;right:0;bottom:0;padding:30px 14px 12px}
 .end .ph svg.sym{width:22%;opacity:.35}
-.end .wrap{position:relative}
+.end .wrap{position:relative;z-index:1}
 .end .lab.top{color:var(--lime);margin-bottom:22px}
 .end h2{font-size:clamp(34px,4.4vw,56px);line-height:1.2}
 .cta{margin-top:56px;border-top:1px solid var(--line);padding-top:36px;max-width:760px}
@@ -305,7 +307,8 @@ h1 b,h2 b{font-weight:500}
 
 <script>
 // Fotos: preencher quando chegarem. Ex.: capa: 'img/capa.jpg'
-const PHOTOS = Object.fromEntries(['capa','visao','sante13','santelago','dc1','dc2','dc3','dc4','final'].map(n => [n, '/midia/sante/' + n + '.jpg']));
+const PHOTOS = Object.fromEntries(['capa','visao','sante13','santelago','dc1','dc2','dc3','dc4'].map(n => [n, '/midia/sante/' + n + '.jpg']));
+PHOTOS.final = '/midia/sante/santelago.jpg';
 document.querySelectorAll('.ph[data-slot]').forEach(el => { const src = PHOTOS[el.dataset.slot]; if (src) { el.style.backgroundImage = 'url(' + src + ')'; el.classList.add('has'); } });
 const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12}) : null;
 document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
