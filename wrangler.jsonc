@@ -9,7 +9,7 @@
     "directory": "./public/",
     "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*", "/a/*"]
+    "run_worker_first": ["/api/*", "/a/*", "/midia/*"]
   },
   "kv_namespaces": [
     { "binding": "APROVA", "id": "c48f428ee6b244f4906fe227285a8fb0" }

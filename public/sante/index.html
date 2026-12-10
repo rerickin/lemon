@@ -109,6 +109,8 @@ h1 b,h2 b{font-weight:500}
 /* 7 fechamento + CTA */
 .end{min-height:100vh;overflow:hidden}
 .end .ph{position:absolute;inset:0;border-radius:0;opacity:.55}
+.end .ph.has{opacity:.32}
+.ph.has .cap{background:linear-gradient(transparent,rgba(0,0,0,.65));left:0;right:0;bottom:0;padding:30px 14px 12px}
 .end .ph svg.sym{width:22%;opacity:.35}
 .end .wrap{position:relative}
 .end .lab.top{color:var(--lime);margin-bottom:22px}
@@ -303,7 +305,7 @@ h1 b,h2 b{font-weight:500}
 
 <script>
 // Fotos: preencher quando chegarem. Ex.: capa: 'img/capa.jpg'
-const PHOTOS = {};
+const PHOTOS = Object.fromEntries(['capa','visao','sante13','santelago','dc1','dc2','dc3','dc4','final'].map(n => [n, '/midia/sante/' + n + '.jpg']));
 document.querySelectorAll('.ph[data-slot]').forEach(el => { const src = PHOTOS[el.dataset.slot]; if (src) { el.style.backgroundImage = 'url(' + src + ')'; el.classList.add('has'); } });
 const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12}) : null;
 document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
