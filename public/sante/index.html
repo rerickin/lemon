@@ -48,6 +48,7 @@ h1 b,h2 b{font-weight:500}
 .cover .txt{padding:clamp(60px,8vw,100px) clamp(22px,7vw,100px);display:flex;flex-direction:column;justify-content:center}
 .cover .lab.top{color:var(--lime);margin-bottom:24px}
 .cover .sub{color:var(--mute);font-size:20px;margin-top:22px}
+.by{margin-top:34px;color:var(--mute);font-size:16px;letter-spacing:.04em}.by b{color:var(--paper);font-weight:500}
 .pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
 .pill{border:1px solid #3a3a36;border-radius:99px;padding:8px 16px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:400}
 .foot{position:absolute;left:clamp(22px,7vw,100px);bottom:30px;font-size:12px;letter-spacing:.32em;color:var(--mute)}
@@ -153,6 +154,7 @@ h1 b,h2 b{font-weight:500}
     <h1 class="rv">Direcionamento<br><b class="lime">estratégico</b> de<br>comunicação</h1>
     <p class="sub rv">Um plano para as duas casas.</p>
     <div class="pills rv"><span class="pill">Santé 13</span><span class="pill">Santé Lago</span></div>
+    <p class="by rv">Por: <b>Mariana</b>, social media</p>
   </div>
   <div class="ph" data-slot="capa"><div class="grain"></div>
     <svg class="sym" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="64" r="38"/><circle cx="60" cy="64" r="26"/><path d="M14 26v28M20 26v28M26 26v28M14 54h12M20 54v46"/><path d="M100 24c-8 6-10 18-10 30h10v46"/></svg>
@@ -307,7 +309,7 @@ h1 b,h2 b{font-weight:500}
 
 <script>
 // Fotos: preencher quando chegarem. Ex.: capa: 'img/capa.jpg'
-const PHOTOS = {};
+const PHOTOS = { capa: '/midia/sante/capa.jpg' };
 document.querySelectorAll('.ph[data-slot]').forEach(el => { const src = PHOTOS[el.dataset.slot]; if (src) { el.style.backgroundImage = 'url(' + src + ')'; el.classList.add('has'); } });
 const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12}) : null;
 document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
