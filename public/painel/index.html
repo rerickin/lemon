@@ -401,7 +401,7 @@ a.btn{color:var(--paper)}
         if (s.status === 'w') {
           d.appendChild(el('small', null, s.type || 'Tipo não informado'));
           d.appendChild(el('div', 'note', (s.note || '').trim() || 'Sem descrição.'));
-        } else d.appendChild(el('small', null, m.isPlan ? '' : (FMT[p.format] || 'Post')));
+        } else { d.appendChild(el('small', null, m.isPlan ? '' : (FMT[p.format] || 'Post'))); if ((s.note || '').trim()) d.appendChild(el('div', 'note', 'Comentário: ' + s.note.trim())); }
         if (m.isPlan) d.insertBefore(el('div', null, p.title), d.firstChild);
         row.append(img, el('div', 'id', p.id), d, m.isPlan ? el('div', 'when', p.date ? p.date.slice(8) + '/' + p.date.slice(5, 7) : 'sem data') : dateControl(m, p, dateOf(p)), el('div', 'when', s.at ? fmt(s.at) : ''));
         rows.appendChild(row);

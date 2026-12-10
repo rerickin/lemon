@@ -116,6 +116,9 @@ details.cap p{white-space:pre-wrap;margin:0 0 12px;color:#d8d6cc}
 .note{display:grid;gap:8px;padding:0 28px 28px}
 .note textarea{width:100%;min-height:90px;resize:vertical;background:var(--ink);border:1px solid var(--warn);border-radius:10px;padding:10px 12px;font-size:17px}
 .note small{color:var(--mute)}
+.note.soft textarea{border-color:var(--line);min-height:60px}
+.note .nl{font-size:14px;color:var(--mute)}
+.card .note.soft textarea{border-color:#d8d4c4}
 .ro .acts{pointer-events:none}
 .note textarea[readonly]{border-style:dashed}
 .ro .btn-wn:not([aria-pressed=true]),.ro .btn-ok:not([aria-pressed=true]){display:none}
@@ -420,13 +423,14 @@ details.v1 p{margin:6px 0 0;white-space:pre-wrap;color:#77735f;line-height:1.5}
       const acts = el('div', 'acts');
       const ok = el('button', 'btn-ok', s.status === 'a' ? '✓ Aprovado' : 'Aprovar'); ok.type = 'button'; ok.setAttribute('aria-pressed', s.status === 'a');
       const wn = el('button', 'btn-wn', 'Pedir ajuste'); wn.type = 'button'; wn.setAttribute('aria-pressed', s.status === 'w');
-      ok.onclick = () => { if (finalized) return; state[i.id] = s.status === 'a' ? {} : {status:'a', at: new Date().toISOString()}; save(); renderAll(); };
-      wn.onclick = () => { if (finalized) return; state[i.id] = s.status === 'w' ? {} : {status:'w', type:'Ajuste no planejamento', note: s.note || '', at: new Date().toISOString()}; save(); renderAll(); setTimeout(() => { const t = $('n-' + i.id); if (t) t.focus(); }, 30); };
+      const keep = () => ((s.note || '').trim() ? {note: s.note} : {});
+      ok.onclick = () => { if (finalized) return; state[i.id] = s.status === 'a' ? keep() : {status:'a', note: s.note || '', at: new Date().toISOString()}; save(); renderAll(); };
+      wn.onclick = () => { if (finalized) return; state[i.id] = s.status === 'w' ? keep() : {status:'w', type:'Ajuste no planejamento', note: s.note || '', at: new Date().toISOString()}; save(); renderAll(); setTimeout(() => { const t = $('n-' + i.id); if (t) t.focus(); }, 30); };
       acts.append(ok, wn); card.appendChild(acts);
-      if (s.status === 'w') {
-        const n = el('div', 'note'); const t = el('textarea'); t.id = 'n-' + i.id; t.placeholder = 'Escreva o que gostaria de mudar neste conteúdo'; t.value = s.note || ''; t.readOnly = finalized; const fit = () => { t.style.height = 'auto'; t.style.height = Math.max(80, t.scrollHeight + 2) + 'px'; }; t.addEventListener('input', fit); requestAnimationFrame(fit);
-        t.oninput = () => { state[i.id].note = t.value; save(); updateBar(); };
-        n.append(t, el('small', '', finalized ? '' : 'Salvo automaticamente · até 1.500 caracteres')); card.appendChild(n);
+      if (s.status === 'w' || s.status === 'a' || (s.note || '').trim()) {
+        const n = el('div', 'note' + (s.status === 'w' ? '' : ' soft')); if (s.status !== 'w') n.appendChild(el('label', 'nl', 'Comentário (opcional)')); const t = el('textarea'); t.id = 'n-' + i.id; t.placeholder = s.status === 'w' ? 'Escreva o que gostaria de mudar neste conteúdo' : 'Quer deixar algum comentário ou sugestão? Escreva aqui.'; t.value = s.note || ''; t.readOnly = finalized; const fit = () => { t.style.height = 'auto'; t.style.height = Math.max(80, t.scrollHeight + 2) + 'px'; }; t.addEventListener('input', fit); requestAnimationFrame(fit);
+        t.oninput = () => { state[i.id] = state[i.id] || {}; state[i.id].note = t.value; save(); updateBar(); };
+        n.append(t, el('small', '', finalized ? '' : 'Salvo automaticamente')); card.appendChild(n);
       }
       list.appendChild(card);
     });
