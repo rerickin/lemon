@@ -1,0 +1,19 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Recebendo mídia · Lemon</title>
+<style>body{background:#0e0e0d;color:#f1efe9;font:16px system-ui;padding:30px}li.ok{color:#C8F20D}li.err{color:#ff8a65}</style></head>
+<body><h1>Recebendo fotos</h1><p>Esta aba recebe as fotos e salva no site. Pode fechar quando terminar.</p><ul id="log"></ul>
+<script>
+const log = (t, c) => { const li = document.createElement('li'); li.textContent = t; if (c) li.className = c; document.getElementById('log').appendChild(li); };
+window.addEventListener('message', async e => {
+  if (e.origin !== 'https://www.instagram.com') return;
+  const d = e.data || {};
+  if (!d.cliente || !d.nome || !d.blob || !d.senha) return;
+  try {
+    const r = await fetch('/api/painel/' + d.cliente + '/midia/' + d.nome, { method: 'PUT', headers: { 'x-senha': d.senha, 'content-type': d.blob.type || 'image/jpeg' }, body: d.blob });
+    const j = await r.json().catch(() => ({}));
+    log(d.nome + ': ' + (r.ok ? 'salva (' + Math.round(j.bytes / 1024) + ' KB)' : 'erro ' + r.status), r.ok ? 'ok' : 'err');
+    e.source.postMessage({ nome: d.nome, ok: r.ok, status: r.status }, e.origin);
+  } catch (err) { log(d.nome + ': ' + err.message, 'err'); e.source.postMessage({ nome: d.nome, ok: false }, e.origin); }
+});
+if (window.opener) window.opener.postMessage({ pronto: true }, 'https://www.instagram.com');
+log('Pronta para receber.');
+</script></body></html>

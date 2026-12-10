@@ -113,6 +113,14 @@ async function api(request, env, parts) {
       ).bind(parts[1], desde).all();
       return json({ cliente: parts[1], desde, hoje: diaBR(), linhas: results });
     }
+    if (parts.length === 4 && parts[2] === 'midia' && method === 'PUT' && /^[a-z0-9-]{1,40}\.(jpg|png|webp)$/.test(parts[3])) {
+      const ct = request.headers.get('content-type') || 'image/jpeg';
+      if (!/^image\/(jpeg|png|webp)$/.test(ct)) return json({ error: 'tipo inválido' }, 400);
+      const buf = await request.arrayBuffer();
+      if (!buf.byteLength || buf.byteLength > 8e6) return json({ error: 'tamanho inválido' }, 400);
+      await env.APROVA.put(`midia:${parts[1]}:${parts[3]}`, buf, { metadata: { ct } });
+      return json({ ok: true, url: `/midia/${parts[1]}/${parts[3]}`, bytes: buf.byteLength });
+    }
     if (parts.length === 3 && parts[2] === 'producao') {
       const pk = `producao:${parts[1]}`;
       if (method === 'GET') return json((await env.APROVA.get(pk, 'json')) || {});
@@ -174,6 +182,12 @@ export default {
       } catch (e) {
         return json({ error: 'erro interno' }, 500);
       }
+    }
+    const mm = url.pathname.match(/^\/midia\/([a-z0-9-]{1,40})\/([a-z0-9-]{1,40}\.(?:jpg|png|webp))$/);
+    if (mm && request.method === 'GET') {
+      const { value, metadata } = await env.APROVA.getWithMetadata(`midia:${mm[1]}:${mm[2]}`, 'arrayBuffer');
+      if (!value) return new Response('não encontrado', { status: 404 });
+      return new Response(value, { headers: { 'content-type': (metadata && metadata.ct) || 'image/jpeg', 'cache-control': 'public, max-age=86400' } });
     }
     if (url.pathname.startsWith('/api/')) {
       try {
