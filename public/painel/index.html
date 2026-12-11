@@ -227,8 +227,7 @@ a.btn{color:var(--paper)}
   const K = p => (p.v > 1 ? p.id + 'v' + p.v : p.id);
   function renderMenu(page, meses){
     const box = $('menu'); box.textContent = ''; box.hidden = false;
-    const prod = el('section', 'prod'); prod.appendChild(el('p', 'pl', 'Carregando produção…')); box.appendChild(prod);
-    loadProd(prod, page.fim);
+    // card de produção (próxima gravação) desligado por enquanto; loadProd continua disponível
     box.appendChild(el('p', 'mlead', 'O que você quer ver?'));
     const grid = el('div', 'mgrid');
     page.months.slice().reverse().forEach(m => {
