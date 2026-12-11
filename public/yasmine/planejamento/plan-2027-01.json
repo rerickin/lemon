@@ -1,0 +1,297 @@
+{
+ "client": "Yasmine",
+ "slug": "yasmine",
+ "id": "plano-2027-01",
+ "label": "Janeiro",
+ "year": "2027",
+ "month": "2027-01",
+ "signature": "",
+ "frequency": [],
+ "agenda": [],
+ "formatOrder": [
+  "reels",
+  "carrossel",
+  "post"
+ ],
+ "sortBy": "n",
+ "items": [
+  {
+   "id": "r1",
+   "format": "reels",
+   "n": 1,
+   "title": "Shawarma misto: ideia de vocês",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Proposta do vídeo",
+     "text": "Sami conta, de maneira breve e bem-humorada, como surgiu o shawarma misto no cardápio do Yasmine a partir dos pedidos dos clientes brasileiros."
+    },
+    {
+     "label": "Cena 1 · Sami falando para a câmera",
+     "text": "Vocês brasileiros gostam de dar um toque brasileiro em tudo, né? Nem o meu shawarma escapou!"
+    },
+    {
+     "label": "Cena 2 · Sami preparando o shawarma",
+     "text": "Na Síria, a gente faz shawarma de carne ou de frango. Mas aqui no Yasmine os clientes sempre perguntavam: Sami, não dá pra colocar os dois juntos?"
+    },
+    {
+     "label": "Cena 3 · Montagem do shawarma misto",
+     "text": "De tanto vocês pedirem, a gente colocou o shawarma misto no cardápio."
+    },
+    {
+     "label": "Cena 4 · Sami mostrando o shawarma pronto",
+     "text": "Esse aqui foi ideia de vocês!\n\nEntra a imagem do Shawarma misto na tela."
+    }
+   ],
+   "caption": "O shawarma misto não estava nos nossos planos quando montamos o cardápio do Yasmine.\nMas vocês pediram tanto que ele acabou entrando!\nAgora quero saber: vocês preferem o de carne, o de frango ou o misto?"
+  },
+  {
+   "id": "r2",
+   "format": "reels",
+   "n": 2,
+   "title": "Três motivos para vir ao Yasmine",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1 · Sami saindo da cozinha",
+     "text": "Sami atravessa o salão com um prato contendo as três esfihas e se aproxima da câmera.\n\nFala:\n“Hoje eu trouxe três motivos pra vocês virem ao Yasmine!”\n\nSami mostra o prato para a câmera."
+    },
+    {
+     "label": "Cena 2 · Sami coloca o prato sobre a mesa",
+     "text": "Sami apresenta cada esfiha, enquanto intercalamos sua fala com closes dos produtos.\n\n“Essa é a nossa esfiha de queijo, com muçarela e queijo minas.”\n“Essa é a de carne, que leva carne bovina, carneiro e especiarias árabes.”\n“E essa aqui leva o nome da nossa casa: a esfiha Yasmine, com queijo, milho e pimentão.”"
+    },
+    {
+     "label": "Cena 3 · Encerramento",
+     "text": "Sami olha para a câmera e pergunta:\n“Qual dessas você pediria primeiro?”\n\nFinalizamos com closes das três esfihas."
+    }
+   ],
+   "caption": "Além das tradicionais esfihas de carne e de queijo, temos uma que leva o nome da nossa casa.\nA esfiha Yasmine é feita com queijo, milho, pimentão e um toque dos nossos temperos árabes.\nSe você costuma pedir sempre o mesmo sabor, fica a sugestão pra variar o pedido na próxima visita!"
+  },
+  {
+   "id": "r3",
+   "format": "reels",
+   "n": 3,
+   "title": "Retrospectiva 2026 e feliz ano novo",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Proposta do vídeo",
+     "text": "Sami e Mohamad fazem uma breve retrospectiva de 2026, agradecendo aos clientes e desejando um feliz ano novo."
+    },
+    {
+     "label": "Cena 1 · Sami e Mohamad juntos no restaurante",
+     "text": "Sami:\n2026 foi um ano em que a gente recebeu muita gente aqui no Yasmine. E foi muito bom poder compartilhar um pouco da nossa cultura com vocês."
+    },
+    {
+     "label": "Cena 2 · Imagens de retrospectiva",
+     "text": "Intercalar registros da equipe, dos preparos e do restaurante em funcionamento e eventos que fizeram.\n\nMohamad:\nObrigado a todos que vieram nos visitar, provaram nossa comida e recomendaram o Yasmine aos amigos."
+    },
+    {
+     "label": "Cena 3 · Sami e Mohamad juntos novamente",
+     "text": "Sami:\nQue em 2027 a gente possa se encontrar muitas outras vezes por aqui!\n\nMohamad:\nFeliz ano novo, pessoal!"
+    }
+   ],
+   "caption": "A todos que passaram pelo Yasmine em 2026, o nosso muito obrigado!\nFoi muito bom receber vocês e compartilhar um pouco da Síria e do Líbano por aqui.\nQue em 2027 não faltem motivos pra gente se reunir em volta da mesa.\nFeliz ano novo!\nSami, Mohamad e toda a equipe do Yasmine."
+  },
+  {
+   "id": "r4",
+   "format": "reels",
+   "n": 4,
+   "title": "Mohamad e o pão sírio",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Proposta do vídeo",
+     "text": "Mohamad conta que, além dos doces, também produz o pão sírio e todas as massas utilizadas no Yasmine."
+    },
+    {
+     "label": "Cena 1 · Mohamad falando para a câmera",
+     "text": "Vocês já conhecem os meus doces, mas sabiam que eu também faço o pão sírio aqui do Yasmine?"
+    },
+    {
+     "label": "Cena 2 · Imagens já gravadas da produção do pão sírio",
+     "text": "Fala do Mohamad:\nTodas as massas que usamos aqui no restaurante são feitas por nós, aqui mesmo na nossa cozinha."
+    },
+    {
+     "label": "Cena 3 · Mohamad mostrando o pão sírio pronto",
+     "text": "Da próxima vez que vocês comerem o nosso pão sírio, já sabem quem fez!\n\nFinalizamos com imagens do pão sírio sendo servido em diferentes pedidos do Yasmine."
+    }
+   ],
+   "caption": "O Mohamad tem 18 anos de profissão. Começou sua trajetória na confeitaria no Líbano e já trabalhou no Kuwait, na Arábia Saudita e em Dubai.\nAqui no Yasmine, além dos doces que vocês já conhecem, é ele quem produz o nosso pão sírio e todas as massas que usamos na cozinha.\nE hoje a gente quis mostrar um pouquinho desse trabalho pra vocês."
+  },
+  {
+   "id": "r5",
+   "format": "reels",
+   "n": 5,
+   "title": "Mohamad finaliza um doce",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Proposta do vídeo",
+     "text": "Mostrar o Mohamad finalizando um dos doces do Yasmine."
+    },
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Close do Mohamad iniciando a finalização do doce.\nA ideia é escolher um doce que permita explorar visualmente essa etapa, como a adição de uma calda, o açúcar sendo polvilhado ou algum outro ingrediente. A finalização deverá acontecer diretamente no prato."
+    },
+    {
+     "label": "Cena 2 · Finalização",
+     "text": "• Detalhes das mãos do Mohamad.\n• Closes dos ingredientes utilizados na finalização.\n• Diferentes ângulos do doce durante o processo."
+    },
+    {
+     "label": "Cena 3 · Apresentação",
+     "text": "• Close da apresentação final e da textura do doce."
+    },
+    {
+     "label": "Observação para o cliente",
+     "text": "Precisamos da ajuda de vocês para definir qual doce do cardápio seria mais interessante para esse vídeo, considerando principalmente o processo de finalização e a apresentação. [Qual doce?]"
+    }
+   ],
+   "caption": "Tem gente que já chega ao Yasmine sabendo qual doce vai pedir. Tem gente que gosta de escolher na hora.\nE vocês, já têm um favorito entre os nossos doces árabes?"
+  },
+  {
+   "id": "r6",
+   "format": "reels",
+   "n": 6,
+   "title": "Foodporn: Tabule",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Close dos ingredientes sendo preparados na bancada."
+    },
+    {
+     "label": "Cena 2 · Preparo",
+     "text": "• Detalhes dos ingredientes sendo adicionados.\n• Close do momento em que os ingredientes são misturados e temperados.\n• Montagem do tabule no prato."
+    },
+    {
+     "label": "Cena 3 · Apresentação",
+     "text": "• Closes do prato pronto em diferentes ângulos.\n• Take de uma colher retirando uma porção do tabule, evidenciando a textura e a combinação dos ingredientes."
+    }
+   ],
+   "caption": "O tabule é uma ótima pedida para os dias mais quentes.\nLeve, fresquinho e uma delícia para acompanhar os outros pratos da nossa cozinha.\nJá pensou em incluir ele no seu próximo pedido aqui no Yasmine?"
+  },
+  {
+   "id": "r7",
+   "format": "reels",
+   "n": 7,
+   "title": "Foodporn: Falafel",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Cena 1 · Abertura",
+     "text": "Close do falafel sendo aberto com as mãos, captando o vapor saindo e os detalhes da sua textura interna."
+    },
+    {
+     "label": "Cena 2 · Molho",
+     "text": "• Close do falafel sendo mergulhado no molho que acompanha a porção.\n• Take do falafel sendo retirado do molho, evidenciando sua textura."
+    },
+    {
+     "label": "Cena 3 · Apresentação",
+     "text": "• Take da porção completa de falafel com o molho."
+    }
+   ],
+   "caption": ""
+  },
+  {
+   "id": "r8",
+   "format": "reels",
+   "n": 8,
+   "title": "Chancliche",
+   "date": "",
+   "record": true,
+   "blocks": [
+    {
+     "label": "Proposta do vídeo",
+     "text": "Apresentar o chancliche do Yasmine, valorizando a aparência e a textura do prato."
+    },
+    {
+     "label": "Cena 1 · Apresentação",
+     "text": "Closes do prato pronto em diferentes ângulos, explorando os detalhes dos ingredientes."
+    },
+    {
+     "label": "Cena 2 · Degustação",
+     "text": "• Close de uma mão pegando uma porção do chancliche com um pedaço de pão sírio.\n• Acompanhar o movimento da mão levantando o pão com o chancliche, mantendo o foco na textura do alimento."
+    }
+   ],
+   "caption": "Você já ouviu falar do chancliche?\nÉ um queijo tradicional da culinária síria e libanesa, com sabor marcante e que fica uma delícia acompanhado de pão sírio.\nSe ainda não experimentou, vale incluir no seu próximo pedido aqui no Yasmine!"
+  },
+  {
+   "id": "c1",
+   "format": "carrossel",
+   "n": 1,
+   "title": "Mais de 600 avaliações no iFood",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Slide 1 · Capa",
+     "text": "Mais de 600 avaliações e nota 5 no iFood!\nOlha só o que nossos clientes estão dizendo sobre o Yasmine."
+    },
+    {
+     "label": "Slide 2 · Avaliações",
+     "text": "Prints de avaliações sobre a qualidade e o sabor dos pratos."
+    },
+    {
+     "label": "Slide 3 · Encerramento",
+     "text": "Obrigado a cada um de vocês que tira um tempinho para avaliar a nossa comida!\nQuer pedir Yasmine hoje?\nAcesse o link da nossa bio."
+    }
+   ],
+   "caption": "Mais de 600 avaliações e nota 5 no iFood! É muito bom saber que a nossa comida também faz sucesso na casa de vocês.\nObrigado a todos que pedem, recomendam e dedicam um tempinho para deixar uma avaliação. Esse retorno é muito importante pra toda a nossa equipe.\nE se hoje for dia de pedir Yasmine em casa, é só acessar o link da nossa bio!"
+  },
+  {
+   "id": "c2",
+   "format": "carrossel",
+   "n": 2,
+   "title": "Eventos de 2026",
+   "date": "",
+   "record": false,
+   "blocks": [
+    {
+     "label": "Slide 1 · Capa",
+     "text": "Em 2026, levamos nossa culinária a grandes eventos."
+    },
+    {
+     "label": "Slide 2 · Registros dos eventos",
+     "text": "Composição com fotos dos eventos atendidos pelo Yasmine ao longo de 2026, incluindo recepções em embaixadas, festas e outras comemorações."
+    },
+    {
+     "label": "Slide 3 · Encerramento",
+     "text": "Em 2027, podemos estar presentes no seu evento também!\nFaça sua encomenda de doces e pratos árabes pelo link da nossa bio."
+    },
+    {
+     "label": "Observação para o cliente",
+     "text": "Precisamos que vocês nos enviem os registros de vídeos e fotos dos eventos atendidos em 2026 e, se possível, uma breve identificação de cada evento, incluindo informações como local, quantidade de doces fornecidos, entre outros detalhes. [Enviar fotos e vídeos dos eventos]"
+    }
+   ],
+   "caption": "Em 2026, nossos doces e pratos árabes fizeram parte de recepções em embaixadas, festas e outras comemorações aqui em Brasília.\nAgradecemos a todos que confiaram no nosso trabalho e escolheram o Yasmine para seus eventos.\nJá está planejando algum evento para 2027? Entre em contato com a gente pelo link da bio e consulte as opções para a sua encomenda."
+  },
+  {
+   "id": "c3",
+   "format": "carrossel",
+   "n": 3,
+   "title": "Trio de pastas",
+   "date": "",
+   "record": false,
+   "blocks": [],
+   "caption": "Na dúvida entre homus, babaganoush e coalhada? Peça as três!\nO nosso trio de pastas é uma ótima opção para começar o pedido e compartilhar com quem estiver à mesa.\nE, claro, acompanhado do nosso pão sírio feito aqui no Yasmine!"
+  },
+  {
+   "id": "e1",
+   "format": "post",
+   "n": 1,
+   "title": "Feliz Natal",
+   "date": "",
+   "record": false,
+   "blocks": [],
+   "caption": "Que o Natal seja um momento de renovar a esperança, agradecer pela vida e estar perto de quem realmente importa.\nA todos os nossos clientes, amigos e colaboradores, desejamos um Natal de muita paz, saúde e amor.\nCom carinho, equipe Yasmine. ❤️"
+  }
+ ]
+}
