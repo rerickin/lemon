@@ -26,6 +26,10 @@ a{color:var(--lime)}
 .brand i{width:10px;height:10px;border-radius:50%;background:var(--lime)}
 .back{color:var(--mute);text-decoration:none;font-size:15px;display:inline-block;margin-bottom:14px}
 .back:hover{color:var(--lime)}
+.mtabs{display:inline-flex;gap:4px;background:var(--ink-2);border:1px solid var(--line);border-radius:12px;padding:4px;margin-top:14px}
+.mtabs a,.mtabs span{display:inline-flex;align-items:center;padding:8px 16px;border-radius:9px;font-weight:700;font-size:16px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);text-decoration:none}
+.mtabs .on{background:var(--lime);color:var(--lime-ink)}
+.mtabs a:hover{color:var(--lime)}
 h1{font-family:var(--f-display);font-weight:400;font-size:clamp(44px,9vw,84px);line-height:.92;letter-spacing:.01em;margin:10px 0 6px}
 h1 em{font-style:normal;color:var(--lime);display:block}
 .meta{color:var(--mute);font-size:17px}
@@ -299,7 +303,8 @@ details.v1 p{margin:6px 0 0;white-space:pre-wrap;color:#77735f;line-height:1.5}
   const SLUG = location.pathname.split('/')[1];
   const MID = (new URLSearchParams(location.search).get('m') || '').replace(/[^0-9-]/g, '');
   $('back').href = '/' + SLUG + '/';
-  try { const r = await fetch('plan-' + MID + '.json', {cache:'no-store'}); if (!r.ok) throw 0; P = await r.json(); document.title = P.client + ' · Planejamento ' + P.label + ' · Lemon Social'; }
+  try { const r = await fetch('plan-' + MID + '.json', {cache:'no-store'}); if (!r.ok) throw 0; P = await r.json(); document.title = P.client + ' · Planejamento ' + P.label + ' · Lemon Social';
+    if (P.tabs) { const n = document.createElement('nav'); n.className = 'mtabs'; n.setAttribute('aria-label', 'Etapas do mês'); const a = document.createElement('a'); a.href = '/' + SLUG + '/?m=' + MID; a.textContent = 'Conteúdo'; const o = document.createElement('span'); o.className = 'on'; o.setAttribute('aria-current', 'page'); o.textContent = 'Planejamento'; n.append(a, o); $('hMeta').after(n); } }
   catch (e) { $('list').textContent = 'Planejamento ainda não disponível. Volte em breve.'; return; }
 
   const ORD = Object.fromEntries((P.formatOrder || ['carrossel','reels','youtube']).map((f, k) => [f, k]));
