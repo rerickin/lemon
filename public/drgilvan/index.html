@@ -132,6 +132,7 @@ h1 em{font-style:normal;color:var(--lime)}
 .media.reel video,.media.reel img{object-fit:contain!important}
 .media img,.media video{width:100%;height:100%;object-fit:cover;display:block}
 .media .ph{font-size:56px}
+.ytgo{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);background:#e62117;color:#fff;font-weight:700;font-size:17px;padding:12px 20px;border-radius:999px;text-decoration:none;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.35)}
 .track{display:flex;width:100%;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;touch-action:pan-x pan-y;cursor:grab}
 .track::-webkit-scrollbar{display:none}
 .track.drag{scroll-snap-type:none;scroll-behavior:auto;cursor:grabbing}
@@ -689,6 +690,18 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "v": 2
         },
         {
+          "id": "y2",
+          "date": "2026-12-30",
+          "format": "youtube",
+          "link": "https://drive.google.com/file/d/1hLqYiUX5JmUdk1WRhpL5p2KYVcQYmeJK/view",
+          "images": [
+            "img/dz-y2.jpg"
+          ],
+          "caption": "Manchas de sol: como tratar e melhorar a aparência da pele?\n\nManchas de sol nas mãos, no rosto ou no colo? Saiba como podemos tratá-las!\nA exposição solar acumulada ao longo dos anos pode provocar o aparecimento de manchas escuras na pele, conhecidas como melanoses solares.\nNeste vídeo, explico por que essas manchas aparecem, quais tratamentos podem ajudar e como a luz intensa pulsada atua na redução da pigmentação.\nTambém mostro um antes e depois real de uma paciente da Aepit, que apresentou uma evolução visível das manchas nas mãos em pouco mais de um mês.\nLembre-se: nem toda mancha é causada pelo sol. A avaliação dermatológica é essencial para identificar o tipo de lesão e indicar o tratamento adequado.\n\nMe conte nos comentários: você percebe mais manchas nas mãos ou no rosto?\nGostou do vídeo? Deixe seu like, inscreva-se no canal e compartilhe!\n\n👉 E se quiser acompanhar conteúdos diários e bastidores, me siga também no Instagram: @drgilvanalves\n\nDr. Gilvan Alves – Médico Dermatologista\nCRM: 7940-DF | RQE 2879 | CBOS: 225135",
+          "num": "YT2",
+          "label": "YouTube 2"
+        },
+        {
           "id": "04",
           "date": "2026-12-29",
           "format": "reels",
@@ -709,6 +722,17 @@ textarea[readonly]{cursor:text;border-style:dashed}
           ],
           "caption": "Seu rosto também está sentindo os efeitos da maratona de fim de ano?\nNoites mal dormidas, mudanças na rotina e comemorações podem deixar a pele com uma aparência mais cansada, além de favorecer o inchaço e as olheiras.\nA boa notícia é que você não precisa complicar o skincare! Hidratação, proteção solar e uma boa noite de sono já são ótimos primeiros passos.\nE por aí, conseguiu descansar no Natal ou também está precisando de férias?",
           "v": 2
+        },
+        {
+          "id": "e1",
+          "date": "2026-12-24",
+          "format": "post",
+          "images": [
+            "img/dz-e1.jpg"
+          ],
+          "caption": "Legenda em breve.",
+          "num": "Natal",
+          "label": "Feliz Natal"
         },
         {
           "id": "06",
@@ -788,6 +812,18 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "v": 2
         },
         {
+          "id": "y1",
+          "date": "2026-12-09",
+          "format": "youtube",
+          "link": "https://drive.google.com/file/d/1KHcNTLVkkdgKACpIRKW5AvKFxq-ng30Y/view",
+          "images": [
+            "img/dz-y1.jpg"
+          ],
+          "caption": "Pele seca, rugas e flacidez na menopausa: o que podemos fazer para melhorar?\n\nSua pele ficou mais seca, com rugas e flacidez depois da menopausa? Essas mudanças são comuns, mas existem cuidados e tratamentos que podem ajudar!\nCom a redução do estrogênio, a pele passa por alterações na hidratação, na produção de colágeno e na elasticidade.\nNeste vídeo, explico o que acontece com a pele durante a menopausa e quais soluções podemos considerar para melhorar sua aparência e qualidade.\nVocê vai entender:\n• Como cuidar do ressecamento e ajustar o skincare;\n• Quais tratamentos podem ajudar a suavizar as rugas;\n• Como bioestimuladores de colágeno, LinearZ e Morpheus podem contribuir para melhorar a firmeza da pele.\nCada paciente tem necessidades diferentes, e a avaliação dermatológica é fundamental para definir o tratamento mais adequado.\n\nInscreva-se no canal para acompanhar mais conteúdos sobre dermatologia, cuidados com a pele e tratamentos estéticos.\n\n👉 E se quiser acompanhar conteúdos diários e bastidores, me siga também no Instagram: @drgilvanalves\n\nDr. Gilvan Alves – Médico Dermatologista\nCRM: 7940-DF | RQE 2879 | CBOS: 225135",
+          "num": "YT1",
+          "label": "YouTube 1"
+        },
+        {
           "id": "10",
           "date": "2026-12-08",
           "format": "reels",
@@ -858,8 +894,9 @@ textarea[readonly]{cursor:text;border-style:dashed}
   const keyV = (p, v) => (v > 1 ? p.id + 'v' + v : p.id);
   function stamp(id){ state[id] = state[id] || {}; state[id].at = new Date().toISOString(); }
   const $ = id => document.getElementById(id);
-  const FMT = {post:'Post', carrossel:'Carrossel', reels:'Reels'};
+  const FMT = {post:'Post', carrossel:'Carrossel', reels:'Reels', youtube:'YouTube'};
   const ICON = {
+    youtube:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg>',
     carrossel:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h12a2 2 0 0 1 2 2v12h-2V5H7z"/><rect x="3" y="7" width="14" height="14" rx="2"/></svg>',
     reels:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>'
   };
@@ -895,7 +932,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
       b.className = 'tile' + (s.status === 'a' ? ' done-a' : s.status === 'w' ? ' done-w' : '');
       b.setAttribute('aria-label', 'Conteúdo ' + p.id + ', ' + (FMT[p.format] || 'Post') + ', ' + (s.status === 'a' ? 'aprovado' : s.status === 'w' ? 'correção apontada' : 'pendente'));
       b.appendChild(mediaEl((p.images || [])[0], i, p.id));
-      const n = document.createElement('span'); n.className = 'num'; n.textContent = p.id; b.appendChild(n);
+      const n = document.createElement('span'); n.className = 'num'; n.textContent = p.num || p.id; b.appendChild(n);
       if (ICON[p.format]) { const f = document.createElement('span'); f.className = 'fmt'; f.innerHTML = ICON[p.format]; b.appendChild(f); }
       if (p.v > 1) { const vt = document.createElement('span'); vt.className = 'vtag'; vt.textContent = 'V' + p.v; b.appendChild(vt); }
       if (s.status) { const t = document.createElement('span'); t.className = 'st ' + s.status; t.textContent = s.status === 'a' ? 'Aprovado' : 'Correção'; b.appendChild(t); }
@@ -943,6 +980,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
     const p = posts[cur], imgs = (p.images && p.images.length) ? p.images : [''];
     const m = $('media'); m.textContent = ''; m.className = 'media' + (p.format === 'reels' ? ' reel' : '');
     $('dots').textContent = '';
+    if (p.link) { m.appendChild(mediaEl(imgs[0], cur, p.id)); const a = document.createElement('a'); a.className = 'ytgo'; a.href = p.link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = '▶ Assistir o vídeo completo'; m.appendChild(a); return; }
     if (p.video) {
       const v = document.createElement('video');
       v.src = p.video; v.poster = imgs[0] || ''; v.controls = true; v.playsInline = true; v.preload = 'metadata';
@@ -996,7 +1034,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
   }
   function drawSide(){
     const p = posts[cur], s = state[K(p)] || {};
-    $('sTitle').textContent = 'Conteúdo ' + p.id + (p.v > 1 ? ' · V' + p.v : '');
+    $('sTitle').textContent = (p.label || 'Conteúdo ' + p.id) + (p.v > 1 ? ' · V' + p.v : '');
     { const h = $('hist'); h.textContent = ''; let any = false;
       for (let v = (p.v || 1) - 1; v >= 1; v--) { const o = state[keyV(p, v)]; if (!o || !o.status) continue; any = true;
         const t = document.createElement('b'); t.textContent = 'Versão ' + v + (o.status === 'a' ? ' · aprovada' : ' · ajuste pedido' + (o.type ? ' (' + o.type + ')' : ''));
@@ -1116,7 +1154,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
         dated.filter(x => x.p.date === iso).forEach(x => {
           cell.classList.add('has');
           const [b, im, st] = calItem(x.p, x.i, 'cp');
-          const t = document.createElement('span'); const bb = document.createElement('b'); bb.textContent = x.p.id; const ii = document.createElement('i'); ii.textContent = FMT[x.p.format] || 'Post'; t.append(bb, ii);
+          const t = document.createElement('span'); const bb = document.createElement('b'); bb.textContent = x.p.num || x.p.id; const ii = document.createElement('i'); ii.textContent = FMT[x.p.format] || 'Post'; t.append(bb, ii);
           const dot = document.createElement('span'); dot.className = 'dot' + (st.status ? ' ' + st.status : '');
           b.append(im, t, dot); b.setAttribute('aria-label', 'Conteúdo ' + x.p.id + ', ' + fmtDay(iso)); cell.appendChild(b);
         });
@@ -1129,7 +1167,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
         const d = parseD(x.p.date);
         const dt = document.createElement('span'); dt.className = 'dt'; dt.textContent = String(d.getDate()).padStart(2,'0') + '/' + String(d.getMonth()+1).padStart(2,'0');
         const sm = document.createElement('small'); sm.textContent = WD[d.getDay()]; dt.appendChild(sm);
-        const tx = document.createElement('span'); tx.className = 'tx'; const bb = document.createElement('b'); bb.textContent = 'Conteúdo ' + x.p.id + ' · ' + (FMT[x.p.format] || 'Post'); const ii = document.createElement('i'); ii.textContent = TITLE(x.p); tx.append(bb, ii);
+        const tx = document.createElement('span'); tx.className = 'tx'; const bb = document.createElement('b'); bb.textContent = (x.p.label || 'Conteúdo ' + x.p.id) + ' · ' + (FMT[x.p.format] || 'Post'); const ii = document.createElement('i'); ii.textContent = TITLE(x.p); tx.append(bb, ii);
         b.append(dt, im, tx); ag.appendChild(b);
       });
       sec.appendChild(ag);
