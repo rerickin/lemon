@@ -739,7 +739,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
             "img/dz-e1-op1.jpg",
             "img/dz-e1-op2.jpg"
           ],
-          "caption": "Feliz Natal\n\nDuas opções de arte: deslize para ver a Opção 1 e a Opção 2. Ao aprovar, escreva no comentário qual opção você escolheu.",
+          "caption": "Feliz Natal\n\nDuas opções de arte: deslize para ver a Opção 1 e a Opção 2 e toque em aprovar na que você escolher.",
           "num": "Natal",
           "label": "Feliz Natal · 2 opções",
           "options": true
@@ -1132,7 +1132,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
     const go = k => { k = Math.max(0, Math.min(imgs.length - 1, k)); track.scrollTo({left: k * track.clientWidth, behavior: 'smooth'}); };
     const update = () => {
       const k = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
-      slide = k; count.textContent = p.options ? 'Opção ' + (k + 1) + ' de ' + imgs.length : (k + 1) + '/' + imgs.length;
+      slide = k; if (p.options) drawSide(); count.textContent = p.options ? 'Opção ' + (k + 1) + ' de ' + imgs.length : (k + 1) + '/' + imgs.length;
       dots.forEach((d, i) => d.classList.toggle('on', i === k));
       l.hidden = k === 0; r.hidden = k === imgs.length - 1;
       [...track.children].forEach((m, i) => {
@@ -1177,6 +1177,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
     $('sWhen').textContent = (FMT[p.format] || 'Post') + (p.date ? ' · ' + fmtDay(p.date) : '');
     $('pFmt').textContent = FMT[p.format] || 'Post';
     $('bAp').setAttribute('aria-pressed', s.status === 'a');
+    $('bAp').textContent = p.options ? (s.status === 'a' && s.note ? '✓ ' + s.note.replace('Escolheu a ', '') + ' aprovada' : 'Aprovar opção ' + (slide + 1)) : 'Aprovar';
     $('bAj').setAttribute('aria-pressed', s.status === 'w');
     $('note').value = s.note || ''; $('note').readOnly = readOnly; requestAnimationFrame(() => { const t = $('note'); t.style.height = 'auto'; t.style.height = Math.max(70, t.scrollHeight + 2) + 'px'; });
     $('fix').hidden = s.status !== 'w';
@@ -1190,6 +1191,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
   function setStatus(v){
     if (readOnly) return;
     const p = posts[cur], s = state[K(p)] || {};
+    if (p.options && v === 'a') { const ch = 'Escolheu a Opção ' + (slide + 1); if (s.status === 'a' && s.note !== ch) { s.note = ch; state[K(p)] = s; stamp(K(p)); save(); drawSide(); renderGrid(); return; } s.note = s.status === 'a' ? '' : ch; }
     s.status = s.status === v ? undefined : v;
     state[K(p)] = s; stamp(K(p)); save(); drawSide(); renderGrid();
     if (s.status === 'w') $('types').querySelector('button').focus();
