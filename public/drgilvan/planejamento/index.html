@@ -170,6 +170,8 @@ details.cap p{white-space:pre-wrap;margin:0 0 12px;color:#d8d6cc}
   .lines .lb{font-size:10pt;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
   .lines i{display:block;border-bottom:1px solid #999;height:9mm}
   .pst{display:inline-block;font-size:10pt;font-weight:700;text-transform:uppercase;letter-spacing:.08em;border:1px solid #111;border-radius:4px;padding:1px 6px;margin-left:8px;vertical-align:4pt}
+  .pcn{border-left:3pt solid #111;background:#f1f1f1;padding:6px 10px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pcn p{font-size:12.5pt!important}
   .pref{font-size:10pt;color:#333;word-break:break-all}
   .pcal{width:100%;border-collapse:collapse;font-size:9.5pt;table-layout:fixed}
   .pcal th{font-size:9pt;text-transform:uppercase;text-align:left;padding:3px}
@@ -489,6 +491,10 @@ details.v1 p{margin:6px 0 0;white-space:pre-wrap;color:#77735f;line-height:1.5}
   // ---- impressão ----
   const head = sub => { const h = el('div', 'ph'); h.append(el('span', '', P.client + ' · ' + P.label + ' ' + P.year), el('span', '', sub)); return h; };
   const stTxt = i => { const s = state[i.id]; return s && s.status === 'a' ? 'Aprovado' : s && s.status === 'w' ? 'Ajuste pedido' : 'Pendente'; };
+  function cliNote(i) {
+    const s = state[i.id]; if (!s || !(s.note || '').trim()) return null;
+    const x = el('div', 'pb pcn'); x.append(el('div', 'lb', s.status === 'w' ? 'Ajuste pedido pela cliente' : 'Comentário da cliente'), el('p', '', s.note.trim())); return x;
+  }
   function buildRoteiros() {
     const box = $('prR'); box.textContent = '';
     items.filter(i => i.record).sort((a, b) => ((ORD[a.format] ?? 9) - (ORD[b.format] ?? 9)) || (a.n - b.n)).forEach(i => {
@@ -496,6 +502,7 @@ details.v1 p{margin:6px 0 0;white-space:pre-wrap;color:#77735f;line-height:1.5}
       pg.appendChild(el('div', 'pm', name(i) + (when(i) ? ' · ' + when(i) : '')));
       pg.appendChild(el('div', 'pt', i.title));
       i.blocks.forEach(b => { const x = el('div', 'pb'); x.append(el('div', 'lb', b.label), el('p', '', b.text)); pg.appendChild(x); });
+      { const x = cliNote(i); if (x) pg.appendChild(x); }
       box.appendChild(pg);
     });
   }
@@ -525,7 +532,7 @@ details.v1 p{margin:6px 0 0;white-space:pre-wrap;color:#77735f;line-height:1.5}
       w.appendChild(el('div', 'pm', when(i)));
       i.blocks.forEach(b => { const x = el('div', 'pb'); x.append(el('div', 'lb', b.label), el('p', '', b.text)); w.appendChild(x); });
       if (i.caption) { const x = el('div', 'pb'); x.append(el('div', 'lb', i.captionLabel || 'Legenda'), el('p', '', i.caption + (i.format !== 'youtube' && P.signature ? '\n\n' + P.signature : ''))); w.appendChild(x); }
-      const s = state[i.id]; if (s && s.status === 'w' && s.note) { const x = el('div', 'pb'); x.append(el('div', 'lb', 'Ajuste pedido'), el('p', '', s.note)); w.appendChild(x); }
+      { const x = cliNote(i); if (x) w.appendChild(x); }
       if (i.ref) w.appendChild(el('div', 'pref', 'Referência: ' + i.ref));
       if ((i.refs || []).length) { const x = el('div', 'pb'); x.appendChild(el('div', 'lb', 'Referências')); i.refs.forEach(r => { const im = el('img'); im.src = r.src; im.style.cssText = 'max-width:60%;max-height:220px;display:block;margin:6px 0'; x.appendChild(im); if (r.label) x.appendChild(el('p', '', r.label)); }); w.appendChild(x); }
       body.appendChild(w);
