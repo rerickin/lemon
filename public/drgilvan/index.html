@@ -736,11 +736,13 @@ textarea[readonly]{cursor:text;border-style:dashed}
           "date": "2026-12-24",
           "format": "post",
           "images": [
-            "img/dz-e1.jpg"
+            "img/dz-e1-op1.jpg",
+            "img/dz-e1-op2.jpg"
           ],
-          "caption": "Legenda em breve.",
+          "caption": "Feliz Natal\n\nDuas opções de arte: deslize para ver a Opção 1 e a Opção 2. Ao aprovar, escreva no comentário qual opção você escolheu.",
           "num": "Natal",
-          "label": "Feliz Natal"
+          "label": "Feliz Natal · 2 opções",
+          "options": true
         },
         {
           "id": "06",
@@ -1130,7 +1132,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
     const go = k => { k = Math.max(0, Math.min(imgs.length - 1, k)); track.scrollTo({left: k * track.clientWidth, behavior: 'smooth'}); };
     const update = () => {
       const k = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
-      slide = k; count.textContent = (k + 1) + '/' + imgs.length;
+      slide = k; count.textContent = p.options ? 'Opção ' + (k + 1) + ' de ' + imgs.length : (k + 1) + '/' + imgs.length;
       dots.forEach((d, i) => d.classList.toggle('on', i === k));
       l.hidden = k === 0; r.hidden = k === imgs.length - 1;
       [...track.children].forEach((m, i) => {
