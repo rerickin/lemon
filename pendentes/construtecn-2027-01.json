@@ -1,0 +1,15 @@
+{
+  "cliente": "construtecn",
+  "mes_destino": "2027-01",
+  "nota": "Reel retirado de Dezembro 2026 (era o conteudo 13). Adicionar quando abrir Janeiro 2027.",
+  "post": {
+    "id": "13",
+    "date": "",
+    "format": "reels",
+    "video": "vid/dz-r03.mp4",
+    "images": [
+      "img/dz-r03.jpg"
+    ],
+    "caption": "Legenda em breve."
+  }
+}
