@@ -405,7 +405,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
       <p class="vnote" id="vnote" hidden></p>
       <div class="hist" id="hist" hidden></div>
       <div class="fix" id="fix" hidden>
-        <span class="lb">Qual informação está errada?</span>
+        <span class="lb" id="typesLb">Qual informação está errada?</span>
         <div class="types" id="types"></div>
         <label class="lb" for="note">Qual é a informação correta?</label>
         <textarea id="note" placeholder="Ex.: o preço correto é R$ 39,90"></textarea>
@@ -654,6 +654,13 @@ textarea[readonly]{cursor:text;border-style:dashed}
         .catch(() => setSync('Salvo neste aparelho'));
     }, 600);
   }
+  function pushNote(id){
+    const s = state[id] || {};
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {}
+    setSync('Salvando…');
+    fetch(api(M.id) + '/nota', {method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({id, note: s.note || ''})})
+      .then(r => r.ok ? setSync('Salvo') : Promise.reject(r)).catch(() => setSync('Salvo neste aparelho'));
+  }
   const save = () => {
     if (readOnly) return;
     try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {}
@@ -813,8 +820,8 @@ textarea[readonly]{cursor:text;border-style:dashed}
     $('pFmt').textContent = FMT[p.format] || 'Post';
     $('bAp').setAttribute('aria-pressed', s.status === 'a');
     $('bAj').setAttribute('aria-pressed', s.status === 'w');
-    $('note').value = s.note || ''; $('note').readOnly = readOnly; requestAnimationFrame(() => { const t = $('note'); t.style.height = 'auto'; t.style.height = Math.max(70, t.scrollHeight + 2) + 'px'; });
-    $('fix').hidden = s.status !== 'w';
+    $('note').value = s.note || ''; $('note').readOnly = false; requestAnimationFrame(() => { const t = $('note'); t.style.height = 'auto'; t.style.height = Math.max(70, t.scrollHeight + 2) + 'px'; });
+    $('fix').hidden = false; $('types').hidden = $('typesLb').hidden = s.status !== 'w';
     renderTypes(s.type);
     $('capbox').textContent = p.caption || '';
     caption($('cap'), p.caption);
@@ -854,9 +861,9 @@ textarea[readonly]{cursor:text;border-style:dashed}
   $('bAj').onclick = () => setStatus('w');
   let noteT;
   $('note').addEventListener('input', e => { e.target.style.height = 'auto'; e.target.style.height = Math.max(70, e.target.scrollHeight + 2) + 'px';
-    if (readOnly) return;
-    const p = posts[cur]; state[K(p)] = state[K(p)] || {}; state[K(p)].note = e.target.value; stamp(K(p));
-    clearTimeout(noteT); noteT = setTimeout(() => { save(); renderGrid(); }, 300);
+    const p = posts[cur], id = K(p); state[id] = state[id] || {}; state[id].note = e.target.value; stamp(id);
+    if (!state[id].status && e.target.value.trim()) { state[id].status = 'w'; $('bAp').setAttribute('aria-pressed', false); $('bAj').setAttribute('aria-pressed', true); $('types').hidden = $('typesLb').hidden = false; }
+    clearTimeout(noteT); noteT = setTimeout(() => { if (readOnly) pushNote(id); else save(); renderGrid(); }, readOnly ? 800 : 300);
   });
   $('prev').onclick = () => { if (cur > 0) { cur--; slide = 0; drawMedia(); drawSide(); } };
   $('next').onclick = () => { if (cur < posts.length - 1) { cur++; slide = 0; drawMedia(); drawSide(); } };
@@ -984,7 +991,7 @@ textarea[readonly]{cursor:text;border-style:dashed}
     readOnly = !!finalizedAt || !!(M && M.preview);
     document.body.classList.toggle('ro', readOnly);
     $('lock').hidden = !readOnly;
-    if (readOnly) $('lock').textContent = finalizedAt ? '✓ Aprovação de ' + M.label.toLowerCase() + ' enviada em ' + fmtDate(finalizedAt) + '. Se precisar mudar algo, fale com a Lemon.' : 'Prévia: os conteúdos ainda estão em produção. Cada número mostra o dia previsto de postagem, é só abrir o Calendário. Quando ficarem prontos, as artes e legendas entram aqui para você aprovar.';
+    if (readOnly) $('lock').textContent = finalizedAt ? '✓ Aprovação de ' + M.label.toLowerCase() + ' enviada em ' + fmtDate(finalizedAt) + '. Se precisar de algum ajuste, escreva na observação do conteúdo.' : 'Prévia: os conteúdos ainda estão em produção. Cada número mostra o dia previsto de postagem, é só abrir o Calendário. Quando ficarem prontos, as artes e legendas entram aqui para você aprovar.';
     $('finish').hidden = readOnly; $('approveAll').hidden = readOnly;
     renderGrid();
   }

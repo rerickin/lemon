@@ -85,6 +85,21 @@ async function api(request, env, parts) {
       await env.APROVA.put(k, JSON.stringify(next));
       return json(next);
     }
+    if (parts.length === 4 && parts[3] === 'nota' && method === 'POST') {
+      // observação de ajuste: aceita mesmo depois de finalizado
+      const body = await request.json().catch(() => null);
+      const id = String(body && body.id || '');
+      if (!/^[0-9a-z]{1,6}$/i.test(id)) return json({ error: 'id inválido' }, 400);
+      const note = String(body.note || '').slice(0, 4000);
+      const state = { ...(rec.state || {}) };
+      const cur = { ...(state[id] || {}) };
+      cur.note = note; cur.at = new Date().toISOString();
+      if (!cur.status && note.trim()) cur.status = 'w';
+      state[id] = cur;
+      const next = { ...rec, state, updatedAt: cur.at };
+      await env.APROVA.put(k, JSON.stringify(next));
+      return json(next);
+    }
     if (parts.length === 4 && parts[3] === 'finalizar' && method === 'POST') {
       if (rec.finalizedAt) return json(rec);
       const body = await request.json().catch(() => ({}));
